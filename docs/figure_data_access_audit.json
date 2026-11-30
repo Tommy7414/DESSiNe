@@ -1,0 +1,1223 @@
+{
+  "checked_utc": "2026-11-30T17:01:03.639438+00:00",
+  "reference_commit": "dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e",
+  "author_credentials_used": false,
+  "source_files": 77,
+  "source_bytes": 6245095700,
+  "anonymous_batch_http_status": 200,
+  "lfs_objects": [
+    {
+      "oid": "6f58603e6ed63b9b7541180f7100c0bb748048b575b741cb405470d06cc37b24",
+      "size": 84478114,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "08f8daa1c550e3ed936027d9ee97bb8de8f96f807696d5c8f0eb6565c2e965c7",
+      "size": 75926060,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "c7490b2eb353ecf56ba37cde83ee49a3369e054321090fdfc18efef8c53daf57",
+      "size": 90818212,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "7c44f8d0b643d2c809a23edc9c2646480453823e4e859d65e00a4d105d5851f4",
+      "size": 84896276,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "2352c245f30b35c9ff1caa934ab536524e1a82241a2fb2ed62ca01aecb985362",
+      "size": 82794278,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "630ebd287bbbafa20cd66779ee19fcfeea8eadbaf76b2347074c953e30745db7",
+      "size": 74527263,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "3059c3361ed57bc0549010a7895226459b4aab5be626fa0e151c3283010a6176",
+      "size": 80411101,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "9638eb727ba1c5a880f74d6ad817cb776bb6cafb7128826a726b54a28b14fc87",
+      "size": 53052248,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "7592cf21eeb995cd41310c248b5192aa2500d91dd8da5a38f973c09cab06ad52",
+      "size": 53793407,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "8853aafedd63cbdd3783bb6e383c091f8b9bca38de35db43a6abf65cfc45616a",
+      "size": 55469629,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "6497d94e79e455584fda16fd36a3d5e76b59d592013e0342c8c5b6364f9e4e43",
+      "size": 54500366,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "509e77dca12f43c82987007c06c03705fbed77dc8527fe2804318c7f64dd43ff",
+      "size": 53474114,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "c30ee1a9e4c244ec4a971614b3a4d0f5928b54dbfa0daf743a1211700c2c0a05",
+      "size": 55925748,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "3dc2ac3a405b8e5230e54405caeb13bcf03d69155aa1c64a7d1a4744fd4fafc1",
+      "size": 45834286,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "4a39540d03ff14327baf9c85bb1b50f04c88d8d06d252414a1d015fdb2f05d58",
+      "size": 45640439,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "acd9c7718350473b45f7a5188cc01e574a581648a80750349869e1195806791d",
+      "size": 46415839,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "c3710c9a23fc8ef430a0c33e3b224cdbb2dc74587e6828ade8e083183e8af9d2",
+      "size": 46541241,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "e3c898665ebc7a11c4196d925d1d69f571fe739d7164ee2e36ea41ae745558b5",
+      "size": 46347390,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "199c3847b3a101493378a760ac2d610feae4299ffa990d792b2b91b36d41fcb5",
+      "size": 46073733,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "b8d59989830be5179bb46977886ed1f8e455b33721c7b474bb2eb3b89739f00d",
+      "size": 80711464,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "35fb732e23580518f3dbb9fc4bf2a973f925208cb737313d08426e695618fa12",
+      "size": 78909832,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "bf3ecd63653da6316823523c4946b6611a2449f4709a8286dc14a2ca51235f92",
+      "size": 78126898,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "311bda75622e721ec6abfe5c6ac736a5e0905dbbc14340907aaf66e884d37730",
+      "size": 77617556,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "30771bf96eae14e87f15c4bcc7bae5c660a5d1f2506fb6b437c3a761f1a3a714",
+      "size": 77115683,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "8e99d77421a9bec4d1d24c98b40dc00d87c8a50b2d6b91cfb38af711293c35a2",
+      "size": 79917154,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "399a519bc0edb926c7f8bf41125d35cfc5ff29572679726aa34a447f8fac30cd",
+      "size": 94892751,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "f5ae1e7bfd1732a8a443e13db35e5d1ca7b5668049a1fc2d9b33b5ee68c2a321",
+      "size": 40258321,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "eb46674d92854f5afc4e0edb23d1b29f98f03f0a3018ec252fd4e555eca7ffd6",
+      "size": 40531985,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "184238979ce2c83ca4cc8ad4c5df0df51f93e9e9cd49c994e297c2afa8ce7b49",
+      "size": 40121523,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "a19ffdfb76cfffc37a76861b10d4a5f742ada0bb55d129ec4cb9c8c5732d35e9",
+      "size": 40794269,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "3a35451899e576e0277fb202acc7f40c6d69871a948efd38190f5cb849b94125",
+      "size": 40805669,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "36654d928d89ddcf9e8f775c92d50fb750f09eb78c8a39e82ab5f27aa487cac6",
+      "size": 40874058,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "ed6dafab9834000d10fba807ea0ce2cf755c3ed6947fba09dd34033f687ab991",
+      "size": 68731043,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "623e5f3553a549a7a8e88b64f4e0007daf2004a0644457cef05839a0668b7dbf",
+      "size": 70160146,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "1d3ba1f89f82cde4e02ad629fb36f204669421dfd65f6853998b165bc46c2b16",
+      "size": 69586232,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "c7ca9e1b9e862e148afbb36d2a7b17f2aed119c9837db17bad8e1bc1a648350e",
+      "size": 65424100,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "c8821c37b2e57c627495763c4d367e1027bf2b0e6871ae1696e73d9f0abb557e",
+      "size": 65937368,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "2f6403a4096fc7d537e0ad551e33fd07edc805cbde46dd01c1a78ae60dd0a48e",
+      "size": 61805675,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "a273f1e86a76fa960a04665ba82406e9947aab251054ebcc6f563974ffcfcbf5",
+      "size": 147461827,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "67aa01a77d2d03f526d6f0f4fd50f903243bdf389f29fbb1c5a734aacac1e56f",
+      "size": 146678788,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "4add1898e77dba3bfc71b3ee3cd3f16d3e575e7e5d37347dbd66b6e428c28a29",
+      "size": 154736570,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "3f8b3c6ff721a9f18509ad244887c7fb7b8deb60230a5a6d5991fc2cd761f1ee",
+      "size": 167363317,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "9fef6ad94b0c0fd6d68b7183cb506878ac8e35461171335496a1502874cd2de8",
+      "size": 159867917,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "bb96267b098074b01686f3c01b0f4912e7b718400928100835647530a928aef2",
+      "size": 169145873,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "fde67d76caf99dc6d84f038f1d85c53a367ab27c4be567b85fa52f2ab3f0f8fa",
+      "size": 152082268,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "8dd34a7cf57d805c385cdd9909a5612082240ef548852b6cd448add88fc0b594",
+      "size": 139789955,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "6f5b8d5469e9c87d8ece80d94def723e18ccbae8368fb58411ff0f5be0f51671",
+      "size": 132526283,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "db180e2a9d53e49035a9e9845153146623db690e735f0e54d69313d494acb8a3",
+      "size": 113103207,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "2be3f950b65b81030ecbc1d2bc1af28c6ac47950bdb28357da1f0c7d555e0c41",
+      "size": 143716401,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "469881f35ae755b9f813bdfaa249f76253465c2616d3d8673dcc0bfa2d110bfe",
+      "size": 55489052,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "b6c2b23f980cf370269226b703ce9419e261323dbedf47a00dd71ac1b02b6ef7",
+      "size": 74621702,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "3ddec2971f47e52ef02a31b938926d1de57b860c566dd06d3f65b26b10c0641f",
+      "size": 51112553,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "90adcfecd69795f3eb29b6ec26fc0ffc94549b2d1a8540617a0002a07c1cba98",
+      "size": 72181509,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "838ad8598d1fc0b49d4fdbd8e567241d25d083af102296092b7d0a76a78ec033",
+      "size": 82170998,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "1f5d35c36a9a8e29e3b2f626ee45064a1950c95693c8473e3112bc4cf4f8a88e",
+      "size": 83516539,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "4dc5ba28ec2e0007f5a1865fc2cc8e61b78a719d67a1e576259fb5dc900916dc",
+      "size": 85816153,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "bf8229f1fd9c7d6a88f98da3fbba893152067994bc936f4e37f6ee715faf23e5",
+      "size": 86933614,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "cadb583163bd8964017f1c45447e87495ffced892d7c572083c692c144edb2ec",
+      "size": 69438022,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "eb15ecea1ee4f2b49f8c831e2fe4c63d70a38155e845c4693c5618c0989d8bd9",
+      "size": 68810836,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "34653ec12a7686b2b7343fbb09161a5bd1b68026d20d3086ffd40e59e9a40c05",
+      "size": 67351282,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "858d5473ff8566e5701b7d26cf948025cc4291cb0e82ff24213eb859b9a121f2",
+      "size": 69882701,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "26ce3f07a14a020b597d2ff3fc4cc4c43f021e96ecf96e329c28da3fc29c9ee3",
+      "size": 130127958,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "f085f404caa9aad695b921af363463bc667fab81bdb5874fa8ab6026644bb036",
+      "size": 134890501,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "7a0e87ddbddf2b8e900a545006285fbcd40e2ecc8f9a886dbfab42d69d17e23e",
+      "size": 134727134,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "42e7e2dac4dedf86c062aa037fb80a1a4df641ee1df5423612eacd7f7448df83",
+      "size": 153401384,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "29602dd083b3cbcec0faa17e207939e91e78624c4cce12a7b63496a64127fda4",
+      "size": 67183230,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "599da4c22af8f51c7c424deadf5a7d2dfb96c0cc2dd4de4f684aab3c638b6da5",
+      "size": 71368151,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "fbb5d67fcaed57503b7b1169e76eea949288b4e109d13ece53b1760f0a26cc56",
+      "size": 65206654,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "f24c17a30e8d466e991cfe4e4b5a63ec498d9a50aab09439e638c69d2e2080a0",
+      "size": 65564034,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "159cddd0fb06c3ba8e6a8ffb3d035bd739c1743c0b766c8ec883bae249e8d744",
+      "size": 52482079,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "bcb3e0b2deab1cd6492fa36a40c1ec8fb41c4e0c4c183c94808d2938531d4f18",
+      "size": 54101284,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "ec3e125fa363077cd950c31c8c55d4a47fe99e20fabbf2d654b83c5416257d01",
+      "size": 53394313,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "2ca5dd94f16b3de24de854ea97d478a3abd7c0672248e19bb1f040675585e10f",
+      "size": 53496959,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "867a188fbec24dc5b47846b440f47b953ea4813703b4bcf49edccc138147c100",
+      "size": 83406000,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "a7518158b1f5e5d20816e1fba9b7c3b63cf6e91e9d068f0f08ba43f57bbe672a",
+      "size": 74899405,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "0bbe4257edc45af57c190604b03d2770e6af522e322210750bb823cede66c7ac",
+      "size": 82763540,
+      "download_offered": true,
+      "error": null
+    },
+    {
+      "oid": "f5001c92bef3b03295d5ab9ce975b493fa50d7c2a38f515c9eb943b356880697",
+      "size": 85044236,
+      "download_offered": true,
+      "error": null
+    }
+  ],
+  "lfs_objects_downloadable": 77,
+  "public_media_head": [
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20251229_093042.pkl",
+      "http_status": 200,
+      "content_length": "82794278",
+      "expected_size": 82794278
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20251229_002429.pkl",
+      "http_status": 200,
+      "content_length": "84896276",
+      "expected_size": 84896276
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20250820_003556.pkl",
+      "http_status": 200,
+      "content_length": "75926060",
+      "expected_size": 75926060
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20251229_164444.pkl",
+      "http_status": 200,
+      "content_length": "74527263",
+      "expected_size": 74527263
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20250820_120847.pkl",
+      "http_status": 200,
+      "content_length": "90818212",
+      "expected_size": 90818212
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20250814_184100.pkl",
+      "http_status": 200,
+      "content_length": "84478114",
+      "expected_size": 84478114
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength0_trialCount50_20250822_210136.pkl",
+      "http_status": 200,
+      "content_length": "80411101",
+      "expected_size": 80411101
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20250823_011419.pkl",
+      "http_status": 200,
+      "content_length": "55469629",
+      "expected_size": 55469629
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20250820_163146.pkl",
+      "http_status": 200,
+      "content_length": "53793407",
+      "expected_size": 53793407
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20251229_053714.pkl",
+      "http_status": 200,
+      "content_length": "54500366",
+      "expected_size": 54500366
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20250820_044734.pkl",
+      "http_status": 200,
+      "content_length": "53052248",
+      "expected_size": 53052248
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20251229_125431.pkl",
+      "http_status": 200,
+      "content_length": "53474114",
+      "expected_size": 53474114
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20251229_210147.pkl",
+      "http_status": 200,
+      "content_length": "55925748",
+      "expected_size": 55925748
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20250820_172748.pkl",
+      "http_status": 200,
+      "content_length": "45640439",
+      "expected_size": 45640439
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20250820_053907.pkl",
+      "http_status": 200,
+      "content_length": "45834286",
+      "expected_size": 45834286
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20251229_062711.pkl",
+      "http_status": 200,
+      "content_length": "46541241",
+      "expected_size": 46541241
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20250823_021126.pkl",
+      "http_status": 200,
+      "content_length": "46415839",
+      "expected_size": 46415839
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20251229_134400.pkl",
+      "http_status": 200,
+      "content_length": "46347390",
+      "expected_size": 46347390
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20251229_215049.pkl",
+      "http_status": 200,
+      "content_length": "46073733",
+      "expected_size": 46073733
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20250814_210612.pkl",
+      "http_status": 200,
+      "content_length": "80711464",
+      "expected_size": 80711464
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20250820_134150.pkl",
+      "http_status": 200,
+      "content_length": "78126898",
+      "expected_size": 78126898
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20250820_023308.pkl",
+      "http_status": 200,
+      "content_length": "78909832",
+      "expected_size": 78909832
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20250822_224651.pkl",
+      "http_status": 200,
+      "content_length": "77617556",
+      "expected_size": 77617556
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20251229_024700.pkl",
+      "http_status": 200,
+      "content_length": "77115683",
+      "expected_size": 77115683
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20251229_104937.pkl",
+      "http_status": 200,
+      "content_length": "79917154",
+      "expected_size": 79917154
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20250820_062246.pkl",
+      "http_status": 200,
+      "content_length": "40258321",
+      "expected_size": 40258321
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20251229_182756.pkl",
+      "http_status": 200,
+      "content_length": "94892751",
+      "expected_size": 94892751
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20250820_181402.pkl",
+      "http_status": 200,
+      "content_length": "40531985",
+      "expected_size": 40531985
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20251229_070914.pkl",
+      "http_status": 200,
+      "content_length": "40794269",
+      "expected_size": 40794269
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20250823_025831.pkl",
+      "http_status": 200,
+      "content_length": "40121523",
+      "expected_size": 40121523
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20251229_142733.pkl",
+      "http_status": 200,
+      "content_length": "40805669",
+      "expected_size": 40805669
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20250820_034710.pkl",
+      "http_status": 200,
+      "content_length": "68731043",
+      "expected_size": 68731043
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20251229_223337.pkl",
+      "http_status": 200,
+      "content_length": "40874058",
+      "expected_size": 40874058
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20250823_000646.pkl",
+      "http_status": 200,
+      "content_length": "69586232",
+      "expected_size": 69586232
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20251229_043942.pkl",
+      "http_status": 200,
+      "content_length": "65424100",
+      "expected_size": 65424100
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20250820_152427.pkl",
+      "http_status": 200,
+      "content_length": "70160146",
+      "expected_size": 70160146
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20251229_200207.pkl",
+      "http_status": 200,
+      "content_length": "61805675",
+      "expected_size": 61805675
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20251229_115654.pkl",
+      "http_status": 200,
+      "content_length": "65937368",
+      "expected_size": 65937368
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.5_IE0.5_II0.0_strength0.0_trialCount100_20260113_130143.pkl",
+      "http_status": 200,
+      "content_length": "147461827",
+      "expected_size": 147461827
+    },
+    {
+      "repo_path": "data/EE1.25_EI0.5_IE0.5_II0.0_strength0.0_trialCount100_20260114_111410.pkl",
+      "http_status": 200,
+      "content_length": "146678788",
+      "expected_size": 146678788
+    },
+    {
+      "repo_path": "data/EE1.25_EI0_IE0_II0.0_strength0.0_trialCount100_20260112_054854.pkl",
+      "http_status": 200,
+      "content_length": "154736570",
+      "expected_size": 154736570
+    },
+    {
+      "repo_path": "data/EE1.25_EI0_IE0_II0.0_strength0.0_trialCount100_20260114_041926.pkl",
+      "http_status": 200,
+      "content_length": "167363317",
+      "expected_size": 167363317
+    },
+    {
+      "repo_path": "data/EE1.25_EI0_IE0_II0.0_strength3.2_trialCount100_20260113_101254.pkl",
+      "http_status": 200,
+      "content_length": "159867917",
+      "expected_size": 159867917
+    },
+    {
+      "repo_path": "data/EE1.25_EI0_IE0_II0.0_strength3.2_trialCount100_20260114_082045.pkl",
+      "http_status": 200,
+      "content_length": "169145873",
+      "expected_size": 169145873
+    },
+    {
+      "repo_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260111_231909.pkl",
+      "http_status": 200,
+      "content_length": "152082268",
+      "expected_size": 152082268
+    },
+    {
+      "repo_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260118_224059.pkl",
+      "http_status": 200,
+      "content_length": "139789955",
+      "expected_size": 139789955
+    },
+    {
+      "repo_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260119_083501.pkl",
+      "http_status": 200,
+      "content_length": "132526283",
+      "expected_size": 132526283
+    },
+    {
+      "repo_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260119_133456.pkl",
+      "http_status": 200,
+      "content_length": "113103207",
+      "expected_size": 113103207
+    },
+    {
+      "repo_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260119_184318.pkl",
+      "http_status": 200,
+      "content_length": "143716401",
+      "expected_size": 143716401
+    },
+    {
+      "repo_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount50_20250812_232012.pkl",
+      "http_status": 200,
+      "content_length": "55489052",
+      "expected_size": 55489052
+    },
+    {
+      "repo_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount50_20250813_011252.pkl",
+      "http_status": 200,
+      "content_length": "74621702",
+      "expected_size": 74621702
+    },
+    {
+      "repo_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount50_20250821_004521.pkl",
+      "http_status": 200,
+      "content_length": "51112553",
+      "expected_size": 51112553
+    },
+    {
+      "repo_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount50_20250822_040516.pkl",
+      "http_status": 200,
+      "content_length": "72181509",
+      "expected_size": 72181509
+    },
+    {
+      "repo_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength12.8_trialCount50_20250813_062547.pkl",
+      "http_status": 200,
+      "content_length": "82170998",
+      "expected_size": 82170998
+    },
+    {
+      "repo_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength12.8_trialCount50_20250814_161157.pkl",
+      "http_status": 200,
+      "content_length": "83516539",
+      "expected_size": 83516539
+    },
+    {
+      "repo_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength12.8_trialCount50_20250821_164414.pkl",
+      "http_status": 200,
+      "content_length": "85816153",
+      "expected_size": 85816153
+    },
+    {
+      "repo_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength12.8_trialCount50_20250822_105030.pkl",
+      "http_status": 200,
+      "content_length": "86933614",
+      "expected_size": 86933614
+    },
+    {
+      "repo_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength25.6_trialCount50_20250814_182534.pkl",
+      "http_status": 200,
+      "content_length": "68810836",
+      "expected_size": 68810836
+    },
+    {
+      "repo_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength25.6_trialCount50_20250821_181409.pkl",
+      "http_status": 200,
+      "content_length": "67351282",
+      "expected_size": 67351282
+    },
+    {
+      "repo_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength25.6_trialCount50_20250813_135837.pkl",
+      "http_status": 200,
+      "content_length": "69438022",
+      "expected_size": 69438022
+    },
+    {
+      "repo_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength25.6_trialCount50_20250822_121832.pkl",
+      "http_status": 200,
+      "content_length": "69882701",
+      "expected_size": 69882701
+    },
+    {
+      "repo_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount100_20260113_021055.pkl",
+      "http_status": 200,
+      "content_length": "130127958",
+      "expected_size": 130127958
+    },
+    {
+      "repo_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount100_20260113_065020.pkl",
+      "http_status": 200,
+      "content_length": "134890501",
+      "expected_size": 134890501
+    },
+    {
+      "repo_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount100_20260113_195736.pkl",
+      "http_status": 200,
+      "content_length": "134727134",
+      "expected_size": 134727134
+    },
+    {
+      "repo_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount100_20260114_003453.pkl",
+      "http_status": 200,
+      "content_length": "153401384",
+      "expected_size": 153401384
+    },
+    {
+      "repo_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount50_20250813_020041.pkl",
+      "http_status": 200,
+      "content_length": "67183230",
+      "expected_size": 67183230
+    },
+    {
+      "repo_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount50_20250821_121157.pkl",
+      "http_status": 200,
+      "content_length": "65206654",
+      "expected_size": 65206654
+    },
+    {
+      "repo_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount50_20250813_041548.pkl",
+      "http_status": 200,
+      "content_length": "71368151",
+      "expected_size": 71368151
+    },
+    {
+      "repo_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount50_20250822_063525.pkl",
+      "http_status": 200,
+      "content_length": "65564034",
+      "expected_size": 65564034
+    },
+    {
+      "repo_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength51.2_trialCount50_20250814_153934.pkl",
+      "http_status": 200,
+      "content_length": "52482079",
+      "expected_size": 52482079
+    },
+    {
+      "repo_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength51.2_trialCount50_20250814_200331.pkl",
+      "http_status": 200,
+      "content_length": "54101284",
+      "expected_size": 54101284
+    },
+    {
+      "repo_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength51.2_trialCount50_20250821_191851.pkl",
+      "http_status": 200,
+      "content_length": "53394313",
+      "expected_size": 53394313
+    },
+    {
+      "repo_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength51.2_trialCount50_20250822_132230.pkl",
+      "http_status": 200,
+      "content_length": "53496959",
+      "expected_size": 53496959
+    },
+    {
+      "repo_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength6.4_trialCount50_20250813_042739.pkl",
+      "http_status": 200,
+      "content_length": "83406000",
+      "expected_size": 83406000
+    },
+    {
+      "repo_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength6.4_trialCount50_20250813_070639.pkl",
+      "http_status": 200,
+      "content_length": "74899405",
+      "expected_size": 74899405
+    },
+    {
+      "repo_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength6.4_trialCount50_20250821_144152.pkl",
+      "http_status": 200,
+      "content_length": "82763540",
+      "expected_size": 82763540
+    },
+    {
+      "repo_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength6.4_trialCount50_20250822_085445.pkl",
+      "http_status": 200,
+      "content_length": "85044236",
+      "expected_size": 85044236
+    }
+  ],
+  "anonymous_payload_sample": {
+    "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20250823_025831.pkl",
+    "http_status": 206,
+    "content_range": "bytes 0-31/40121523",
+    "bytes_read": 32,
+    "starts_with_pickle": true,
+    "is_lfs_pointer": false,
+    "sample_sha256": "ec3538888512bad1ad41d48e199a3aef6005e6179ac4c87975e672c4441c2d5b"
+  },
+  "full_content_checks": [
+    {
+      "repo_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20250823_025831.pkl",
+      "http_status": 200,
+      "bytes_read": 40121523,
+      "sha256": "184238979ce2c83ca4cc8ad4c5df0df51f93e9e9cd49c994e297c2afa8ce7b49",
+      "expected_sha256": "184238979ce2c83ca4cc8ad4c5df0df51f93e9e9cd49c994e297c2afa8ce7b49",
+      "checksum_matches": true
+    },
+    {
+      "repo_path": "examples/figure_data/window_750_950.csv",
+      "http_status": 200,
+      "bytes_read": 19509,
+      "sha256": "9c976419576781c038eb86b163889ad9bb58007d21898c51a1da90440c50c3c0",
+      "expected_sha256": "9c976419576781c038eb86b163889ad9bb58007d21898c51a1da90440c50c3c0",
+      "checksum_matches": true
+    },
+    {
+      "repo_path": "examples/figure_data/behavior.csv",
+      "http_status": 200,
+      "bytes_read": 2972,
+      "sha256": "70cc7b3e950e371fbf23e9ed0baec9f65c2a27328f98dc9cd7aa256ac374c4bb",
+      "expected_sha256": "70cc7b3e950e371fbf23e9ed0baec9f65c2a27328f98dc9cd7aa256ac374c4bb",
+      "checksum_matches": true
+    },
+    {
+      "repo_path": "examples/figure_data/window_650_850.csv",
+      "http_status": 200,
+      "bytes_read": 19416,
+      "sha256": "ffe865f56fdc28901b810c9ff4b45d75a31284575442d607239fb67b1902980c",
+      "expected_sha256": "ffe865f56fdc28901b810c9ff4b45d75a31284575442d607239fb67b1902980c",
+      "checksum_matches": true
+    },
+    {
+      "repo_path": "examples/figure_data/window_850_1050.npz",
+      "http_status": 200,
+      "bytes_read": 10116,
+      "sha256": "80920b29c60920512298345f1727d46d4c04469edd4f58baa70cf3321b7b62e2",
+      "expected_sha256": "80920b29c60920512298345f1727d46d4c04469edd4f58baa70cf3321b7b62e2",
+      "checksum_matches": true
+    },
+    {
+      "repo_path": "examples/figure_data/landscape_bin0.4_gamma1.25.csv",
+      "http_status": 200,
+      "bytes_read": 13145,
+      "sha256": "a2c02df0e66461091ddeb4fa6efc357891c82ebac76a1093a9136b07477900cc",
+      "expected_sha256": "a2c02df0e66461091ddeb4fa6efc357891c82ebac76a1093a9136b07477900cc",
+      "checksum_matches": true
+    },
+    {
+      "repo_path": "examples/figure_data/landscape_gamma1.25.csv",
+      "http_status": 200,
+      "bytes_read": 52386,
+      "sha256": "f86cf1bbc0cefc0054a8431fdfeeb8dc396f8c1327dac9a9e442ba61c8ef0445",
+      "expected_sha256": "f86cf1bbc0cefc0054a8431fdfeeb8dc396f8c1327dac9a9e442ba61c8ef0445",
+      "checksum_matches": true
+    },
+    {
+      "repo_path": "examples/figure_data/window_B40_850_1050.npz",
+      "http_status": 200,
+      "bytes_read": 18947,
+      "sha256": "e9613235a11fd969ee451fce6da70a96b70de63fec27b87f8b34dd6b5a4c4e67",
+      "expected_sha256": "e9613235a11fd969ee451fce6da70a96b70de63fec27b87f8b34dd6b5a4c4e67",
+      "checksum_matches": true
+    },
+    {
+      "repo_path": "examples/figure_data/landscape_bin0.4_gamma0.5.npz",
+      "http_status": 200,
+      "bytes_read": 7113,
+      "sha256": "514ecee4486b4ae95a97a749ba227320b3130b76f703c52f823c87d041913242",
+      "expected_sha256": "514ecee4486b4ae95a97a749ba227320b3130b76f703c52f823c87d041913242",
+      "checksum_matches": true
+    },
+    {
+      "repo_path": "examples/figure_data/window_900_1100.csv",
+      "http_status": 200,
+      "bytes_read": 19581,
+      "sha256": "2dcfb98e034638cd8a27e358b60b66c3e931db72f370ffa7dfb1a497565fddce",
+      "expected_sha256": "2dcfb98e034638cd8a27e358b60b66c3e931db72f370ffa7dfb1a497565fddce",
+      "checksum_matches": true
+    },
+    {
+      "repo_path": "examples/figure_data/landscape_gamma0.0.csv",
+      "http_status": 200,
+      "bytes_read": 48695,
+      "sha256": "a0ff3cdacc9c59d067f4f244ed41e958c826c77f686e0f47f434aadcbc58d989",
+      "expected_sha256": "a0ff3cdacc9c59d067f4f244ed41e958c826c77f686e0f47f434aadcbc58d989",
+      "checksum_matches": true
+    },
+    {
+      "repo_path": "examples/figure_data/window_800_1000.npz",
+      "http_status": 200,
+      "bytes_read": 10139,
+      "sha256": "e86bf85bf5a4443510e844552658e3097074441655c2d7ab040221f0d024e5a0",
+      "expected_sha256": "e86bf85bf5a4443510e844552658e3097074441655c2d7ab040221f0d024e5a0",
+      "checksum_matches": true
+    },
+    {
+      "repo_path": "examples/figure_data/window_B40_800_1000.npz",
+      "http_status": 200,
+      "bytes_read": 17494,
+      "sha256": "c6e479f48ae7fd3f0b5e12fa2ac96cd6b5f949d04e03010a59ce96f4155ee3bb",
+      "expected_sha256": "c6e479f48ae7fd3f0b5e12fa2ac96cd6b5f949d04e03010a59ce96f4155ee3bb",
+      "checksum_matches": true
+    },
+    {
+      "repo_path": "examples/figure_data/landscape_bin0.4_gamma0.0.npz",
+      "http_status": 200,
+      "bytes_read": 7137,
+      "sha256": "5b990901863e57bd7f9d8b7078bcf9680b5ae2322f58d282f3fa9a262e5e2467",
+      "expected_sha256": "5b990901863e57bd7f9d8b7078bcf9680b5ae2322f58d282f3fa9a262e5e2467",
+      "checksum_matches": true
+    },
+    {
+      "repo_path": "examples/figure_data/decisions.csv",
+      "http_status": 200,
+      "bytes_read": 475099,
+      "sha256": "bc9025590db5a38f3c6e966701e334fe8c2ce3713ff50fd5a0745f91697b9e77",
+      "expected_sha256": "bc9025590db5a38f3c6e966701e334fe8c2ce3713ff50fd5a0745f91697b9e77",
+      "checksum_matches": true
+    },
+    {
+      "repo_path": "examples/figure_data/window_700_900.csv",
+      "http_status": 200,
+      "bytes_read": 19493,
+      "sha256": "2e876b3f0f180a968550d1bbcaa872568a47d50ededa3cca44bedabb73891702",
+      "expected_sha256": "2e876b3f0f180a968550d1bbcaa872568a47d50ededa3cca44bedabb73891702",
+      "checksum_matches": true
+    },
+    {
+      "repo_path": "examples/figure_data/landscape_gamma0.5.csv",
+      "http_status": 200,
+      "bytes_read": 50287,
+      "sha256": "33b3eeb0eeda2668ba8e25aa87f8f95d781074dcda2b336db979c261f8f78baa",
+      "expected_sha256": "33b3eeb0eeda2668ba8e25aa87f8f95d781074dcda2b336db979c261f8f78baa",
+      "checksum_matches": true
+    },
+    {
+      "repo_path": "examples/figure_data/figure7_monitors.npz",
+      "http_status": 200,
+      "bytes_read": 1015049,
+      "sha256": "60162ba96b9d9a28387cf7b0ab93264e1cde0f0d034064053742074952a9e9f0",
+      "expected_sha256": "60162ba96b9d9a28387cf7b0ab93264e1cde0f0d034064053742074952a9e9f0",
+      "checksum_matches": true
+    },
+    {
+      "repo_path": "examples/figure_data/window_B40_900_1100.npz",
+      "http_status": 200,
+      "bytes_read": 20509,
+      "sha256": "3e65293e0f834f384393e7a22e233b3f01ff6a00058e50671ae05d65c8aae762",
+      "expected_sha256": "3e65293e0f834f384393e7a22e233b3f01ff6a00058e50671ae05d65c8aae762",
+      "checksum_matches": true
+    },
+    {
+      "repo_path": "examples/figure_data/landscape_gamma0.0.npz",
+      "http_status": 200,
+      "bytes_read": 23227,
+      "sha256": "9afc73332e92343effcbacd0a865d9447db1e1e921c5f01d9eb14b083741b0a8",
+      "expected_sha256": "9afc73332e92343effcbacd0a865d9447db1e1e921c5f01d9eb14b083741b0a8",
+      "checksum_matches": true
+    },
+    {
+      "repo_path": "examples/figure_data/window_900_1100.npz",
+      "http_status": 200,
+      "bytes_read": 10114,
+      "sha256": "f1f42b7688696535e751b8d416005f63248f21a43c9577499d6313ea4098b90e",
+      "expected_sha256": "f1f42b7688696535e751b8d416005f63248f21a43c9577499d6313ea4098b90e",
+      "checksum_matches": true
+    },
+    {
+      "repo_path": "examples/figure_data/landscape_bin0.4_gamma0.5.csv",
+      "http_status": 200,
+      "bytes_read": 12731,
+      "sha256": "e03ea7d0f76779684fe08121a47738b34d14860b0459f1473863adb286800a3d",
+      "expected_sha256": "e03ea7d0f76779684fe08121a47738b34d14860b0459f1473863adb286800a3d",
+      "checksum_matches": true
+    },
+    {
+      "repo_path": "examples/figure_data/landscape_gamma0.5.npz",
+      "http_status": 200,
+      "bytes_read": 23895,
+      "sha256": "5affbe90dba9e8909c71ef4b122c7ff0f73aa37f81b581e54d53a2375a31563e",
+      "expected_sha256": "5affbe90dba9e8909c71ef4b122c7ff0f73aa37f81b581e54d53a2375a31563e",
+      "checksum_matches": true
+    },
+    {
+      "repo_path": "examples/figure_data/window_700_900.npz",
+      "http_status": 200,
+      "bytes_read": 10172,
+      "sha256": "2b7ac6fe03ab9bcbf85ff68e6f961e8a1576b862894d70557d5111bfbcd4bffa",
+      "expected_sha256": "2b7ac6fe03ab9bcbf85ff68e6f961e8a1576b862894d70557d5111bfbcd4bffa",
+      "checksum_matches": true
+    },
+    {
+      "repo_path": "examples/figure_data/landscape_bin0.4_gamma0.0.csv",
+      "http_status": 200,
+      "bytes_read": 12352,
+      "sha256": "2f99cf26d90d0d1b92248a0aa79c7af1665cd5f602aa43bf7df68b164e4e76fb",
+      "expected_sha256": "2f99cf26d90d0d1b92248a0aa79c7af1665cd5f602aa43bf7df68b164e4e76fb",
+      "checksum_matches": true
+    },
+    {
+      "repo_path": "examples/figure_data/window_B40_700_900.npz",
+      "http_status": 200,
+      "bytes_read": 15866,
+      "sha256": "ab283fef0628631384e200f39ed2cbf03abe40358dd4f3f3885b2d19c06c12de",
+      "expected_sha256": "ab283fef0628631384e200f39ed2cbf03abe40358dd4f3f3885b2d19c06c12de",
+      "checksum_matches": true
+    },
+    {
+      "repo_path": "examples/figure_data/window_800_1000.csv",
+      "http_status": 200,
+      "bytes_read": 19551,
+      "sha256": "6435458537ccbc0aca47f7807d7c647c364e93322eb25febcdf8a2281a506809",
+      "expected_sha256": "6435458537ccbc0aca47f7807d7c647c364e93322eb25febcdf8a2281a506809",
+      "checksum_matches": true
+    },
+    {
+      "repo_path": "examples/figure_data/window_B40_750_950.npz",
+      "http_status": 200,
+      "bytes_read": 16813,
+      "sha256": "830f6c7792a1f3a4a63771744ef5225d1879d1c9d6ca2bac366529c77a0007e2",
+      "expected_sha256": "830f6c7792a1f3a4a63771744ef5225d1879d1c9d6ca2bac366529c77a0007e2",
+      "checksum_matches": true
+    },
+    {
+      "repo_path": "examples/figure_data/window_650_850.npz",
+      "http_status": 200,
+      "bytes_read": 10203,
+      "sha256": "f348b0b1a975b8bdc1c9376618204ee707bce4c27e237d8e19ea507ca28401e6",
+      "expected_sha256": "f348b0b1a975b8bdc1c9376618204ee707bce4c27e237d8e19ea507ca28401e6",
+      "checksum_matches": true
+    },
+    {
+      "repo_path": "examples/figure_data/window_750_950.npz",
+      "http_status": 200,
+      "bytes_read": 10157,
+      "sha256": "0250b20fac6d93d2af41165b0b23f249ce310ac208cb31a9d5f59d85cb89b896",
+      "expected_sha256": "0250b20fac6d93d2af41165b0b23f249ce310ac208cb31a9d5f59d85cb89b896",
+      "checksum_matches": true
+    },
+    {
+      "repo_path": "examples/figure_data/window_B40_650_850.npz",
+      "http_status": 200,
+      "bytes_read": 14393,
+      "sha256": "fb33ced91e76873ec26389bc0d71d1d156ff0ba2e89b6914a6547d84a236ee5f",
+      "expected_sha256": "fb33ced91e76873ec26389bc0d71d1d156ff0ba2e89b6914a6547d84a236ee5f",
+      "checksum_matches": true
+    },
+    {
+      "repo_path": "examples/figure_data/landscape_gamma1.25.npz",
+      "http_status": 200,
+      "bytes_read": 23977,
+      "sha256": "8308c4e52fead09dfc624591fdf56132ce784a4c7cb9938f2050e8fdcd414c9d",
+      "expected_sha256": "8308c4e52fead09dfc624591fdf56132ce784a4c7cb9938f2050e8fdcd414c9d",
+      "checksum_matches": true
+    },
+    {
+      "repo_path": "examples/figure_data/landscape_bin0.4_gamma1.25.npz",
+      "http_status": 200,
+      "bytes_read": 7102,
+      "sha256": "36e80da3e876158e96d0d988e5c9cf8fe98d774d1613e318184eea3dd4fbbd04",
+      "expected_sha256": "36e80da3e876158e96d0d988e5c9cf8fe98d774d1613e318184eea3dd4fbbd04",
+      "checksum_matches": true
+    },
+    {
+      "repo_path": "examples/figure_data/window_850_1050.csv",
+      "http_status": 200,
+      "bytes_read": 19565,
+      "sha256": "6e84a982cb6ec529a06a8c1d65f7b52b6f858493099793cd4741d00f0ae222d7",
+      "expected_sha256": "6e84a982cb6ec529a06a8c1d65f7b52b6f858493099793cd4741d00f0ae222d7",
+      "checksum_matches": true
+    }
+  ],
+  "full_content_checks_passed": 34,
+  "all_raw_payloads_fully_downloaded": false,
+  "scope": "Anonymous LFS availability/size check for all 77 archived PKLs; full SHA256 checks for one PKL and all manifest-listed small figure arrays/tables plus Figure 7 monitors. No full trajectory archive is published for the separate 442 new validation trials."
+}

@@ -111,9 +111,11 @@
     "pdf": "paper/main.pdf",
     "pages": 26,
     "figures": 11,
-    "source_sha256": "9c5d78e32d2d4c7bca6bbe5302d2f7f296c559b6fda1f6e2e476317a37bb1d87",
-    "pdf_sha256": "6a94716e6fb8d7214756dd7123606bacd4d05fc222df0fbfd6b98d913b6d60ea",
-    "original_templates_preserved": true
+    "source_sha256": "2c013d3d186512533ac5b0ddd2e5eaeae35c884b0806d7620dd6ab9b1a35a0e3",
+    "pdf_sha256": "96dfef346f461371aff30a0e1f8da5dc550c9090377cb86b951028c9c9263c77",
+    "original_templates_preserved": true,
+    "data_access_paragraph_updated_utc": "2026-11-30T17:11:13.001811+00:00",
+    "data_access_build": "TeX Live latexmk exit 0; 26 pages; no overfull boxes or undefined references; changed page 10 visually checked"
   },
   "science": {
     "scalar_confirmation_trials": 360,
@@ -163,5 +165,18 @@
       }
     },
     "scope": "Actual CI on the same40Python inputs. This documentation follow-up changes no runtime or build inputs; interactive Linux/devcontainer and Apple notarization remain unverified."
+  },
+  "public_figure_data": {
+    "audit": "docs/figure_data_access_audit.json",
+    "guide": "docs/figure_data_access.md",
+    "archived_raw_files": 77,
+    "archived_raw_bytes": 6245095700,
+    "anonymous_lfs_objects_available": 77,
+    "anonymous_payload_urls_size_checked": 77,
+    "full_sha256_checks": 34,
+    "full_raw_pkl_sha256_checks": 1,
+    "new_442_validation_full_trajectories_public": false,
+    "data_commit": "dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e",
+    "scope": "Figure retrieval documentation and manifests updated; the 40 verified Python inputs, App binaries, original PKLs and scientific results are unchanged."
   }
 }

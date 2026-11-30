@@ -93,6 +93,7 @@ The codebase is organized under a `src/` package layout:
 - [Core Python API](docs/api.md): supported entry points, units, return values and a small research-copy GABA-decay modification.
 - [Data-format specification](docs/data_format.md): schema version 2, metadata, trial records, time origins, grouping and legacy limitations.
 - [Executable headless example](examples/batch_simulation.py): seed, small batch, PKL reload, summaries, trial-level CSV export and noninteractive figures. After installation, run `python examples/batch_simulation.py` from the checkout root; edit its illustrative constants for your study. One trial per strength checks the workflow, not a scientific effect.
+- [Public figure data and download/replot instructions](docs/figure_data_access.md): per-figure images, small arrays and the 77 archived raw PKLs; includes exact selective Git LFS commands and availability limits.
 - [Current figure audit](docs/figure_audit.md), [captions](docs/captions.md) and [source manifest](docs/current_figure_data_mapping.json): the identified replacement figures and their analysis settings. The [historical mapping](docs/figure_data_mapping.md) describes the earlier screenshots separately.
 - [New Figure 7 demonstration](docs/figure7_replacement.md): recorded monitor arrays, declared settings, event timings and a publication rendering, explicitly separate from the historical figure.
 - [Executable deployment](docs/deployment.md): DM/EL PyInstaller builds and the signing/notarization boundary.
@@ -193,14 +194,13 @@ python src/dessine/apps/DESSiNe_EL.py
 
 The revised figures use the identified cohorts in [the current manifest](docs/current_figure_data_mapping.json). The public [data directory](https://github.com/Tommy7414/DESSiNe/tree/main/data) contains the legacy archive; use the manifest included with this revision, since older releases do not include it. Historical seeds, population sizes, timestep and generating versions remain incomplete, so these files are not a fully specified controlled tutorial experiment. Use the supplied small arrays for the quick replot, checksum-verified PKLs for raw reanalysis, or the separate local simulation example for new data.
 
-After the code-only clone, `git lfs ls-files` can list tracked LFS paths without
-fetching their objects. For raw reanalysis, use the manifest's `source_files` paths and use
-`git lfs pull --include="…" --exclude=""` with only its exact comma-separated
-repository paths (replace the ellipsis). An unfiltered `git lfs pull` can download
-all large example data and is unnecessary for installation or tests.
-[Git LFS documents the skip-smudge setting](https://github.com/git-lfs/git-lfs/blob/main/docs/man/git-lfs-config.adoc).
-GitHub “Download ZIP” can contain LFS pointers instead of actual PKL content;
-pointer text cannot be loaded as a simulation result.
+**Start with [the figure-by-figure data access guide](docs/figure_data_access.md).**
+It links the exact manuscript images, Figure 7 monitors, small plot arrays and
+copy-paste selective Git LFS commands. The 77 archived PKLs used for Figures
+8–11 total 6.25 GB; anonymous access was checked on 1 December 2026. The supplied
+small arrays support replotting without downloading them. GitHub source ZIPs can
+contain LFS pointers rather than PKL payloads. The separate 442 new validation
+trials publish scalar records, not their full rate trajectories.
 
 Open verified files in EL via **Load data and plot** → **choose files**. Fetching
 LFS objects alone does not establish which runs produced a publication figure.

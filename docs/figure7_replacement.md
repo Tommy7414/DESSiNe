@@ -48,8 +48,9 @@ For rerunning, use the recorded Python/dependency versions and script in a fresh
 checkout where `replacement_run/` is absent, or set `OUT` to a new unused
 directory and retain the new script hash. The script refuses to overwrite an
 existing run. No claim of cross-platform bit identity or independent repeat
-verification is made. The authors still need to publish the stated artifacts
-under an immutable release location before claiming public availability.
+verification is made. Published monitor and run-manifest copies are now linked in the
+[public data access guide](figure_data_access.md), with immutable data URLs and
+an anonymous-access check. This does not establish independent simulation replication.
 
 
 ## Final integration

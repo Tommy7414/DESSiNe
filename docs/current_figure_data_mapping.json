@@ -3,9 +3,9 @@
   "source_archive": "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-29/legacy_audit.json",
   "figure7": {
     "dataset_id": "DM-DEMO",
-    "monitor_path": "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/reviewer23/figure7/replacement_run/figure7_monitors.npz",
+    "monitor_path": "examples/figure_data/figure7_monitors.npz",
     "monitor_sha256": "60162ba96b9d9a28387cf7b0ab93264e1cde0f0d034064053742074952a9e9f0",
-    "original_run_manifest": "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/reviewer23/figure7/replacement_run/manifest.json",
+    "original_run_manifest": "examples/figure_data/dm_demo_manifest.json",
     "settings": {
       "kind": "new illustrative replacement, not recovered Figure 7 data",
       "author_research_condition": false,
@@ -71,7 +71,9 @@
       "note": "Existing DM monitors exported solely as the numerical record of this new demonstration. Historical figure mapping stays awaiting_author. This is not schema-v2 PKL or a new simulation runner."
     },
     "simulation_rerun": false,
-    "display_only_reexport": true
+    "display_only_reexport": true,
+    "monitor_download_url": "https://raw.githubusercontent.com/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/examples/figure_data/figure7_monitors.npz",
+    "run_manifest_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/examples/figure_data/dm_demo_manifest.json"
   },
   "colors": {
     "0.0": "#0072B2",
@@ -118,15 +120,15 @@
         "correct_per_second": null
       },
       "files": [
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20250814_184100.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20250820_003556.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20250820_120847.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20251229_002429.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20251229_093042.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20251229_164444.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength0_trialCount50_20250822_210136.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0_IE0_II0.0_strength0.0_trialCount100_20260112_054854.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0_IE0_II0.0_strength0.0_trialCount100_20260114_041926.pkl"
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20250814_184100.pkl",
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20250820_003556.pkl",
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20250820_120847.pkl",
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20251229_002429.pkl",
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20251229_093042.pkl",
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20251229_164444.pkl",
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength0_trialCount50_20250822_210136.pkl",
+        "data/EE1.25_EI0_IE0_II0.0_strength0.0_trialCount100_20260112_054854.pkl",
+        "data/EE1.25_EI0_IE0_II0.0_strength0.0_trialCount100_20260114_041926.pkl"
       ]
     },
     "ARCH-U-12.8": {
@@ -155,12 +157,12 @@
         "correct_per_second": 2.119835205854432
       },
       "files": [
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20250820_044734.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20250820_163146.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20250823_011419.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20251229_053714.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20251229_125431.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20251229_210147.pkl"
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20250820_044734.pkl",
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20250820_163146.pkl",
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20250823_011419.pkl",
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20251229_053714.pkl",
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20251229_125431.pkl",
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20251229_210147.pkl"
       ]
     },
     "ARCH-U-25.6": {
@@ -189,12 +191,12 @@
         "correct_per_second": 2.718203810921743
       },
       "files": [
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20250820_053907.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20250820_172748.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20250823_021126.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20251229_062711.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20251229_134400.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20251229_215049.pkl"
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20250820_053907.pkl",
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20250820_172748.pkl",
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20250823_021126.pkl",
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20251229_062711.pkl",
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20251229_134400.pkl",
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20251229_215049.pkl"
       ]
     },
     "ARCH-U-3.2": {
@@ -223,15 +225,15 @@
         "correct_per_second": 1.14362900908339
       },
       "files": [
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20250814_210612.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20250820_023308.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20250820_134150.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20250822_224651.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20251229_024700.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20251229_104937.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20251229_182756.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0_IE0_II0.0_strength3.2_trialCount100_20260113_101254.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0_IE0_II0.0_strength3.2_trialCount100_20260114_082045.pkl"
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20250814_210612.pkl",
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20250820_023308.pkl",
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20250820_134150.pkl",
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20250822_224651.pkl",
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20251229_024700.pkl",
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20251229_104937.pkl",
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20251229_182756.pkl",
+        "data/EE1.25_EI0_IE0_II0.0_strength3.2_trialCount100_20260113_101254.pkl",
+        "data/EE1.25_EI0_IE0_II0.0_strength3.2_trialCount100_20260114_082045.pkl"
       ]
     },
     "ARCH-U-51.2": {
@@ -260,12 +262,12 @@
         "correct_per_second": 3.700624418693581
       },
       "files": [
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20250820_062246.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20250820_181402.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20250823_025831.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20251229_070914.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20251229_142733.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20251229_223337.pkl"
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20250820_062246.pkl",
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20250820_181402.pkl",
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20250823_025831.pkl",
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20251229_070914.pkl",
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20251229_142733.pkl",
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20251229_223337.pkl"
       ]
     },
     "ARCH-U-6.4": {
@@ -294,12 +296,12 @@
         "correct_per_second": 1.6114013483445375
       },
       "files": [
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20250820_034710.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20250820_152427.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20250823_000646.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20251229_043942.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20251229_115654.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20251229_200207.pkl"
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20250820_034710.pkl",
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20250820_152427.pkl",
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20250823_000646.pkl",
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20251229_043942.pkl",
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20251229_115654.pkl",
+        "data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20251229_200207.pkl"
       ]
     },
     "ARCH-M-0": {
@@ -328,8 +330,8 @@
         "correct_per_second": null
       },
       "files": [
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.5_IE0.5_II0.0_strength0.0_trialCount100_20260113_130143.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.5_IE0.5_II0.0_strength0.0_trialCount100_20260114_111410.pkl"
+        "data/EE1.25_EI0.5_IE0.5_II0.0_strength0.0_trialCount100_20260113_130143.pkl",
+        "data/EE1.25_EI0.5_IE0.5_II0.0_strength0.0_trialCount100_20260114_111410.pkl"
       ]
     },
     "ARCH-S-0": {
@@ -358,15 +360,15 @@
         "correct_per_second": null
       },
       "files": [
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260111_231909.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260118_224059.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260119_083501.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260119_133456.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260119_184318.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount50_20250812_232012.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount50_20250813_011252.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount50_20250821_004521.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount50_20250822_040516.pkl"
+        "data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260111_231909.pkl",
+        "data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260118_224059.pkl",
+        "data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260119_083501.pkl",
+        "data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260119_133456.pkl",
+        "data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260119_184318.pkl",
+        "data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount50_20250812_232012.pkl",
+        "data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount50_20250813_011252.pkl",
+        "data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount50_20250821_004521.pkl",
+        "data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount50_20250822_040516.pkl"
       ]
     },
     "ARCH-S-12.8": {
@@ -395,10 +397,10 @@
         "correct_per_second": 0.868749815278712
       },
       "files": [
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength12.8_trialCount50_20250813_062547.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength12.8_trialCount50_20250814_161157.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength12.8_trialCount50_20250821_164414.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength12.8_trialCount50_20250822_105030.pkl"
+        "data/EE1.25_EI1.25_IE1.25_II0.0_strength12.8_trialCount50_20250813_062547.pkl",
+        "data/EE1.25_EI1.25_IE1.25_II0.0_strength12.8_trialCount50_20250814_161157.pkl",
+        "data/EE1.25_EI1.25_IE1.25_II0.0_strength12.8_trialCount50_20250821_164414.pkl",
+        "data/EE1.25_EI1.25_IE1.25_II0.0_strength12.8_trialCount50_20250822_105030.pkl"
       ]
     },
     "ARCH-S-25.6": {
@@ -427,10 +429,10 @@
         "correct_per_second": 1.3039441703264032
       },
       "files": [
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength25.6_trialCount50_20250813_135837.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength25.6_trialCount50_20250814_182534.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength25.6_trialCount50_20250821_181409.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength25.6_trialCount50_20250822_121832.pkl"
+        "data/EE1.25_EI1.25_IE1.25_II0.0_strength25.6_trialCount50_20250813_135837.pkl",
+        "data/EE1.25_EI1.25_IE1.25_II0.0_strength25.6_trialCount50_20250814_182534.pkl",
+        "data/EE1.25_EI1.25_IE1.25_II0.0_strength25.6_trialCount50_20250821_181409.pkl",
+        "data/EE1.25_EI1.25_IE1.25_II0.0_strength25.6_trialCount50_20250822_121832.pkl"
       ]
     },
     "ARCH-S-3.2": {
@@ -459,14 +461,14 @@
         "correct_per_second": 0.32483807780194784
       },
       "files": [
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount100_20260113_021055.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount100_20260113_065020.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount100_20260113_195736.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount100_20260114_003453.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount50_20250813_020041.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount50_20250813_041548.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount50_20250821_121157.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount50_20250822_063525.pkl"
+        "data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount100_20260113_021055.pkl",
+        "data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount100_20260113_065020.pkl",
+        "data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount100_20260113_195736.pkl",
+        "data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount100_20260114_003453.pkl",
+        "data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount50_20250813_020041.pkl",
+        "data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount50_20250813_041548.pkl",
+        "data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount50_20250821_121157.pkl",
+        "data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount50_20250822_063525.pkl"
       ]
     },
     "ARCH-S-51.2": {
@@ -495,10 +497,10 @@
         "correct_per_second": 2.0186849478775546
       },
       "files": [
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength51.2_trialCount50_20250814_153934.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength51.2_trialCount50_20250814_200331.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength51.2_trialCount50_20250821_191851.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength51.2_trialCount50_20250822_132230.pkl"
+        "data/EE1.25_EI1.25_IE1.25_II0.0_strength51.2_trialCount50_20250814_153934.pkl",
+        "data/EE1.25_EI1.25_IE1.25_II0.0_strength51.2_trialCount50_20250814_200331.pkl",
+        "data/EE1.25_EI1.25_IE1.25_II0.0_strength51.2_trialCount50_20250821_191851.pkl",
+        "data/EE1.25_EI1.25_IE1.25_II0.0_strength51.2_trialCount50_20250822_132230.pkl"
       ]
     },
     "ARCH-S-6.4": {
@@ -527,10 +529,10 @@
         "correct_per_second": 0.5179389685093108
       },
       "files": [
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength6.4_trialCount50_20250813_042739.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength6.4_trialCount50_20250813_070639.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength6.4_trialCount50_20250821_144152.pkl",
-        "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength6.4_trialCount50_20250822_085445.pkl"
+        "data/EE1.25_EI1.25_IE1.25_II0.0_strength6.4_trialCount50_20250813_042739.pkl",
+        "data/EE1.25_EI1.25_IE1.25_II0.0_strength6.4_trialCount50_20250813_070639.pkl",
+        "data/EE1.25_EI1.25_IE1.25_II0.0_strength6.4_trialCount50_20250821_144152.pkl",
+        "data/EE1.25_EI1.25_IE1.25_II0.0_strength6.4_trialCount50_20250822_085445.pkl"
       ]
     },
     "ARCH-U": {
@@ -591,7 +593,7 @@
   },
   "source_files": [
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20250814_184100.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20250814_184100.pkl",
       "sha256": "6f58603e6ed63b9b7541180f7100c0bb748048b575b741cb405470d06cc37b24",
       "size": 84478114,
       "mtime_ns": 1773284262292735447,
@@ -621,10 +623,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20250814_184100.pkl",
+      "lfs_oid": "sha256:6f58603e6ed63b9b7541180f7100c0bb748048b575b741cb405470d06cc37b24",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20250814_184100.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20250814_184100.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20250820_003556.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20250820_003556.pkl",
       "sha256": "08f8daa1c550e3ed936027d9ee97bb8de8f96f807696d5c8f0eb6565c2e965c7",
       "size": 75926060,
       "mtime_ns": 1773284262374960496,
@@ -654,10 +660,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20250820_003556.pkl",
+      "lfs_oid": "sha256:08f8daa1c550e3ed936027d9ee97bb8de8f96f807696d5c8f0eb6565c2e965c7",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20250820_003556.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20250820_003556.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20250820_120847.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20250820_120847.pkl",
       "sha256": "c7490b2eb353ecf56ba37cde83ee49a3369e054321090fdfc18efef8c53daf57",
       "size": 90818212,
       "mtime_ns": 1773284262462225046,
@@ -687,10 +697,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20250820_120847.pkl",
+      "lfs_oid": "sha256:c7490b2eb353ecf56ba37cde83ee49a3369e054321090fdfc18efef8c53daf57",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20250820_120847.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20250820_120847.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20251229_002429.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20251229_002429.pkl",
       "sha256": "7c44f8d0b643d2c809a23edc9c2646480453823e4e859d65e00a4d105d5851f4",
       "size": 84896276,
       "mtime_ns": 1773284262554588808,
@@ -720,10 +734,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20251229_002429.pkl",
+      "lfs_oid": "sha256:7c44f8d0b643d2c809a23edc9c2646480453823e4e859d65e00a4d105d5851f4",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20251229_002429.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20251229_002429.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20251229_093042.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20251229_093042.pkl",
       "sha256": "2352c245f30b35c9ff1caa934ab536524e1a82241a2fb2ed62ca01aecb985362",
       "size": 82794278,
       "mtime_ns": 1773284262638917958,
@@ -753,10 +771,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20251229_093042.pkl",
+      "lfs_oid": "sha256:2352c245f30b35c9ff1caa934ab536524e1a82241a2fb2ed62ca01aecb985362",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20251229_093042.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20251229_093042.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20251229_164444.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20251229_164444.pkl",
       "sha256": "630ebd287bbbafa20cd66779ee19fcfeea8eadbaf76b2347074c953e30745db7",
       "size": 74527263,
       "mtime_ns": 1773284262718526276,
@@ -786,10 +808,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20251229_164444.pkl",
+      "lfs_oid": "sha256:630ebd287bbbafa20cd66779ee19fcfeea8eadbaf76b2347074c953e30745db7",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20251229_164444.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength0.0_trialCount50_20251229_164444.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength0_trialCount50_20250822_210136.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength0_trialCount50_20250822_210136.pkl",
       "sha256": "3059c3361ed57bc0549010a7895226459b4aab5be626fa0e151c3283010a6176",
       "size": 80411101,
       "mtime_ns": 1773284262795528779,
@@ -819,10 +845,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength0_trialCount50_20250822_210136.pkl",
+      "lfs_oid": "sha256:3059c3361ed57bc0549010a7895226459b4aab5be626fa0e151c3283010a6176",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength0_trialCount50_20250822_210136.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength0_trialCount50_20250822_210136.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20250820_044734.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20250820_044734.pkl",
       "sha256": "9638eb727ba1c5a880f74d6ad817cb776bb6cafb7128826a726b54a28b14fc87",
       "size": 53052248,
       "mtime_ns": 1773284262866984401,
@@ -852,10 +882,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20250820_044734.pkl",
+      "lfs_oid": "sha256:9638eb727ba1c5a880f74d6ad817cb776bb6cafb7128826a726b54a28b14fc87",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20250820_044734.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20250820_044734.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20250820_163146.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20250820_163146.pkl",
       "sha256": "7592cf21eeb995cd41310c248b5192aa2500d91dd8da5a38f973c09cab06ad52",
       "size": 53793407,
       "mtime_ns": 1773284262922108880,
@@ -885,10 +919,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20250820_163146.pkl",
+      "lfs_oid": "sha256:7592cf21eeb995cd41310c248b5192aa2500d91dd8da5a38f973c09cab06ad52",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20250820_163146.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20250820_163146.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20250823_011419.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20250823_011419.pkl",
       "sha256": "8853aafedd63cbdd3783bb6e383c091f8b9bca38de35db43a6abf65cfc45616a",
       "size": 55469629,
       "mtime_ns": 1773284262981623523,
@@ -918,10 +956,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20250823_011419.pkl",
+      "lfs_oid": "sha256:8853aafedd63cbdd3783bb6e383c091f8b9bca38de35db43a6abf65cfc45616a",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20250823_011419.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20250823_011419.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20251229_053714.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20251229_053714.pkl",
       "sha256": "6497d94e79e455584fda16fd36a3d5e76b59d592013e0342c8c5b6364f9e4e43",
       "size": 54500366,
       "mtime_ns": 1773284263050136577,
@@ -951,10 +993,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20251229_053714.pkl",
+      "lfs_oid": "sha256:6497d94e79e455584fda16fd36a3d5e76b59d592013e0342c8c5b6364f9e4e43",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20251229_053714.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20251229_053714.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20251229_125431.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20251229_125431.pkl",
       "sha256": "509e77dca12f43c82987007c06c03705fbed77dc8527fe2804318c7f64dd43ff",
       "size": 53474114,
       "mtime_ns": 1773284263380628285,
@@ -984,10 +1030,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20251229_125431.pkl",
+      "lfs_oid": "sha256:509e77dca12f43c82987007c06c03705fbed77dc8527fe2804318c7f64dd43ff",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20251229_125431.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20251229_125431.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20251229_210147.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20251229_210147.pkl",
       "sha256": "c30ee1a9e4c244ec4a971614b3a4d0f5928b54dbfa0daf743a1211700c2c0a05",
       "size": 55925748,
       "mtime_ns": 1773284263434299960,
@@ -1017,10 +1067,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20251229_210147.pkl",
+      "lfs_oid": "sha256:c30ee1a9e4c244ec4a971614b3a4d0f5928b54dbfa0daf743a1211700c2c0a05",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20251229_210147.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength12.8_trialCount50_20251229_210147.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20250820_053907.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20250820_053907.pkl",
       "sha256": "3dc2ac3a405b8e5230e54405caeb13bcf03d69155aa1c64a7d1a4744fd4fafc1",
       "size": 45834286,
       "mtime_ns": 1773284263487893343,
@@ -1050,10 +1104,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20250820_053907.pkl",
+      "lfs_oid": "sha256:3dc2ac3a405b8e5230e54405caeb13bcf03d69155aa1c64a7d1a4744fd4fafc1",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20250820_053907.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20250820_053907.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20250820_172748.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20250820_172748.pkl",
       "sha256": "4a39540d03ff14327baf9c85bb1b50f04c88d8d06d252414a1d015fdb2f05d58",
       "size": 45640439,
       "mtime_ns": 1773284263533885618,
@@ -1083,10 +1141,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20250820_172748.pkl",
+      "lfs_oid": "sha256:4a39540d03ff14327baf9c85bb1b50f04c88d8d06d252414a1d015fdb2f05d58",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20250820_172748.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20250820_172748.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20250823_021126.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20250823_021126.pkl",
       "sha256": "acd9c7718350473b45f7a5188cc01e574a581648a80750349869e1195806791d",
       "size": 46415839,
       "mtime_ns": 1773284263585927279,
@@ -1116,10 +1178,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20250823_021126.pkl",
+      "lfs_oid": "sha256:acd9c7718350473b45f7a5188cc01e574a581648a80750349869e1195806791d",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20250823_021126.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20250823_021126.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20251229_062711.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20251229_062711.pkl",
       "sha256": "c3710c9a23fc8ef430a0c33e3b224cdbb2dc74587e6828ade8e083183e8af9d2",
       "size": 46541241,
       "mtime_ns": 1773284263636055840,
@@ -1149,10 +1215,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20251229_062711.pkl",
+      "lfs_oid": "sha256:c3710c9a23fc8ef430a0c33e3b224cdbb2dc74587e6828ade8e083183e8af9d2",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20251229_062711.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20251229_062711.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20251229_134400.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20251229_134400.pkl",
       "sha256": "e3c898665ebc7a11c4196d925d1d69f571fe739d7164ee2e36ea41ae745558b5",
       "size": 46347390,
       "mtime_ns": 1773284263689938684,
@@ -1182,10 +1252,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20251229_134400.pkl",
+      "lfs_oid": "sha256:e3c898665ebc7a11c4196d925d1d69f571fe739d7164ee2e36ea41ae745558b5",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20251229_134400.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20251229_134400.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20251229_215049.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20251229_215049.pkl",
       "sha256": "199c3847b3a101493378a760ac2d610feae4299ffa990d792b2b91b36d41fcb5",
       "size": 46073733,
       "mtime_ns": 1773284263742486016,
@@ -1215,10 +1289,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20251229_215049.pkl",
+      "lfs_oid": "sha256:199c3847b3a101493378a760ac2d610feae4299ffa990d792b2b91b36d41fcb5",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20251229_215049.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength25.6_trialCount50_20251229_215049.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20250814_210612.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20250814_210612.pkl",
       "sha256": "b8d59989830be5179bb46977886ed1f8e455b33721c7b474bb2eb3b89739f00d",
       "size": 80711464,
       "mtime_ns": 1773284263820083358,
@@ -1248,10 +1326,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20250814_210612.pkl",
+      "lfs_oid": "sha256:b8d59989830be5179bb46977886ed1f8e455b33721c7b474bb2eb3b89739f00d",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20250814_210612.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20250814_210612.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20250820_023308.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20250820_023308.pkl",
       "sha256": "35fb732e23580518f3dbb9fc4bf2a973f925208cb737313d08426e695618fa12",
       "size": 78909832,
       "mtime_ns": 1773284263975699336,
@@ -1281,10 +1363,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20250820_023308.pkl",
+      "lfs_oid": "sha256:35fb732e23580518f3dbb9fc4bf2a973f925208cb737313d08426e695618fa12",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20250820_023308.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20250820_023308.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20250820_134150.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20250820_134150.pkl",
       "sha256": "bf3ecd63653da6316823523c4946b6611a2449f4709a8286dc14a2ca51235f92",
       "size": 78126898,
       "mtime_ns": 1773284264061484791,
@@ -1314,10 +1400,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20250820_134150.pkl",
+      "lfs_oid": "sha256:bf3ecd63653da6316823523c4946b6611a2449f4709a8286dc14a2ca51235f92",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20250820_134150.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20250820_134150.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20250822_224651.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20250822_224651.pkl",
       "sha256": "311bda75622e721ec6abfe5c6ac736a5e0905dbbc14340907aaf66e884d37730",
       "size": 77617556,
       "mtime_ns": 1773284264153947137,
@@ -1347,10 +1437,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20250822_224651.pkl",
+      "lfs_oid": "sha256:311bda75622e721ec6abfe5c6ac736a5e0905dbbc14340907aaf66e884d37730",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20250822_224651.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20250822_224651.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20251229_024700.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20251229_024700.pkl",
       "sha256": "30771bf96eae14e87f15c4bcc7bae5c660a5d1f2506fb6b437c3a761f1a3a714",
       "size": 77115683,
       "mtime_ns": 1773284264450321756,
@@ -1380,10 +1474,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20251229_024700.pkl",
+      "lfs_oid": "sha256:30771bf96eae14e87f15c4bcc7bae5c660a5d1f2506fb6b437c3a761f1a3a714",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20251229_024700.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20251229_024700.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20251229_104937.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20251229_104937.pkl",
       "sha256": "8e99d77421a9bec4d1d24c98b40dc00d87c8a50b2d6b91cfb38af711293c35a2",
       "size": 79917154,
       "mtime_ns": 1773284264625310237,
@@ -1413,10 +1511,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20251229_104937.pkl",
+      "lfs_oid": "sha256:8e99d77421a9bec4d1d24c98b40dc00d87c8a50b2d6b91cfb38af711293c35a2",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20251229_104937.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20251229_104937.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20251229_182756.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20251229_182756.pkl",
       "sha256": "399a519bc0edb926c7f8bf41125d35cfc5ff29572679726aa34a447f8fac30cd",
       "size": 94892751,
       "mtime_ns": 1773284264794871545,
@@ -1446,10 +1548,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20251229_182756.pkl",
+      "lfs_oid": "sha256:399a519bc0edb926c7f8bf41125d35cfc5ff29572679726aa34a447f8fac30cd",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20251229_182756.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength3.2_trialCount50_20251229_182756.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20250820_062246.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20250820_062246.pkl",
       "sha256": "f5ae1e7bfd1732a8a443e13db35e5d1ca7b5668049a1fc2d9b33b5ee68c2a321",
       "size": 40258321,
       "mtime_ns": 1773284264852058001,
@@ -1479,10 +1585,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20250820_062246.pkl",
+      "lfs_oid": "sha256:f5ae1e7bfd1732a8a443e13db35e5d1ca7b5668049a1fc2d9b33b5ee68c2a321",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20250820_062246.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20250820_062246.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20250820_181402.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20250820_181402.pkl",
       "sha256": "eb46674d92854f5afc4e0edb23d1b29f98f03f0a3018ec252fd4e555eca7ffd6",
       "size": 40531985,
       "mtime_ns": 1773284264988157185,
@@ -1512,10 +1622,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20250820_181402.pkl",
+      "lfs_oid": "sha256:eb46674d92854f5afc4e0edb23d1b29f98f03f0a3018ec252fd4e555eca7ffd6",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20250820_181402.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20250820_181402.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20250823_025831.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20250823_025831.pkl",
       "sha256": "184238979ce2c83ca4cc8ad4c5df0df51f93e9e9cd49c994e297c2afa8ce7b49",
       "size": 40121523,
       "mtime_ns": 1773284265387989579,
@@ -1545,10 +1659,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20250823_025831.pkl",
+      "lfs_oid": "sha256:184238979ce2c83ca4cc8ad4c5df0df51f93e9e9cd49c994e297c2afa8ce7b49",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20250823_025831.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20250823_025831.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20251229_070914.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20251229_070914.pkl",
       "sha256": "a19ffdfb76cfffc37a76861b10d4a5f742ada0bb55d129ec4cb9c8c5732d35e9",
       "size": 40794269,
       "mtime_ns": 1773284265440293367,
@@ -1578,10 +1696,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20251229_070914.pkl",
+      "lfs_oid": "sha256:a19ffdfb76cfffc37a76861b10d4a5f742ada0bb55d129ec4cb9c8c5732d35e9",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20251229_070914.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20251229_070914.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20251229_142733.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20251229_142733.pkl",
       "sha256": "3a35451899e576e0277fb202acc7f40c6d69871a948efd38190f5cb849b94125",
       "size": 40805669,
       "mtime_ns": 1773284265498852919,
@@ -1611,10 +1733,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20251229_142733.pkl",
+      "lfs_oid": "sha256:3a35451899e576e0277fb202acc7f40c6d69871a948efd38190f5cb849b94125",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20251229_142733.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20251229_142733.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20251229_223337.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20251229_223337.pkl",
       "sha256": "36654d928d89ddcf9e8f775c92d50fb750f09eb78c8a39e82ab5f27aa487cac6",
       "size": 40874058,
       "mtime_ns": 1773284265543733726,
@@ -1644,10 +1770,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20251229_223337.pkl",
+      "lfs_oid": "sha256:36654d928d89ddcf9e8f775c92d50fb750f09eb78c8a39e82ab5f27aa487cac6",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20251229_223337.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength51.2_trialCount50_20251229_223337.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20250820_034710.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20250820_034710.pkl",
       "sha256": "ed6dafab9834000d10fba807ea0ce2cf755c3ed6947fba09dd34033f687ab991",
       "size": 68731043,
       "mtime_ns": 1773284265625217518,
@@ -1677,10 +1807,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20250820_034710.pkl",
+      "lfs_oid": "sha256:ed6dafab9834000d10fba807ea0ce2cf755c3ed6947fba09dd34033f687ab991",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20250820_034710.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20250820_034710.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20250820_152427.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20250820_152427.pkl",
       "sha256": "623e5f3553a549a7a8e88b64f4e0007daf2004a0644457cef05839a0668b7dbf",
       "size": 70160146,
       "mtime_ns": 1773284265694634955,
@@ -1710,10 +1844,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20250820_152427.pkl",
+      "lfs_oid": "sha256:623e5f3553a549a7a8e88b64f4e0007daf2004a0644457cef05839a0668b7dbf",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20250820_152427.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20250820_152427.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20250823_000646.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20250823_000646.pkl",
       "sha256": "1d3ba1f89f82cde4e02ad629fb36f204669421dfd65f6853998b165bc46c2b16",
       "size": 69586232,
       "mtime_ns": 1773284265760076357,
@@ -1743,10 +1881,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20250823_000646.pkl",
+      "lfs_oid": "sha256:1d3ba1f89f82cde4e02ad629fb36f204669421dfd65f6853998b165bc46c2b16",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20250823_000646.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20250823_000646.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20251229_043942.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20251229_043942.pkl",
       "sha256": "c7ca9e1b9e862e148afbb36d2a7b17f2aed119c9837db17bad8e1bc1a648350e",
       "size": 65424100,
       "mtime_ns": 1773284265832916199,
@@ -1776,10 +1918,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20251229_043942.pkl",
+      "lfs_oid": "sha256:c7ca9e1b9e862e148afbb36d2a7b17f2aed119c9837db17bad8e1bc1a648350e",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20251229_043942.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20251229_043942.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20251229_115654.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20251229_115654.pkl",
       "sha256": "c8821c37b2e57c627495763c4d367e1027bf2b0e6871ae1696e73d9f0abb557e",
       "size": 65937368,
       "mtime_ns": 1773284265915091622,
@@ -1809,10 +1955,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20251229_115654.pkl",
+      "lfs_oid": "sha256:c8821c37b2e57c627495763c4d367e1027bf2b0e6871ae1696e73d9f0abb557e",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20251229_115654.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20251229_115654.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20251229_200207.pkl",
+      "path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20251229_200207.pkl",
       "sha256": "2f6403a4096fc7d537e0ad551e33fd07edc805cbde46dd01c1a78ae60dd0a48e",
       "size": 61805675,
       "mtime_ns": 1773284266000045153,
@@ -1842,10 +1992,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20251229_200207.pkl",
+      "lfs_oid": "sha256:2f6403a4096fc7d537e0ad551e33fd07edc805cbde46dd01c1a78ae60dd0a48e",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20251229_200207.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.0_IE0.0_II0.0_strength6.4_trialCount50_20251229_200207.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.5_IE0.5_II0.0_strength0.0_trialCount100_20260113_130143.pkl",
+      "path": "data/EE1.25_EI0.5_IE0.5_II0.0_strength0.0_trialCount100_20260113_130143.pkl",
       "sha256": "a273f1e86a76fa960a04665ba82406e9947aab251054ebcc6f563974ffcfcbf5",
       "size": 147461827,
       "mtime_ns": 1773284266226951002,
@@ -1873,10 +2027,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.5_IE0.5_II0.0_strength0.0_trialCount100_20260113_130143.pkl",
+      "lfs_oid": "sha256:a273f1e86a76fa960a04665ba82406e9947aab251054ebcc6f563974ffcfcbf5",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.5_IE0.5_II0.0_strength0.0_trialCount100_20260113_130143.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.5_IE0.5_II0.0_strength0.0_trialCount100_20260113_130143.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0.5_IE0.5_II0.0_strength0.0_trialCount100_20260114_111410.pkl",
+      "path": "data/EE1.25_EI0.5_IE0.5_II0.0_strength0.0_trialCount100_20260114_111410.pkl",
       "sha256": "67aa01a77d2d03f526d6f0f4fd50f903243bdf389f29fbb1c5a734aacac1e56f",
       "size": 146678788,
       "mtime_ns": 1773284266784731604,
@@ -1904,10 +2062,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0.5_IE0.5_II0.0_strength0.0_trialCount100_20260114_111410.pkl",
+      "lfs_oid": "sha256:67aa01a77d2d03f526d6f0f4fd50f903243bdf389f29fbb1c5a734aacac1e56f",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.5_IE0.5_II0.0_strength0.0_trialCount100_20260114_111410.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0.5_IE0.5_II0.0_strength0.0_trialCount100_20260114_111410.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0_IE0_II0.0_strength0.0_trialCount100_20260112_054854.pkl",
+      "path": "data/EE1.25_EI0_IE0_II0.0_strength0.0_trialCount100_20260112_054854.pkl",
       "sha256": "4add1898e77dba3bfc71b3ee3cd3f16d3e575e7e5d37347dbd66b6e428c28a29",
       "size": 154736570,
       "mtime_ns": 1773284266969139333,
@@ -1935,10 +2097,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0_IE0_II0.0_strength0.0_trialCount100_20260112_054854.pkl",
+      "lfs_oid": "sha256:4add1898e77dba3bfc71b3ee3cd3f16d3e575e7e5d37347dbd66b6e428c28a29",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0_IE0_II0.0_strength0.0_trialCount100_20260112_054854.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0_IE0_II0.0_strength0.0_trialCount100_20260112_054854.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0_IE0_II0.0_strength0.0_trialCount100_20260114_041926.pkl",
+      "path": "data/EE1.25_EI0_IE0_II0.0_strength0.0_trialCount100_20260114_041926.pkl",
       "sha256": "3f8b3c6ff721a9f18509ad244887c7fb7b8deb60230a5a6d5991fc2cd761f1ee",
       "size": 167363317,
       "mtime_ns": 1773284267186463931,
@@ -1966,10 +2132,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0_IE0_II0.0_strength0.0_trialCount100_20260114_041926.pkl",
+      "lfs_oid": "sha256:3f8b3c6ff721a9f18509ad244887c7fb7b8deb60230a5a6d5991fc2cd761f1ee",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0_IE0_II0.0_strength0.0_trialCount100_20260114_041926.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0_IE0_II0.0_strength0.0_trialCount100_20260114_041926.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0_IE0_II0.0_strength3.2_trialCount100_20260113_101254.pkl",
+      "path": "data/EE1.25_EI0_IE0_II0.0_strength3.2_trialCount100_20260113_101254.pkl",
       "sha256": "9fef6ad94b0c0fd6d68b7183cb506878ac8e35461171335496a1502874cd2de8",
       "size": 159867917,
       "mtime_ns": 1773284267633754030,
@@ -1997,10 +2167,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0_IE0_II0.0_strength3.2_trialCount100_20260113_101254.pkl",
+      "lfs_oid": "sha256:9fef6ad94b0c0fd6d68b7183cb506878ac8e35461171335496a1502874cd2de8",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0_IE0_II0.0_strength3.2_trialCount100_20260113_101254.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0_IE0_II0.0_strength3.2_trialCount100_20260113_101254.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI0_IE0_II0.0_strength3.2_trialCount100_20260114_082045.pkl",
+      "path": "data/EE1.25_EI0_IE0_II0.0_strength3.2_trialCount100_20260114_082045.pkl",
       "sha256": "bb96267b098074b01686f3c01b0f4912e7b718400928100835647530a928aef2",
       "size": 169145873,
       "mtime_ns": 1773284267881123474,
@@ -2028,10 +2202,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI0_IE0_II0.0_strength3.2_trialCount100_20260114_082045.pkl",
+      "lfs_oid": "sha256:bb96267b098074b01686f3c01b0f4912e7b718400928100835647530a928aef2",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0_IE0_II0.0_strength3.2_trialCount100_20260114_082045.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI0_IE0_II0.0_strength3.2_trialCount100_20260114_082045.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260111_231909.pkl",
+      "path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260111_231909.pkl",
       "sha256": "fde67d76caf99dc6d84f038f1d85c53a367ab27c4be567b85fa52f2ab3f0f8fa",
       "size": 152082268,
       "mtime_ns": 1773284268874680324,
@@ -2059,10 +2237,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260111_231909.pkl",
+      "lfs_oid": "sha256:fde67d76caf99dc6d84f038f1d85c53a367ab27c4be567b85fa52f2ab3f0f8fa",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260111_231909.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260111_231909.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260118_224059.pkl",
+      "path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260118_224059.pkl",
       "sha256": "8dd34a7cf57d805c385cdd9909a5612082240ef548852b6cd448add88fc0b594",
       "size": 139789955,
       "mtime_ns": 1773284269077637506,
@@ -2090,10 +2272,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260118_224059.pkl",
+      "lfs_oid": "sha256:8dd34a7cf57d805c385cdd9909a5612082240ef548852b6cd448add88fc0b594",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260118_224059.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260118_224059.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260119_083501.pkl",
+      "path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260119_083501.pkl",
       "sha256": "6f5b8d5469e9c87d8ece80d94def723e18ccbae8368fb58411ff0f5be0f51671",
       "size": 132526283,
       "mtime_ns": 1773284269252661779,
@@ -2121,10 +2307,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260119_083501.pkl",
+      "lfs_oid": "sha256:6f5b8d5469e9c87d8ece80d94def723e18ccbae8368fb58411ff0f5be0f51671",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260119_083501.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260119_083501.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260119_133456.pkl",
+      "path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260119_133456.pkl",
       "sha256": "db180e2a9d53e49035a9e9845153146623db690e735f0e54d69313d494acb8a3",
       "size": 113103207,
       "mtime_ns": 1773284269440472496,
@@ -2152,10 +2342,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260119_133456.pkl",
+      "lfs_oid": "sha256:db180e2a9d53e49035a9e9845153146623db690e735f0e54d69313d494acb8a3",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260119_133456.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260119_133456.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260119_184318.pkl",
+      "path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260119_184318.pkl",
       "sha256": "2be3f950b65b81030ecbc1d2bc1af28c6ac47950bdb28357da1f0c7d555e0c41",
       "size": 143716401,
       "mtime_ns": 1773284269677663642,
@@ -2183,10 +2377,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260119_184318.pkl",
+      "lfs_oid": "sha256:2be3f950b65b81030ecbc1d2bc1af28c6ac47950bdb28357da1f0c7d555e0c41",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260119_184318.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount100_20260119_184318.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount50_20250812_232012.pkl",
+      "path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount50_20250812_232012.pkl",
       "sha256": "469881f35ae755b9f813bdfaa249f76253465c2616d3d8673dcc0bfa2d110bfe",
       "size": 55489052,
       "mtime_ns": 1773284269729001089,
@@ -2216,10 +2414,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount50_20250812_232012.pkl",
+      "lfs_oid": "sha256:469881f35ae755b9f813bdfaa249f76253465c2616d3d8673dcc0bfa2d110bfe",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount50_20250812_232012.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount50_20250812_232012.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount50_20250813_011252.pkl",
+      "path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount50_20250813_011252.pkl",
       "sha256": "b6c2b23f980cf370269226b703ce9419e261323dbedf47a00dd71ac1b02b6ef7",
       "size": 74621702,
       "mtime_ns": 1773284269800269542,
@@ -2249,10 +2451,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount50_20250813_011252.pkl",
+      "lfs_oid": "sha256:b6c2b23f980cf370269226b703ce9419e261323dbedf47a00dd71ac1b02b6ef7",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount50_20250813_011252.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount50_20250813_011252.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount50_20250821_004521.pkl",
+      "path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount50_20250821_004521.pkl",
       "sha256": "3ddec2971f47e52ef02a31b938926d1de57b860c566dd06d3f65b26b10c0641f",
       "size": 51112553,
       "mtime_ns": 1773284269851275069,
@@ -2282,10 +2488,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount50_20250821_004521.pkl",
+      "lfs_oid": "sha256:3ddec2971f47e52ef02a31b938926d1de57b860c566dd06d3f65b26b10c0641f",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount50_20250821_004521.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount50_20250821_004521.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount50_20250822_040516.pkl",
+      "path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount50_20250822_040516.pkl",
       "sha256": "90adcfecd69795f3eb29b6ec26fc0ffc94549b2d1a8540617a0002a07c1cba98",
       "size": 72181509,
       "mtime_ns": 1773284269930834511,
@@ -2315,10 +2525,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount50_20250822_040516.pkl",
+      "lfs_oid": "sha256:90adcfecd69795f3eb29b6ec26fc0ffc94549b2d1a8540617a0002a07c1cba98",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount50_20250822_040516.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength0.0_trialCount50_20250822_040516.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength12.8_trialCount50_20250813_062547.pkl",
+      "path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength12.8_trialCount50_20250813_062547.pkl",
       "sha256": "838ad8598d1fc0b49d4fdbd8e567241d25d083af102296092b7d0a76a78ec033",
       "size": 82170998,
       "mtime_ns": 1773284270016707425,
@@ -2348,10 +2562,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength12.8_trialCount50_20250813_062547.pkl",
+      "lfs_oid": "sha256:838ad8598d1fc0b49d4fdbd8e567241d25d083af102296092b7d0a76a78ec033",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength12.8_trialCount50_20250813_062547.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength12.8_trialCount50_20250813_062547.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength12.8_trialCount50_20250814_161157.pkl",
+      "path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength12.8_trialCount50_20250814_161157.pkl",
       "sha256": "1f5d35c36a9a8e29e3b2f626ee45064a1950c95693c8473e3112bc4cf4f8a88e",
       "size": 83516539,
       "mtime_ns": 1773284270117077214,
@@ -2381,10 +2599,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength12.8_trialCount50_20250814_161157.pkl",
+      "lfs_oid": "sha256:1f5d35c36a9a8e29e3b2f626ee45064a1950c95693c8473e3112bc4cf4f8a88e",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength12.8_trialCount50_20250814_161157.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength12.8_trialCount50_20250814_161157.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength12.8_trialCount50_20250821_164414.pkl",
+      "path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength12.8_trialCount50_20250821_164414.pkl",
       "sha256": "4dc5ba28ec2e0007f5a1865fc2cc8e61b78a719d67a1e576259fb5dc900916dc",
       "size": 85816153,
       "mtime_ns": 1773284270208739137,
@@ -2414,10 +2636,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength12.8_trialCount50_20250821_164414.pkl",
+      "lfs_oid": "sha256:4dc5ba28ec2e0007f5a1865fc2cc8e61b78a719d67a1e576259fb5dc900916dc",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength12.8_trialCount50_20250821_164414.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength12.8_trialCount50_20250821_164414.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength12.8_trialCount50_20250822_105030.pkl",
+      "path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength12.8_trialCount50_20250822_105030.pkl",
       "sha256": "bf8229f1fd9c7d6a88f98da3fbba893152067994bc936f4e37f6ee715faf23e5",
       "size": 86933614,
       "mtime_ns": 1773284270286970276,
@@ -2447,10 +2673,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength12.8_trialCount50_20250822_105030.pkl",
+      "lfs_oid": "sha256:bf8229f1fd9c7d6a88f98da3fbba893152067994bc936f4e37f6ee715faf23e5",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength12.8_trialCount50_20250822_105030.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength12.8_trialCount50_20250822_105030.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength25.6_trialCount50_20250813_135837.pkl",
+      "path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength25.6_trialCount50_20250813_135837.pkl",
       "sha256": "cadb583163bd8964017f1c45447e87495ffced892d7c572083c692c144edb2ec",
       "size": 69438022,
       "mtime_ns": 1773284270357955643,
@@ -2480,10 +2710,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength25.6_trialCount50_20250813_135837.pkl",
+      "lfs_oid": "sha256:cadb583163bd8964017f1c45447e87495ffced892d7c572083c692c144edb2ec",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength25.6_trialCount50_20250813_135837.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength25.6_trialCount50_20250813_135837.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength25.6_trialCount50_20250814_182534.pkl",
+      "path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength25.6_trialCount50_20250814_182534.pkl",
       "sha256": "eb15ecea1ee4f2b49f8c831e2fe4c63d70a38155e845c4693c5618c0989d8bd9",
       "size": 68810836,
       "mtime_ns": 1773284270451756334,
@@ -2513,10 +2747,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength25.6_trialCount50_20250814_182534.pkl",
+      "lfs_oid": "sha256:eb15ecea1ee4f2b49f8c831e2fe4c63d70a38155e845c4693c5618c0989d8bd9",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength25.6_trialCount50_20250814_182534.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength25.6_trialCount50_20250814_182534.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength25.6_trialCount50_20250821_181409.pkl",
+      "path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength25.6_trialCount50_20250821_181409.pkl",
       "sha256": "34653ec12a7686b2b7343fbb09161a5bd1b68026d20d3086ffd40e59e9a40c05",
       "size": 67351282,
       "mtime_ns": 1773284270522946203,
@@ -2546,10 +2784,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength25.6_trialCount50_20250821_181409.pkl",
+      "lfs_oid": "sha256:34653ec12a7686b2b7343fbb09161a5bd1b68026d20d3086ffd40e59e9a40c05",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength25.6_trialCount50_20250821_181409.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength25.6_trialCount50_20250821_181409.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength25.6_trialCount50_20250822_121832.pkl",
+      "path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength25.6_trialCount50_20250822_121832.pkl",
       "sha256": "858d5473ff8566e5701b7d26cf948025cc4291cb0e82ff24213eb859b9a121f2",
       "size": 69882701,
       "mtime_ns": 1773284270615596509,
@@ -2579,10 +2821,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength25.6_trialCount50_20250822_121832.pkl",
+      "lfs_oid": "sha256:858d5473ff8566e5701b7d26cf948025cc4291cb0e82ff24213eb859b9a121f2",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength25.6_trialCount50_20250822_121832.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength25.6_trialCount50_20250822_121832.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount100_20260113_021055.pkl",
+      "path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount100_20260113_021055.pkl",
       "sha256": "26ce3f07a14a020b597d2ff3fc4cc4c43f021e96ecf96e329c28da3fc29c9ee3",
       "size": 130127958,
       "mtime_ns": 1773284271204667300,
@@ -2610,10 +2856,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount100_20260113_021055.pkl",
+      "lfs_oid": "sha256:26ce3f07a14a020b597d2ff3fc4cc4c43f021e96ecf96e329c28da3fc29c9ee3",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount100_20260113_021055.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount100_20260113_021055.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount100_20260113_065020.pkl",
+      "path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount100_20260113_065020.pkl",
       "sha256": "f085f404caa9aad695b921af363463bc667fab81bdb5874fa8ab6026644bb036",
       "size": 134890501,
       "mtime_ns": 1773284271392782019,
@@ -2641,10 +2891,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount100_20260113_065020.pkl",
+      "lfs_oid": "sha256:f085f404caa9aad695b921af363463bc667fab81bdb5874fa8ab6026644bb036",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount100_20260113_065020.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount100_20260113_065020.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount100_20260113_195736.pkl",
+      "path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount100_20260113_195736.pkl",
       "sha256": "7a0e87ddbddf2b8e900a545006285fbcd40e2ecc8f9a886dbfab42d69d17e23e",
       "size": 134727134,
       "mtime_ns": 1773284271552732244,
@@ -2672,10 +2926,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount100_20260113_195736.pkl",
+      "lfs_oid": "sha256:7a0e87ddbddf2b8e900a545006285fbcd40e2ecc8f9a886dbfab42d69d17e23e",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount100_20260113_195736.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount100_20260113_195736.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount100_20260114_003453.pkl",
+      "path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount100_20260114_003453.pkl",
       "sha256": "42e7e2dac4dedf86c062aa037fb80a1a4df641ee1df5423612eacd7f7448df83",
       "size": 153401384,
       "mtime_ns": 1773284272168480308,
@@ -2703,10 +2961,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount100_20260114_003453.pkl",
+      "lfs_oid": "sha256:42e7e2dac4dedf86c062aa037fb80a1a4df641ee1df5423612eacd7f7448df83",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount100_20260114_003453.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount100_20260114_003453.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount50_20250813_020041.pkl",
+      "path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount50_20250813_020041.pkl",
       "sha256": "29602dd083b3cbcec0faa17e207939e91e78624c4cce12a7b63496a64127fda4",
       "size": 67183230,
       "mtime_ns": 1773284272297685099,
@@ -2736,10 +2998,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount50_20250813_020041.pkl",
+      "lfs_oid": "sha256:29602dd083b3cbcec0faa17e207939e91e78624c4cce12a7b63496a64127fda4",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount50_20250813_020041.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount50_20250813_020041.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount50_20250813_041548.pkl",
+      "path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount50_20250813_041548.pkl",
       "sha256": "599da4c22af8f51c7c424deadf5a7d2dfb96c0cc2dd4de4f684aab3c638b6da5",
       "size": 71368151,
       "mtime_ns": 1773284272472047157,
@@ -2769,10 +3035,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount50_20250813_041548.pkl",
+      "lfs_oid": "sha256:599da4c22af8f51c7c424deadf5a7d2dfb96c0cc2dd4de4f684aab3c638b6da5",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount50_20250813_041548.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount50_20250813_041548.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount50_20250821_121157.pkl",
+      "path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount50_20250821_121157.pkl",
       "sha256": "fbb5d67fcaed57503b7b1169e76eea949288b4e109d13ece53b1760f0a26cc56",
       "size": 65206654,
       "mtime_ns": 1773284272652322434,
@@ -2802,10 +3072,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount50_20250821_121157.pkl",
+      "lfs_oid": "sha256:fbb5d67fcaed57503b7b1169e76eea949288b4e109d13ece53b1760f0a26cc56",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount50_20250821_121157.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount50_20250821_121157.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount50_20250822_063525.pkl",
+      "path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount50_20250822_063525.pkl",
       "sha256": "f24c17a30e8d466e991cfe4e4b5a63ec498d9a50aab09439e638c69d2e2080a0",
       "size": 65564034,
       "mtime_ns": 1773284272798416996,
@@ -2835,10 +3109,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount50_20250822_063525.pkl",
+      "lfs_oid": "sha256:f24c17a30e8d466e991cfe4e4b5a63ec498d9a50aab09439e638c69d2e2080a0",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount50_20250822_063525.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength3.2_trialCount50_20250822_063525.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength51.2_trialCount50_20250814_153934.pkl",
+      "path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength51.2_trialCount50_20250814_153934.pkl",
       "sha256": "159cddd0fb06c3ba8e6a8ffb3d035bd739c1743c0b766c8ec883bae249e8d744",
       "size": 52482079,
       "mtime_ns": 1773284272913717249,
@@ -2868,10 +3146,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength51.2_trialCount50_20250814_153934.pkl",
+      "lfs_oid": "sha256:159cddd0fb06c3ba8e6a8ffb3d035bd739c1743c0b766c8ec883bae249e8d744",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength51.2_trialCount50_20250814_153934.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength51.2_trialCount50_20250814_153934.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength51.2_trialCount50_20250814_200331.pkl",
+      "path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength51.2_trialCount50_20250814_200331.pkl",
       "sha256": "bcb3e0b2deab1cd6492fa36a40c1ec8fb41c4e0c4c183c94808d2938531d4f18",
       "size": 54101284,
       "mtime_ns": 1773284273020144800,
@@ -2901,10 +3183,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength51.2_trialCount50_20250814_200331.pkl",
+      "lfs_oid": "sha256:bcb3e0b2deab1cd6492fa36a40c1ec8fb41c4e0c4c183c94808d2938531d4f18",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength51.2_trialCount50_20250814_200331.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength51.2_trialCount50_20250814_200331.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength51.2_trialCount50_20250821_191851.pkl",
+      "path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength51.2_trialCount50_20250821_191851.pkl",
       "sha256": "ec3e125fa363077cd950c31c8c55d4a47fe99e20fabbf2d654b83c5416257d01",
       "size": 53394313,
       "mtime_ns": 1773284273172657960,
@@ -2934,10 +3220,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength51.2_trialCount50_20250821_191851.pkl",
+      "lfs_oid": "sha256:ec3e125fa363077cd950c31c8c55d4a47fe99e20fabbf2d654b83c5416257d01",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength51.2_trialCount50_20250821_191851.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength51.2_trialCount50_20250821_191851.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength51.2_trialCount50_20250822_132230.pkl",
+      "path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength51.2_trialCount50_20250822_132230.pkl",
       "sha256": "2ca5dd94f16b3de24de854ea97d478a3abd7c0672248e19bb1f040675585e10f",
       "size": 53496959,
       "mtime_ns": 1773284273264242881,
@@ -2967,10 +3257,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength51.2_trialCount50_20250822_132230.pkl",
+      "lfs_oid": "sha256:2ca5dd94f16b3de24de854ea97d478a3abd7c0672248e19bb1f040675585e10f",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength51.2_trialCount50_20250822_132230.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength51.2_trialCount50_20250822_132230.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength6.4_trialCount50_20250813_042739.pkl",
+      "path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength6.4_trialCount50_20250813_042739.pkl",
       "sha256": "867a188fbec24dc5b47846b440f47b953ea4813703b4bcf49edccc138147c100",
       "size": 83406000,
       "mtime_ns": 1773284273402540793,
@@ -3000,10 +3294,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength6.4_trialCount50_20250813_042739.pkl",
+      "lfs_oid": "sha256:867a188fbec24dc5b47846b440f47b953ea4813703b4bcf49edccc138147c100",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength6.4_trialCount50_20250813_042739.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength6.4_trialCount50_20250813_042739.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength6.4_trialCount50_20250813_070639.pkl",
+      "path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength6.4_trialCount50_20250813_070639.pkl",
       "sha256": "a7518158b1f5e5d20816e1fba9b7c3b63cf6e91e9d068f0f08ba43f57bbe672a",
       "size": 74899405,
       "mtime_ns": 1773284273515891029,
@@ -3033,10 +3331,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength6.4_trialCount50_20250813_070639.pkl",
+      "lfs_oid": "sha256:a7518158b1f5e5d20816e1fba9b7c3b63cf6e91e9d068f0f08ba43f57bbe672a",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength6.4_trialCount50_20250813_070639.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength6.4_trialCount50_20250813_070639.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength6.4_trialCount50_20250821_144152.pkl",
+      "path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength6.4_trialCount50_20250821_144152.pkl",
       "sha256": "0bbe4257edc45af57c190604b03d2770e6af522e322210750bb823cede66c7ac",
       "size": 82763540,
       "mtime_ns": 1773284273660999291,
@@ -3066,10 +3368,14 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength6.4_trialCount50_20250821_144152.pkl",
+      "lfs_oid": "sha256:0bbe4257edc45af57c190604b03d2770e6af522e322210750bb823cede66c7ac",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength6.4_trialCount50_20250821_144152.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength6.4_trialCount50_20250821_144152.pkl"
     },
     {
-      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/data/EE1.25_EI1.25_IE1.25_II0.0_strength6.4_trialCount50_20250822_085445.pkl",
+      "path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength6.4_trialCount50_20250822_085445.pkl",
       "sha256": "f5001c92bef3b03295d5ab9ce975b493fa50d7c2a38f515c9eb943b356880697",
       "size": 85044236,
       "mtime_ns": 1773284274151208221,
@@ -3099,7 +3405,11 @@
         "dt_ms",
         "schema_version",
         "source_sha256"
-      ]
+      ],
+      "repository_path": "data/EE1.25_EI1.25_IE1.25_II0.0_strength6.4_trialCount50_20250822_085445.pkl",
+      "lfs_oid": "sha256:f5001c92bef3b03295d5ab9ce975b493fa50d7c2a38f515c9eb943b356880697",
+      "blob_url": "https://github.com/Tommy7414/DESSiNe/blob/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength6.4_trialCount50_20250822_085445.pkl",
+      "download_url": "https://media.githubusercontent.com/media/Tommy7414/DESSiNe/dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e/data/EE1.25_EI1.25_IE1.25_II0.0_strength6.4_trialCount50_20250822_085445.pkl"
     }
   ],
   "scalar_summary_source": "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-29/legacy_audit.json",
@@ -3886,5 +4196,114 @@
       "supplied_source": "/Users/Jer_ry/Desktop/plot/Fig5_DESSiNe_EL.png",
       "verified_generated_asset": "manuscript/figures_minimal/review2/Fig5_DESSiNe_EL.png"
     }
-  ]
+  ],
+  "figure_access": {
+    "7": {
+      "dataset_ids": [
+        "DM-DEMO"
+      ],
+      "raw_dataset_ids": [],
+      "cached_repo_paths": [
+        "examples/figure_data/figure7_monitors.npz",
+        "examples/figure_data/dm_demo_manifest.json"
+      ],
+      "image_repo_path": "paper/figures/Fig1_DESSiNe_EL.png",
+      "replot_note": "Recorded DM monitor export; examples/publication_figures.py covers Figures 8–11 only."
+    },
+    "8": {
+      "dataset_ids": [
+        "ARCH-S-0"
+      ],
+      "raw_dataset_ids": [
+        "ARCH-S-0"
+      ],
+      "cached_repo_paths": [
+        "examples/figure_data/landscape_gamma1.25.npz"
+      ],
+      "image_repo_path": "paper/figures/Fig2_DESSiNe_EL.png"
+    },
+    "9": {
+      "dataset_ids": [
+        "ARCH-S-0"
+      ],
+      "raw_dataset_ids": [
+        "ARCH-S-0"
+      ],
+      "cached_repo_paths": [
+        "examples/figure_data/window_B40_650_850.npz",
+        "examples/figure_data/window_B40_700_900.npz",
+        "examples/figure_data/window_B40_750_950.npz",
+        "examples/figure_data/window_B40_800_1000.npz",
+        "examples/figure_data/window_B40_850_1050.npz",
+        "examples/figure_data/window_B40_900_1100.npz"
+      ],
+      "image_repo_path": "paper/figures/Fig3_DESSiNe_EL.png"
+    },
+    "10": {
+      "dataset_ids": [
+        "ARCH-U-0",
+        "ARCH-M-0",
+        "ARCH-S-0"
+      ],
+      "raw_dataset_ids": [
+        "ARCH-U-0",
+        "ARCH-M-0",
+        "ARCH-S-0"
+      ],
+      "cached_repo_paths": [
+        "examples/figure_data/landscape_bin0.4_gamma0.0.npz",
+        "examples/figure_data/landscape_bin0.4_gamma0.5.npz",
+        "examples/figure_data/landscape_bin0.4_gamma1.25.npz"
+      ],
+      "image_repo_path": "paper/figures/Fig4_DESSiNe_EL.png"
+    },
+    "11": {
+      "dataset_ids": [
+        "ARCH-U",
+        "ARCH-S"
+      ],
+      "raw_dataset_ids": [
+        "ARCH-U-0",
+        "ARCH-U-3.2",
+        "ARCH-U-6.4",
+        "ARCH-U-12.8",
+        "ARCH-U-25.6",
+        "ARCH-U-51.2",
+        "ARCH-S-0",
+        "ARCH-S-3.2",
+        "ARCH-S-6.4",
+        "ARCH-S-12.8",
+        "ARCH-S-25.6",
+        "ARCH-S-51.2"
+      ],
+      "cached_repo_paths": [
+        "examples/figure_data/behavior.csv",
+        "examples/figure_data/decisions.csv"
+      ],
+      "image_repo_path": "paper/figures/Fig5_DESSiNe_EL.png"
+    }
+  },
+  "public_data_access": {
+    "repository_url": "https://github.com/Tommy7414/DESSiNe",
+    "data_revision": "dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e",
+    "documentation": "docs/figure_data_access.md",
+    "paths_relative_to": "repository root; source_files[].path and datasets[].files are actionable checkout paths",
+    "raw_archive_files": 77,
+    "raw_archive_bytes": 6245095700,
+    "small_data_directory": "examples/figure_data",
+    "anonymous_access_evidence": "docs/figure_data_access_audit.json",
+    "historical_only_fields": [
+      "source_archive",
+      "scalar_summary_source",
+      "source_sha256",
+      "parent_manifest_sha256",
+      "parent_review2_manifest_sha256",
+      "manuscript_figures[].supplied_source",
+      "manuscript_figures[].verified_generated_asset"
+    ],
+    "historical_only_note": "Original generation/audit provenance is retained as recorded, including private workspace paths and earlier source hashes. These fields are not download instructions or hashes of the current checkout. Public raw inputs are source_files; published numerical summaries are examples/figure_data/behavior.csv and decisions.csv.",
+    "new_validation_scalars": "validation/reviewer-final/science",
+    "new_validation_raw_trajectories_public": false,
+    "scope": "The 77 archived PKLs support Figures 8–11. The separate 360 confirmation plus 82 fine-step trials publish scalar records and analysis, not their full rate trajectories. Historical missing metadata remain unknown."
+  }
 }

@@ -16,7 +16,9 @@ These are new identified exports, not recovered numerical sources of the submitt
 
 The old screenshot audit remains in [figure_audit_historical.md](figure_audit_historical.md). Legacy `figure_data_mapping.json` intentionally continues to describe unidentified historical screenshot sources; it is not the adopted manuscript map.
 
-## Reproduction
+## Public data and reproduction
+
+Use the [per-figure data access guide](figure_data_access.md) for direct image/data links, the exact selective LFS commands and the public-data boundaries. The union of the raw archived inputs is 77 PKLs (6.25 GB).
 
 ```bash
 python examples/publication_figures.py --output publication-output
