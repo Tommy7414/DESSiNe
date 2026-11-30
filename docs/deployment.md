@@ -34,7 +34,7 @@ no model equations or numerical settings are changed by these specs.
 The workflow [.github/workflows/macos-bundle-check.yml](../.github/workflows/macos-bundle-check.yml) builds
 both apps and uploads inspectable archives. Its artifacts are explicitly marked
 `adhoc`; it has read-only repository permissions and does not publish releases.
-Remote execution is still required before reporting the new workflow as passing.
+Remote execution has now succeeded: [macOS run 46460336687](https://github.com/Tommy7414/DESSiNe/actions/runs/46460336687) built both applications, verified strict signatures and extracted ZIPs, and uploaded the artifact. The actual runner was macOS 26.7.2 ARM64 with Python 3.11.9; the separately verified local release archives were built on macOS 14.4.1 ARM64 with Python 3.11.13. These are distinct build records.
 
 The official repository already has a multi-platform, tag-triggered release
 workflow. Keep it when integrating these changes. The exact minimal
@@ -46,8 +46,7 @@ archive names and release job. A patched full copy and its source hash are in th
 macOS evidence directory. Apply the patch to the matching official checkout with
 `git apply --check pyinstaller/official-release-workflow.patch` followed by
 `git apply pyinstaller/official-release-workflow.patch`; inspect conflicts if the
-upstream file has changed. No release workflow was triggered or published here.
-Signing/notarization must still be completed before distributing trusted releases.
+upstream file has changed. The v*-triggered legacy workflow is retained. The current reviewer release uses the separately verified archives under `release-1.2.4`; it does not imply new Windows/Linux binary verification. Developer ID signing/notarization remain separate incomplete steps.
 
 ## Archive without changing the signed bundle
 
@@ -154,9 +153,13 @@ python -m pip install -r pyinstaller/requirements-build.txt
 python scripts/build_macos_apps.py --output build/reviewer-macos
 ```
 
-Use a fresh build output directory. The helper measures source hashes, creates both apps, verifies deep signatures, archives with `ditto`, and verifies signatures after extraction. `scripts/verify_frozen_source.py` additionally compares packaged project modules, entry points and declared image/icon assets to the exact source. Local results are recorded in `docs/final_verification.json` after execution. These checks do not establish Developer ID notarization, fresh-browser-download Gatekeeper acceptance or remote CI success. The existing tag-triggered release workflow is retained when integrating the macOS archive fix; no release was triggered here.
+Use a fresh build output directory. The helper measures source hashes, creates both apps, verifies deep signatures, archives with `ditto`, and verifies signatures after extraction. `scripts/verify_frozen_source.py` additionally compares packaged project modules, entry points and declared image/icon assets to the exact source. Local results are recorded in `docs/final_verification.json` after execution. These checks do not establish Developer ID notarization or fresh-browser-download Gatekeeper acceptance. Remote build success is supported separately by the actual Actions record linked above. The existing tag-triggered multi-platform workflow remains available; the current release packages the verified macOS archives.
 
 
 ## Reviewer revision 1.2.4 locations
 
 Current local applications are `dist/DESSiNe_DMApp.app` and `dist/DESSiNe_ELApp.app`; the prior applications are retained under `dist/archive/`. Compressed reviewer archives and checksums are under `dist/releases/1.2.4/`. Window titles and bundle version metadata identify1.2.4. App bundles are build artifacts, not Git source files. The reviewer delivery includes both App ZIPs, the source revision, manuscript and private response document separately. A Git source push does not publish a new Zenodo archive or Developer ID notarization.
+
+## Public release and evidence
+
+The [1.2.4 release](https://github.com/Tommy7414/DESSiNe/releases/tag/release-1.2.4) provides both macOS ARM64 ad-hoc App ZIPs, the Python wheel, an explicit source snapshot, SHA256 checksums and verification evidence. [The release status table](release_1.2.4.md) distinguishes archive integrity, actual native launch, remote builds, Developer ID signing and notarization. The [public figure-data guide](figure_data_access.md) provides raw-data and replot instructions. A private reviewer-response document is not a public release asset.

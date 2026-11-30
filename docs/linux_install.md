@@ -1,11 +1,16 @@
 # Linux installation (Python 3.11)
 
-**Validation status, 2026-11-30:** Linux installation, offscreen Qt startup and
-headless simulation were **not executed** in this revision session. The host is
-macOS 14.4.1 ARM64; Docker 28.1.1 is installed, but its existing `desktop-linux`
-daemon cannot be reached. The actual commands, exit codes and official PyPI
-release metadata are in the [Linux validation record](../validation/2026-11-30/reviewer23/linux/README.md).
-The instructions below are a documented retest procedure, not a Linux pass claim.
+**Validation status, 2026-12-01:** Ubuntu GitHub Actions installed the pinned
+package and passed all **118 numerical/offscreen tests** with no failures,
+errors or skipped tests; see [run 46460295948](https://github.com/Tommy7414/DESSiNe/actions/runs/46460295948)
+and the [integrated verification record](final_verification.json). This is
+remote installation and headless/offscreen evidence, not a complete interactive
+Linux desktop session or reproduction of the reviewer's original VSCode
+container error. The original local Docker attempt still could not reach its
+daemon; that historical record is retained in the
+[Linux validation record](../validation/2026-11-30/reviewer23/linux/README.md).
+The desktop and container commands below are retest instructions whose specific
+interactive behavior has not been established by the Ubuntu CI.
 
 ## Platform and wheel selection
 

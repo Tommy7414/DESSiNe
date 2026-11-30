@@ -146,3 +146,7 @@
 日期資料夾保留各輪科學研究及工程稽核，不能只因檔名含 current 就認為它是最新程式的測試。歷史 GUI／build／test 紀錄與目前 source identity 必須區分。
 
 `.coverage`、`.pytest_cache/`、`__pycache__/`、`.DS_Store`、`build/` 和 `paper/build/` 是自動產物／快取。`.app` 內的 Python、Qt、Brian2 及 NumPy／SciPy libraries 是完整套件的一部分；不要把套件內部當作上述研究證據目錄。
+
+## Version 1.2.4 public distribution
+
+`docs/release_1.2.4.md` records the public download location, actual evidence and incomplete platform/signing checks. `.zenodo.json` supplies machine-readable software metadata to the existing Zenodo release integration; it preserves the prior public creator name and does not reuse an old DOI. Neither file is runtime code.

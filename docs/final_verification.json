@@ -111,11 +111,13 @@
     "pdf": "paper/main.pdf",
     "pages": 26,
     "figures": 11,
-    "source_sha256": "2c013d3d186512533ac5b0ddd2e5eaeae35c884b0806d7620dd6ab9b1a35a0e3",
-    "pdf_sha256": "96dfef346f461371aff30a0e1f8da5dc550c9090377cb86b951028c9c9263c77",
+    "source_sha256": "a529fbb8c63e469eb9d87cdce76e272c0c8f5d9d2931fc6374a5ed7822234133",
+    "pdf_sha256": "43e38ae8c10c7b68e972c28798d9e979a79f8425c65dab077b9647ec120bb133",
     "original_templates_preserved": true,
     "data_access_paragraph_updated_utc": "2026-11-30T17:11:13.001811+00:00",
-    "data_access_build": "TeX Live latexmk exit 0; 26 pages; no overfull boxes or undefined references; changed page 10 visually checked"
+    "data_access_build": "TeX Live latexmk exit 0; 26 pages; no overfull boxes or undefined references; changed page 10 visually checked",
+    "release_followup_updated_utc": "2026-11-30T17:28:23.283447+00:00",
+    "release_followup_build": "TeX Live latexmk exit 0; author Method clarification, actual remote QC and current distribution scope; 26 pages, no overfull boxes, undefined references or author? labels."
   },
   "science": {
     "scalar_confirmation_trials": 360,
@@ -178,5 +180,14 @@
     "new_442_validation_full_trajectories_public": false,
     "data_commit": "dfeb6ff8d1098048e1b2d41c80b89fbfa0caa92e",
     "scope": "Figure retrieval documentation and manifests updated; the 40 verified Python inputs, App binaries, original PKLs and scientific results are unchanged."
+  },
+  "release_preparation": {
+    "tag": "release-1.2.4",
+    "verified_runtime_tag": "reviewer-v1.2.4-r2",
+    "unchanged_python_inputs": 40,
+    "assets": "Both macOS14.4.1 ARM64 local ad-hoc App ZIPs, wheel, source snapshot, SHA256 checksums and verification record.",
+    "developer_id_signing": false,
+    "apple_notarized": false,
+    "interactive_linux": false
   }
 }

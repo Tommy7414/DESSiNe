@@ -1,0 +1,21 @@
+{
+  "title": "DESSiNe 1.2.4: reviewer revision",
+  "version": "1.2.4",
+  "upload_type": "software",
+  "license": "mit",
+  "language": "eng",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Jerry Tsai"
+    }
+  ],
+  "description": "Brian2-based spiking decision-network software. This revision provides corrected figure analysis, documented raw-data access, automated QC evidence and verified macOS ARM64 application archives. macOS archives are ad-hoc signed and not notarized. Whole-network numerical convergence, calibrated BSI behavior and complete quantitative replication of published models are not established.",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Tommy7414/DESSiNe/tree/release-1.2.4",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ]
+}

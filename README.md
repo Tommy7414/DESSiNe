@@ -1,6 +1,6 @@
 # DESSiNe 1.2.4 reviewer revision
 
-Pinned reviewer source: `reviewer-v1.2.4-r2`. [Numerical QC for this tag](https://github.com/Tommy7414/DESSiNe/actions/workflows/numerical-tests.yml?query=branch%3Areviewer-v1.2.4-r2) records the remote result after the source push.
+**[Download verified version 1.2.4](https://github.com/Tommy7414/DESSiNe/releases/tag/release-1.2.4)** — macOS ARM64 DM/EL archives, Python wheel, source snapshot and SHA256 checksums. Release tag: `release-1.2.4`; runtime matches `reviewer-v1.2.4-r2`. See [release verification and remaining limits](docs/release_1.2.4.md).
 
 For file roles and current versus historical outputs, see [the file guide](docs/files_guide.md). Both current macOS apps are placed directly in `dist/`; use the version shown in their window titles.
 
@@ -155,23 +155,22 @@ Docker daemon was unreachable; the numerical-QC workflow is a separate offscreen
 
 ### Option A: Prebuilt apps and release verification
 
-The inspected macOS v1.2.3 EL archive loses Qt framework symlinks and fails
-strict bundle verification after extraction. Rebuilt local DM/EL apps and
-symlink-preserving packaging address that defect, but they remain ad-hoc signed,
-without Developer ID notarization. A working local launch is not Gatekeeper
-approval for a downloaded release. Use the source/wheel route while a corrected,
-verified release is pending, and see [deployment and diagnostics](docs/deployment.md)
-for the actual build/test scope. Disabling macOS security is not an installation
-step.
+Use the **[1.2.4 release](https://github.com/Tommy7414/DESSiNe/releases/tag/release-1.2.4)**, which provides the corrected macOS archives.
+The old 1.2.3 macOS ZIP lost Qt symbolic links; its retained historical assets
+should not be used to evaluate this revision.
 
-1. Go to the GitHub **Releases** page of this repository.
-2. Download the packaged app for your OS:
-   - macOS: `DESSiNe_DMApp-<version>-macos.zip`, `DESSiNe_ELApp-<version>-macos.zip`
-   - Windows: `DESSiNe_DMApp-<version>-windows-x64.zip`, `DESSiNe_ELApp-<version>-windows-x64.zip`
-   - Linux: `DESSiNe_DMApp-<version>-linux-x64.zip`, `DESSiNe_ELApp-<version>-linux-x64.zip`
-3. Unzip and launch:
-   - macOS: check the release's CPU architecture, signing/notarization status and verification record before launch; report a damaged-app error with the exact asset name.
-   - Windows/Linux: run the extracted executable
+| Download | Verified scope |
+|---|---|
+| [DM for macOS ARM64](https://github.com/Tommy7414/DESSiNe/releases/download/release-1.2.4/DESSiNe_DMApp-1.2.4-macos-arm64-adhoc.zip) | macOS 14.4.1 ARM64 local native launch; strict signatures and ZIP round trip |
+| [EL for macOS ARM64](https://github.com/Tommy7414/DESSiNe/releases/download/release-1.2.4/DESSiNe_ELApp-1.2.4-macos-arm64-adhoc.zip) | Same verification as DM |
+| [Python wheel, source and SHA256SUMS](https://github.com/Tommy7414/DESSiNe/releases/tag/release-1.2.4) | Fresh wheel installation; Ubuntu numerical/offscreen CI |
+
+Both App archives are **ad-hoc signed, not Developer ID signed or notarized**.
+Strict signature integrity does not imply Gatekeeper approval. See
+[deployment and diagnostics](docs/deployment.md) before launch. Source/wheel
+installation remains available for systems that cannot use these bundles.
+New Windows/Linux standalone binaries are not included in this verified release;
+use source/wheel installation rather than old binary assets.
 
 > The DM app is for real-time inspection (single trial).  
 > The EL app is for batch runs and plotting (multi-trial summaries, with optional `.pkl` saving/loading).

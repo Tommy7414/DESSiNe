@@ -97,6 +97,10 @@ DESSiNe retains explicit neuron-level spikes and receptor-specific synaptic dyna
 
 DESSiNe implements an adapted spiking decision network with conductance-inspired synaptic interactions, drawing on the models of Wang et al.\ \citep{Wang2013}, Lo et al.\ \citep{Lo2015}, and Liu et al.\ \citep{Liu2021}. The network comprises two competing excitatory populations (ExcR and ExcL), two corresponding inhibitory populations (InhR and InhL), and a non-selective excitatory population (NSE). Neuronal dynamics follow leaky integrate-and-fire equations, with synaptic interactions mediated by AMPA, NMDA, and GABA$_A$ receptors. These components are implemented using Brian2 neuron groups and synaptic connections. The cited studies provide the scientific motivation; numerical identity with their full models has not been established.
 
+The baseline synaptic coefficients were empirically tuned within a network architecture informed by Wang et al.\ \citep{Wang2013} and Lo et al.\ \citep{Lo2015}. The tuning aimed to maintain low spontaneous activity before stimulation, enable stimulus-driven competition between the decision-selective populations, and sustain choice-selective activity following stimulus withdrawal.
+
+These coefficients are expressed in the dimensionless model units of the implementation and provide a reference configuration for exploring attractor-like decision dynamics, rather than physically calibrated conductances or universally optimal parameter values.
+
 For the decision-selective excitatory populations, the executable Brian2 membrane variable is dimensionless ($v:1$), with dynamics
 \[
 \frac{dv}{dt}=\frac{I+I_{se}+I_{si}+I_{snse}+I_{bsi}-(v-v_0)}{\tau}.
@@ -217,7 +221,7 @@ DESSiNe is implemented in Python, using Brian2 for spiking neural network simula
 
 The default network contains 500 neurons: 60 in each of the two decision-selective excitatory populations, 50 in each inhibitory population, and 280 in the non-selective excitatory population. Additional control populations are included when top-down modulation is enabled. These population sizes are user-configurable rather than fixed biological population counts.
 
-The network configuration was informed by Wang et al.\ \citep{Wang2013}, with population ratios and synaptic conductances further adjusted empirically to support characteristic attractor-like decision dynamics. Specifically, the reference configuration was selected to maintain low spontaneous activity without excessive recurrent amplification, permit stimulus-driven competition and divergence between the decision-selective populations, and sustain choice-selective activity following stimulus withdrawal. These dynamical properties are consistent with recurrent attractor models of perceptual decision-making \citep{Wong2006,Wang2013}. The default settings therefore provide a practical starting point for simulation rather than a universally optimal network configuration.
+The empirically tuned reference configuration is described in Method. Its dimensionless coefficients provide a practical starting point for parameter exploration; they are not physically calibrated conductances.
 
 \subsubsection*{Module Design}
 
@@ -344,8 +348,12 @@ trajectory alignment, compatible metadata-based merging, and short actual
 Brian2 simulations. The local execution record, source hashes, JUnit output
 and coverage are supplied with the supplementary validation package. Coverage
 does not represent complete interactive GUI or cross-platform verification.
-A Numerical QC workflow is provided; a successful remote execution of this
-revised numerical test suite has not been verified.
+The Numerical QC workflow passed all 118 tests on Ubuntu with no failures,
+errors or skipped tests. The corresponding source revision and execution record
+are linked in \path{docs/final_verification.json}. A separate macOS workflow
+successfully built both applications, verified strict signatures before and
+after ZIP extraction, and uploaded the artifacts. These results do not establish
+interactive Linux desktop compatibility or Apple notarization.
 
 The four functional checks are retained here rather than in Example Usage:
 \begin{enumerate}
@@ -454,7 +462,7 @@ Users can request support by opening an issue in the project repository and are 
 \section*{(2) Availability}
 \vspace{0.5cm}
 \section*{Operating system}
-The source targets macOS, Windows and Linux. Verification reported here is bounded by the supplied local macOS records; interactive Linux desktop verification was not completed, and cross-platform numerical equivalence has not been established. The public GitHub repository and Releases page distribute source and platform-specific standalone assets. Bundle availability does not establish application-launch compatibility, macOS signing or notarization; see \path{docs/deployment.md}. The revised local checkout is distinct from those historical release assets.
+The source targets macOS, Windows and Linux. Version 1.2.4 was checked through local macOS 14.4.1 ARM64 application launches and Ubuntu installation/offscreen numerical CI. The current release provides macOS ARM64 application archives and a Python wheel/source route; new Windows and Linux standalone binaries are not included in this verified release. Interactive Linux desktop behavior and cross-platform numerical equivalence remain unverified. The macOS archives preserve symbolic links and pass strict signature verification, but use ad-hoc signatures and are not Apple-notarized; see \path{docs/deployment.md}.
 
 \section*{Programming language}
 Python 3.11 is the verified environment; current package metadata requires Python $\geq3.11$. Other Python versions require separate verification.
@@ -472,7 +480,7 @@ Chung-Chuan Lo -- Contributor (writing, review).
 
 \section*{Software location:}
 
-This reviewer revision is version 1.2.4, with local macOS builds checked against the revised source. The source is identified by the Git tag \texttt{reviewer-v1.2.4-r2}. A new Zenodo archive for this revision has not yet been published. The archive details below identify the earlier version 1.2.3 release.
+This reviewer revision is version 1.2.4. Its release source is identified by the Git tag \texttt{release-1.2.4}; the runtime matches the verified \texttt{reviewer-v1.2.4-r2} revision. The current application archives, Python wheel, source snapshot, checksums and verification records are provided at \url{https://github.com/Tommy7414/DESSiNe/releases/tag/release-1.2.4}. A new Zenodo archive is checked separately; until a new record is confirmed, the archive details below identify the earlier version 1.2.3 release.
 
 {\bf Archive} (historical release metadata supplied by the authors; the present revision is not yet archived)
 
