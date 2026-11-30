@@ -1,6 +1,6 @@
 # DESSiNe 1.2.4 reviewer revision
 
-Pinned reviewer source: `reviewer-v1.2.4`. [Numerical QC for this tag](https://github.com/Tommy7414/DESSiNe/actions/workflows/numerical-tests.yml?query=branch%3Areviewer-v1.2.4) records the remote result after the source push.
+Pinned reviewer source: `reviewer-v1.2.4-r1`. [Numerical QC for this tag](https://github.com/Tommy7414/DESSiNe/actions/workflows/numerical-tests.yml?query=branch%3Areviewer-v1.2.4-r1) records the remote result after the source push.
 
 For file roles and current versus historical outputs, see [the file guide](docs/files_guide.md). Both current macOS apps are placed directly in `dist/`; use the version shown in their window titles.
 

@@ -17,9 +17,6 @@ jobs:
   macos-apps:
     runs-on: macos-latest
     timeout-minutes: 30
-    env:
-      PYINSTALLER_CONFIG_DIR: ${{ runner.temp }}/pyinstaller-cache
-      MPLCONFIGDIR: ${{ runner.temp }}/matplotlib
     steps:
       - uses: actions/checkout@v4
         with:
@@ -31,6 +28,9 @@ jobs:
       - name: Install pinned runtime and builder
         run: python -m pip install . -r pyinstaller/requirements-build.txt
       - name: Build DM and EL
+        env:
+          PYINSTALLER_CONFIG_DIR: ${{ runner.temp }}/pyinstaller-cache
+          MPLCONFIGDIR: ${{ runner.temp }}/matplotlib
         run: |
           mkdir -p release
           python -m pip freeze --all > release/build-environment.txt

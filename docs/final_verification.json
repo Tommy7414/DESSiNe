@@ -1,7 +1,7 @@
 {
   "status": "verified_local_source_and_apps",
   "version": "1.2.4",
-  "source_tag": "reviewer-v1.2.4",
+  "source_tag": "reviewer-v1.2.4-r1",
   "verified_utc": "2026-11-30T16:06:22.145354+00:00",
   "source_sha256": {
     "src/dessine/__init__.py": "4019495e063b1f4f0c4d286801c4862f419feead9cb43e1d49e20c891025ab52",
@@ -111,8 +111,8 @@
     "pdf": "paper/main.pdf",
     "pages": 26,
     "figures": 11,
-    "source_sha256": "c24c96976ac652561af975d16875673e2c841d6ac9b138074480d1ed90c269ec",
-    "pdf_sha256": "cb4f6572d6bfd920a7206d650906c7e6a08d9dca663b7c248d388efaaa8d9456",
+    "source_sha256": "1d81e5bc9b3e01b65845d234014a8480c8b80bbc2e8686c27dbc8b10bb18595a",
+    "pdf_sha256": "551d504188c918ed28e744541e081805a5443b51401478fda2e94353f839b3cb",
     "original_templates_preserved": true
   },
   "science": {
@@ -126,7 +126,7 @@
   },
   "remote_ci": {
     "workflow": ".github/workflows/numerical-tests.yml",
-    "pinned_tag_results": "https://github.com/Tommy7414/DESSiNe/actions/workflows/numerical-tests.yml?query=branch%3Areviewer-v1.2.4",
+    "pinned_tag_results": "https://github.com/Tommy7414/DESSiNe/actions/workflows/numerical-tests.yml?query=branch%3Areviewer-v1.2.4-r1",
     "scope": "Remote execution follows the source/tag push; consult the pinned workflow run. Local tests are not a claim of remote success."
   }
 }

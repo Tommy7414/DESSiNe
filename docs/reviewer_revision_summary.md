@@ -76,7 +76,7 @@ Wheel 安裝、程式／asset 封裝一致性、app 原生視窗、deep signatur
 - 兩個macOS arm64 App均通過來源比對、deep signature、ditto ZIP round trip與原生視窗啟動；目前直接位於dist/，舊App封存在dist/archive/。仍為ad-hoc版本，未完成Apple notarization。
 - 正式論文26頁／11圖；raw PKL保留。442個科學scalar records重新核對16個behavior cells；完整raw rate trajectories未在compact版本重複分發。
 
-完整來源及結果見[final_verification.json](final_verification.json)。[固定審稿tag的遠端CI](https://github.com/Tommy7414/DESSiNe/actions/workflows/numerical-tests.yml?query=branch%3Areviewer-v1.2.4)會在source push後執行；CI設定或本地通過本身不等於遠端成功。私密審稿回覆另附於上繳套件，不隨公開Git來源上傳。
+完整來源及結果見[final_verification.json](final_verification.json)。[固定審稿tag的遠端CI](https://github.com/Tommy7414/DESSiNe/actions/workflows/numerical-tests.yml?query=branch%3Areviewer-v1.2.4-r1)會在source push後執行；CI設定或本地通過本身不等於遠端成功。私密審稿回覆另附於上繳套件，不隨公開Git來源上傳。
 
 [paper]: <../paper/main.tex>
 [paper-checks]: <../validation/reviewer-final/paper/final-checks.json>
