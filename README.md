@@ -347,7 +347,7 @@ These bundles embed Python and dependencies (no separate install). Double-click 
 
 ### Numerical validation
 
-DM and batch simulation share the percentage conversion `amp * (1 ± evidence_strength/100)`. Reproducible analytic tests, actual Brian2 checks, read-only archived-data analysis and the bounded headless study are described in [VALIDATION.md](VALIDATION.md). Reports distinguish conditional accuracy, both-choice stimulus-relative decision time, and no-decision probability. The supplied CI configuration does not imply that remote CI has already passed.
+DM and batch simulation share the percentage conversion `amp * (1 ± evidence_strength/100)`. Reproducible analytic tests, actual Brian2 checks, read-only archived-data analysis and the bounded headless study are described in [VALIDATION.md](VALIDATION.md). Reports distinguish conditional accuracy, both-choice stimulus-relative decision time, and no-decision probability. Actual118-pass remote numerical testing and both macOS builds are recorded in [the final verification record](docs/final_verification.json); local tests alone do not establish remote success.
 
 ---
 

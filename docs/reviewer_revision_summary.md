@@ -30,7 +30,7 @@
 | R2-docs／API 與 reuse 文件 | 補齊核心呼叫、參數／回傳／單位、模型修改例、metadata 合併規則及 legacy 限制。[API][api]、[資料格式][format] | 已支援；超出目前接口的模型修改仍需讀取／修改原始碼。 |
 | R2-samples／資料說明及重複資料 | 提供小型 figure-data、source manifest、trial CSV 與讀取定義；分析排除完全相同的重複檔，保留原資料。[manifest][manifest]、[資料格式][format]、[publication 範例][publication] | 部分完成；未刪除原始 archive；不同檔案是否獨立實驗仍不能由檔名／metadata 一致直接推定。 |
 | R2-summary／可重用路徑、彈性與 spiking 理由 | 採套件＋文件化程式接口／原始碼修改的 reuse 路徑；說明神經元 spike／synapse 層級可觀察性。[API][api]、[研究範圍草稿][rationale] | 部分完成；任意 metadata 分組、任意 evidence levels、合併應用及匹配的 spiking-vs-rate benchmark 延後；未聲稱 rate model 不足。 |
-| R2-minor／術語、Linux、繪圖、封裝及效能 | 修正 GABA 下標、U(x,t)、抑制性投影 API、引用與 landscape／behavior 分組；GUI 顯式提供 origin、bins、support、lag、pre-decision；統一雙面板行為圖、移除 display fit。[稿件][paper]、[GUI 回放][gui]、[Linux 指引][linux]、[部署文件][deployment] | 部分完成；Linux runtime 未驗證；雙 app、Start 介面、NeuronGroup／Synapses 合併與效能重構延後，live 尾端 smoothing 下降不作生物解釋。 |
+| R2-minor／術語、Linux、繪圖、封裝及效能 | 修正 GABA 下標、U(x,t)、抑制性投影 API、引用與 landscape／behavior 分組；GUI 顯式提供 origin、bins、support、lag、pre-decision；統一雙面板行為圖、移除 display fit。[稿件][paper]、[GUI 回放][gui]、[Linux 指引][linux]、[部署文件][deployment] | 部分完成；Linux 互動桌面未驗證；本次 Ubuntu offscreen／headless CI 已通過118項；雙 app、Start 介面、NeuronGroup／Synapses 合併與效能重構延後，live 尾端 smoothing 下降不作生物解釋。 |
 
 ## Reviewer 3：8 個主題
 
@@ -41,7 +41,7 @@
 | R3-reuse／worked examples | 提供設定→batch→PKL reload→CSV／plots 的範例、GABA decay 修改例及可快速重繪的出版圖範例。[batch 範例][batch]、[API][api]、[publication 範例][publication] | 已支援；小型示例驗證操作，不保證某個科學效應或教學成效。 |
 | R3-screenshots／緊湊可讀截圖 | 採用使用者指定的最新版 Figures 3–6；最終整合 PDF 的 11 張圖與頁面已檢查，PNG 本身未再修改。[稿件檢查記錄][paper-checks]、[圖件稽核][figure-audit] | 已支援；舊 GUI 截圖不被當作新增 analysis controls 的畫面證據。 |
 | R3-usability／交叉引用與使用便利性 | README、教程、API、schema、範例與 DM／EL 圖件互相連結；支援流程與問題回報資料有明確說明。[README][readme]、[教程][tutorial]、[API][api] | 已支援目前 task-specific 流程；一般化應用需求另列為延後工作。 |
-| R3-install／macOS damaged app 與 PyQt5 devcontainer | 封存檔稽核及受控 ZIP／ditto 對照高度支持 Qt framework symlink 遺失造成封裝損壞；加入 build／簽章／解壓回測流程與 Linux wheel／Qt 指引。[部署文件][deployment]、[macOS 證據][macos]、[Linux 證據][linux-evidence] | 部分完成；尚未重現審稿人的完整故障鏈。Developer ID、notarization、保留 quarantine 的全新下載／Finder 驗證及 Linux runtime 仍待補。 |
+| R3-install／macOS damaged app 與 PyQt5 devcontainer | 封存檔稽核及受控 ZIP／ditto 對照高度支持 Qt framework symlink 遺失造成封裝損壞；加入 build／簽章／解壓回測流程與 Linux wheel／Qt 指引。[部署文件][deployment]、[macOS 證據][macos]、[Linux 證據][linux-evidence] | 部分完成；尚未重現審稿人的完整故障鏈。Developer ID、notarization、保留 quarantine 的全新下載／Finder 驗證及 Linux 互動桌面／原始 devcontainer 故障重現仍待補。 |
 | R3-support-model／求助、conductance、引用及例子 | README 與 issue template 列出回報欄位；以既有 key 修復作者佔位引用；列出實際 dimensionless coefficients、NMDA／BSI 表示與已知／未知來源。[README][readme]、[issue template][issue]、[模型來源稽核][model]、[稿件][paper] | 部分完成；物理單位換算、部分係數來歷、0.3 normalization 的移植及 nominal S／R 校準仍待作者確認。 |
 | R3-typos／四處文字問題 | 新 Figure 6 caption 取代含 Those file are 的舊句；改為 Advanced programmatic use；補函式清單空格；採 Extending the model。[稿件][paper] | 已支援；四項均有實際修正／改寫。 |
 
@@ -65,7 +65,7 @@ Figure 7 是具 seed／monitor record 的新 DM 示範。Figure 8 使用 422／7
 
 Wheel 安裝、程式／asset 封裝一致性、app 原生視窗、deep signature、archive round trip 是分開的檢查。已提供本地 build 與驗證流程及較早版本的實際紀錄；本次最終凍結來源的精確 test／coverage／wheel／app 結果由整合程序在下方補記，不能沿用較早測試數量或舊 app 的成功作為最新證明。[部署文件][deployment]
 
-遠端 numerical CI 尚無此修訂的成功 execution 證據；設定 workflow 及舊遠端 PyInstaller build success 均不能取代它。本地 ad-hoc 簽章通過也不等於 Developer ID、Apple notarization 或使用者下載後 Gatekeeper／Finder 通過。Linux 指引目前是 retest procedure，尚無本次 Linux 安裝／GUI／headless runtime 通過紀錄。[CI 設定][ci]、[macOS 證據][macos]、[Linux 證據][linux-evidence]
+本次確切來源提交2b0c9f06已通過遠端 Numerical QC（118項，零失敗）及macOS兩App建置／簽章／封存回測；來源與結果記錄在final_verification.json。本地及CI的ad-hoc簽章通過不等於Developer ID、Apple notarization或下載後Gatekeeper／Finder通過。Ubuntu offscreen／headless測試已通過；互動Linux桌面及原始devcontainer故障仍未重現。[CI 設定][ci]、[macOS 證據][macos]、[Linux 證據][linux-evidence]
 
 ## 最終 1.2.4 實測結果
 
@@ -76,7 +76,7 @@ Wheel 安裝、程式／asset 封裝一致性、app 原生視窗、deep signatur
 - 兩個macOS arm64 App均通過來源比對、deep signature、ditto ZIP round trip與原生視窗啟動；目前直接位於dist/，舊App封存在dist/archive/。仍為ad-hoc版本，未完成Apple notarization。
 - 正式論文26頁／11圖；raw PKL保留。442個科學scalar records重新核對16個behavior cells；完整raw rate trajectories未在compact版本重複分發。
 
-完整來源及結果見[final_verification.json](final_verification.json)。[固定審稿tag的遠端CI](https://github.com/Tommy7414/DESSiNe/actions/workflows/numerical-tests.yml?query=branch%3Areviewer-v1.2.4-r2)會在source push後執行；CI設定或本地通過本身不等於遠端成功。私密審稿回覆另附於上繳套件，不隨公開Git來源上傳。
+完整來源及結果見[final_verification.json](final_verification.json)。[固定審稿tag的遠端CI](https://github.com/Tommy7414/DESSiNe/actions/workflows/numerical-tests.yml?query=branch%3Areviewer-v1.2.4-r2)已對同一來源通過；CI設定或本地通過本身仍不等於遠端成功，實際run連結見final_verification.json。私密審稿回覆另附於上繳套件，不隨公開Git來源上傳。
 
 [paper]: <../paper/main.tex>
 [paper-checks]: <../validation/reviewer-final/paper/final-checks.json>

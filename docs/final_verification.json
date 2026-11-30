@@ -125,8 +125,43 @@
     "full_external_quantitative_replication": false
   },
   "remote_ci": {
-    "workflow": ".github/workflows/numerical-tests.yml",
-    "pinned_tag_results": "https://github.com/Tommy7414/DESSiNe/actions/workflows/numerical-tests.yml?query=branch%3Areviewer-v1.2.4-r2",
-    "scope": "Remote execution follows the source/tag push; consult the pinned workflow run. Local tests are not a claim of remote success."
+    "validated_runtime_commit": "2b0c9f06b9b21773edc6f9ab25111fdb6b3ad682",
+    "runtime_tag": "reviewer-v1.2.4-r2",
+    "status": "success",
+    "numerical": {
+      "run": 46460295948,
+      "url": "https://github.com/Tommy7414/DESSiNe/actions/runs/46460295948",
+      "tests": {
+        "tests": 118,
+        "passed": 118,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "junit_seconds": 156.569,
+        "junit_path": "remote-ci-monitor/numerical-46460295948/tests_junit.xml",
+        "junit_sha256": "353d6354c920b0dbcf5f46fb3bb83cd15dffb563f6e9408eff0ebe28936269ef"
+      }
+    },
+    "macos": {
+      "run": 46460336687,
+      "url": "https://github.com/Tommy7414/DESSiNe/actions/runs/46460336687",
+      "status": "success",
+      "scope": "two builds, strict signatures, symlink-preserving ZIP round trips and upload",
+      "environment": {
+        "source_run_id": 46460336687,
+        "source_job_id": 141994508151,
+        "python_version": "3.11.9",
+        "operating_system": "macOS",
+        "os_version": "26.7.2",
+        "os_build": "25G332",
+        "architecture": "arm64",
+        "runner_image": "macos-26-arm64",
+        "runner_image_version": "20261123.0526.1",
+        "verified_in_both_app_build_logs": true,
+        "evidence": "remote-ci-monitor/macos-46460336687-environment-log.txt",
+        "method": "Actual runner/setup-python/PyInstaller job log; build-environment.txt was not downloaded."
+      }
+    },
+    "scope": "Actual CI on the same40Python inputs. This documentation follow-up changes no runtime or build inputs; interactive Linux/devcontainer and Apple notarization remain unverified."
   }
 }
