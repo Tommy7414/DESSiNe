@@ -1,0 +1,15 @@
+# Generated LaTeX output; keep source figures and the supplied template PDF.
+/build/
+/main.pdf
+/main_copy_1213.pdf
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.out
+*.synctex.gz
+*.toc

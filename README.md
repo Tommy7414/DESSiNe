@@ -59,6 +59,11 @@ The codebase is organized under a `src/` package layout:
 ### `src/dessine/assets/` — GUI resources
 - icons and images used by the GUIs and PyInstaller builds.
 
+### `paper/` — LaTeX manuscript and figures
+- Software manuscript, bibliography, journal template files, and figures.
+- See [`paper/README.md`](paper/README.md) for the draft inventory, build command,
+  and version-control workflow.
+
 ### `data/` — example result files (Git LFS)
  - This folder contains example `.pkl` files tracked via **Git LFS**.  
  - If you download the repository as a ZIP from GitHub, these `.pkl` files may download as **LFS pointer files** and cannot be loaded directly.  
