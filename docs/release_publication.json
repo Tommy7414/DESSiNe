@@ -1,0 +1,179 @@
+{
+  "release_id": 463709874,
+  "release_tag": "release-1.2.4",
+  "release_url": "https://github.com/Tommy7414/DESSiNe/releases/tag/release-1.2.4",
+  "release_source_commit": "53bf9fe5865aacab5619426394da09ed17757748",
+  "validated_runtime_tag": "reviewer-v1.2.4-r2",
+  "public_download": {
+    "checked_utc": "2026-11-30T17:32:09.602633+00:00",
+    "author_credentials_used": false,
+    "latest_release_tag": "release-1.2.4",
+    "release_url": "https://github.com/Tommy7414/DESSiNe/releases/tag/release-1.2.4",
+    "assets": [
+      {
+        "asset": "DESSiNe-1.2.4-reviewer-source.zip",
+        "url": "https://github.com/Tommy7414/DESSiNe/releases/download/release-1.2.4/DESSiNe-1.2.4-reviewer-source.zip",
+        "http_status": 200,
+        "bytes": 24483253,
+        "sha256": "a4ba1e10d38b0eaa8acc4938d769c980b960a106aceac98d4d584805ae46b8bd",
+        "expected_sha256": "a4ba1e10d38b0eaa8acc4938d769c980b960a106aceac98d4d584805ae46b8bd",
+        "matches": true
+      },
+      {
+        "asset": "DESSiNe_DMApp-1.2.4-macos-arm64-adhoc.zip",
+        "url": "https://github.com/Tommy7414/DESSiNe/releases/download/release-1.2.4/DESSiNe_DMApp-1.2.4-macos-arm64-adhoc.zip",
+        "http_status": 200,
+        "bytes": 93028985,
+        "sha256": "edead8967b0797e6f8319b7e02669af8ea3f5b6ffab23279514c9c8ffd561c73",
+        "expected_sha256": "edead8967b0797e6f8319b7e02669af8ea3f5b6ffab23279514c9c8ffd561c73",
+        "matches": true
+      },
+      {
+        "asset": "DESSiNe_ELApp-1.2.4-macos-arm64-adhoc.zip",
+        "url": "https://github.com/Tommy7414/DESSiNe/releases/download/release-1.2.4/DESSiNe_ELApp-1.2.4-macos-arm64-adhoc.zip",
+        "http_status": 200,
+        "bytes": 92525861,
+        "sha256": "4ed4a24e31530c7f33ade53e4bfc4c7abbacf96b07b87c1d5ed4f0f5032976bd",
+        "expected_sha256": "4ed4a24e31530c7f33ade53e4bfc4c7abbacf96b07b87c1d5ed4f0f5032976bd",
+        "matches": true
+      },
+      {
+        "asset": "RELEASE_NOTES.md",
+        "url": "https://github.com/Tommy7414/DESSiNe/releases/download/release-1.2.4/RELEASE_NOTES.md",
+        "http_status": 200,
+        "bytes": 2921,
+        "sha256": "8710c138fd729a458d0e79f97cd8f349ff3f88d707204249b60b6b46ca4f819a",
+        "expected_sha256": "8710c138fd729a458d0e79f97cd8f349ff3f88d707204249b60b6b46ca4f819a",
+        "matches": true
+      },
+      {
+        "asset": "dessine-1.2.4-py3-none-any.whl",
+        "url": "https://github.com/Tommy7414/DESSiNe/releases/download/release-1.2.4/dessine-1.2.4-py3-none-any.whl",
+        "http_status": 200,
+        "bytes": 5061597,
+        "sha256": "4990af53bcbe42e3b2fae8de01528a98e4fdc9fa7087416a34acb341cccdc26f",
+        "expected_sha256": "4990af53bcbe42e3b2fae8de01528a98e4fdc9fa7087416a34acb341cccdc26f",
+        "matches": true
+      },
+      {
+        "asset": "verification.json",
+        "url": "https://github.com/Tommy7414/DESSiNe/releases/download/release-1.2.4/verification.json",
+        "http_status": 200,
+        "bytes": 258584,
+        "sha256": "a6b8430341e76cdf961569298cdb4e09550cabd95ba7df2cb52080063f8c57c0",
+        "expected_sha256": "a6b8430341e76cdf961569298cdb4e09550cabd95ba7df2cb52080063f8c57c0",
+        "matches": true
+      }
+    ],
+    "passed": true,
+    "checksum_manifest_anonymous_download_verified": true,
+    "all_seven_release_assets_verified": true
+  },
+  "zenodo": {
+    "id": 24691968,
+    "doi": "10.5281/zenodo.24691968",
+    "conceptrecid": "18975556",
+    "conceptdoi": "10.5281/zenodo.18975556",
+    "metadata": {
+      "title": "DESSiNe 1.2.4: reviewer revision",
+      "version": "1.2.4",
+      "publication_date": "2026-11-30",
+      "related_identifiers": [
+        {
+          "identifier": "https://github.com/Tommy7414/DESSiNe/tree/release-1.2.4",
+          "relation": "isSupplementTo",
+          "resource_type": "software",
+          "scheme": "url"
+        }
+      ]
+    },
+    "files": [
+      {
+        "key": "Tommy7414/DESSiNe-release-1.2.4.zip",
+        "size": 24498301,
+        "checksum": "md5:670f89f8c767a41163a16e38ba299e6a"
+      }
+    ]
+  },
+  "zenodo_scope": "Source ZIP only; not the App binaries or all Git LFS payloads.",
+  "runtime_changed": false,
+  "private_reviewer_word_public": false,
+  "zenodo_archive_verification": {
+    "checked_utc": "2026-11-30T17:33:51.162389+00:00",
+    "record_id": 24691968,
+    "doi": "10.5281/zenodo.24691968",
+    "concept_id": "18975556",
+    "concept_doi": "10.5281/zenodo.18975556",
+    "version": "1.2.4",
+    "record_publication_date_utc": "2026-11-30",
+    "anonymous_download_http_status": 200,
+    "download_url": "https://zenodo.org/records/24691968/files/Tommy7414/DESSiNe-release-1.2.4.zip?download=1",
+    "bytes": 24498301,
+    "md5": "670f89f8c767a41163a16e38ba299e6a",
+    "record_md5_matches": true,
+    "sha256": "497c99956e7c8d7d464ee01aadcbb3b826b2609f1192e5a84b26108bdf89a911",
+    "zip_crc_check_passed": true,
+    "archive_pkls": 85,
+    "archive_lfs_pointer_pkls": 85,
+    "manifest_figures_raw_pkls": 77,
+    "small_figure_data_files": 36,
+    "zenodo_metadata": {
+      "title": "DESSiNe 1.2.4: reviewer revision",
+      "version": "1.2.4",
+      "upload_type": "software",
+      "license": "mit",
+      "language": "eng",
+      "access_right": "open",
+      "creators": [
+        {
+          "name": "Jerry Tsai"
+        }
+      ],
+      "description": "Brian2-based spiking decision-network software. This revision provides corrected figure analysis, documented raw-data access, automated QC evidence and verified macOS ARM64 application archives. macOS archives are ad-hoc signed and not notarized. Whole-network numerical convergence, calibrated BSI behavior and complete quantitative replication of published models are not established.",
+      "related_identifiers": [
+        {
+          "identifier": "https://github.com/Tommy7414/DESSiNe/tree/release-1.2.4",
+          "relation": "isSupplementTo",
+          "resource_type": "software"
+        }
+      ]
+    },
+    "scope": "Zenodo archives this single source ZIP, including small figure arrays and 85 LFS pointers. It does not contain the full 6.25 GB raw figure PKLs or the separately published macOS application ZIP assets. Those remain available from GitHub LFS and GitHub Release respectively."
+  },
+  "downloaded_source_cached_replot": {
+    "mode": "replot supplied estimates",
+    "figures": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "manifest_sha256": "b13ce9935f1ced17b30e081a53780bf7108428d229ab11c4725ae5b4d50fce42",
+    "source_sha256": "f994a414a278bf8eef43700bb4a5e5bbedb36c791d519cdce3be19729fc80c57",
+    "simulation_run": false,
+    "output_files_verified": [
+      "Figure8.png",
+      "Figure8.pdf",
+      "Figure9.png",
+      "Figure9.pdf",
+      "Figure10.png",
+      "Figure10.pdf",
+      "Figure11.png",
+      "Figure11.pdf"
+    ]
+  },
+  "release_tag_numerical_ci": {
+    "run_id": 46473798358,
+    "job_id": 142042420373,
+    "tag": "release-1.2.4",
+    "source_commit": "53bf9fe5865aacab5619426394da09ed17757748",
+    "url": "https://github.com/Tommy7414/DESSiNe/actions/runs/46473798358",
+    "status": "success",
+    "passed": 118,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 181.48,
+    "evidence": "Actual workflow job log: collected118 items;118 passed in181.48s."
+  }
+}

@@ -1,5 +1,7 @@
 # DESSiNe 1.2.4 reviewer revision
 
+[Versioned Zenodo source archive: DOI 10.5281/zenodo.24691968](https://doi.org/10.5281/zenodo.24691968). This archive contains source; App downloads and large figure data are linked separately below.
+
 **[Download verified version 1.2.4](https://github.com/Tommy7414/DESSiNe/releases/tag/release-1.2.4)** — macOS ARM64 DM/EL archives, Python wheel, source snapshot and SHA256 checksums. Release tag: `release-1.2.4`; runtime matches `reviewer-v1.2.4-r2`. See [release verification and remaining limits](docs/release_1.2.4.md).
 
 For file roles and current versus historical outputs, see [the file guide](docs/files_guide.md). Both current macOS apps are placed directly in `dist/`; use the version shown in their window titles.

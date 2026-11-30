@@ -111,13 +111,15 @@
     "pdf": "paper/main.pdf",
     "pages": 26,
     "figures": 11,
-    "source_sha256": "a529fbb8c63e469eb9d87cdce76e272c0c8f5d9d2931fc6374a5ed7822234133",
-    "pdf_sha256": "43e38ae8c10c7b68e972c28798d9e979a79f8425c65dab077b9647ec120bb133",
+    "source_sha256": "f70111231996d13d6bdcb99865136dee1c2d1a46db57434e36f68fe19deeb53b",
+    "pdf_sha256": "a00a27de8ea47cb83e9e40e7f597d0b3030b3440fca3c82fac38ff94e703a1c5",
     "original_templates_preserved": true,
     "data_access_paragraph_updated_utc": "2026-11-30T17:11:13.001811+00:00",
     "data_access_build": "TeX Live latexmk exit 0; 26 pages; no overfull boxes or undefined references; changed page 10 visually checked",
     "release_followup_updated_utc": "2026-11-30T17:28:23.283447+00:00",
-    "release_followup_build": "TeX Live latexmk exit 0; author Method clarification, actual remote QC and current distribution scope; 26 pages, no overfull boxes, undefined references or author? labels."
+    "release_followup_build": "TeX Live latexmk exit 0; author Method clarification, actual remote QC and current distribution scope; 26 pages, no overfull boxes, undefined references or author? labels.",
+    "final_publication_update_utc": "2026-11-30T17:36:16.327379+00:00",
+    "final_publication_build": "TeX Live latexmk exit0;26pages,11figures; actual new Zenodo DOI and current release; no overfull boxes, undefined references or author? labels; archive page visually checked."
   },
   "science": {
     "scalar_confirmation_trials": 360,
@@ -189,5 +191,30 @@
     "developer_id_signing": false,
     "apple_notarized": false,
     "interactive_linux": false
+  },
+  "public_release": {
+    "tag": "release-1.2.4",
+    "url": "https://github.com/Tommy7414/DESSiNe/releases/tag/release-1.2.4",
+    "source_commit": "53bf9fe5865aacab5619426394da09ed17757748",
+    "status": "published_latest",
+    "anonymous_download_hashes_verified": true,
+    "record": "docs/release_publication.json",
+    "zenodo_doi": "10.5281/zenodo.24691968",
+    "zenodo_version": "1.2.4",
+    "zenodo_scope": "Source ZIP only; not the App binaries or all Git LFS payloads.",
+    "numerical_ci": {
+      "run_id": 46473798358,
+      "job_id": 142042420373,
+      "tag": "release-1.2.4",
+      "source_commit": "53bf9fe5865aacab5619426394da09ed17757748",
+      "url": "https://github.com/Tommy7414/DESSiNe/actions/runs/46473798358",
+      "status": "success",
+      "passed": 118,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 181.48,
+      "evidence": "Actual workflow job log: collected118 items;118 passed in181.48s."
+    }
   }
 }

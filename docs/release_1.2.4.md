@@ -28,12 +28,22 @@ file nor all large PKL payloads. The [figure-data guide](figure_data_access.md)
 identifies the 77 public archived raw PKLs and the small replot arrays.
 The separate 442 new validation trials publish scalar records, not all raw traces.
 
-Zenodo archiving is a separate operation from Git push, CI artifact upload and
-GitHub release publication. The repository has an active release webhook, but a
-new record/DOI is reported only after the actual ingest is verified. The older
-[version1.2.3 archive](https://doi.org/10.5281/zenodo.18996575) must not be cited as
-this revision. Automatic Zenodo source archiving does not imply that App binaries
-or all Git LFS payloads are archived there.
+## Confirmed Zenodo archive
+
+The existing GitHub–Zenodo integration has now published **version 1.2.4** at
+[DOI 10.5281/zenodo.24691968](https://doi.org/10.5281/zenodo.24691968), retaining
+[concept DOI 10.5281/zenodo.18975556](https://doi.org/10.5281/zenodo.18975556).
+Its metadata links exactly to `release-1.2.4`. Zenodo's recorded publication
+date is 30 November 2026; the release work occurred on 1 December in Asia/Taipei.
+The record contains one source ZIP (24,498,301 bytes), not the macOS App binaries
+or all Git LFS payloads. The old version1.2.3 DOI remains a separate historical
+version and must not identify this revision. See
+[the public release verification record](release_publication.json).
+
+GitHub's Latest release and all seven attached files have been verified through
+anonymous downloads and SHA256 matching. The source tag and its attached
+`verification.json` are a frozen release snapshot; subsequent Availability/DOI
+prose on `main` documents the successful archive without changing the runtime.
 
 [Integrated verification](final_verification.json) · [Deployment](deployment.md) ·
 [Linux installation](linux_install.md) · [Public figure data](figure_data_access.md)

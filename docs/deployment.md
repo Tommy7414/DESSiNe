@@ -163,3 +163,5 @@ Current local applications are `dist/DESSiNe_DMApp.app` and `dist/DESSiNe_ELApp.
 ## Public release and evidence
 
 The [1.2.4 release](https://github.com/Tommy7414/DESSiNe/releases/tag/release-1.2.4) provides both macOS ARM64 ad-hoc App ZIPs, the Python wheel, an explicit source snapshot, SHA256 checksums and verification evidence. [The release status table](release_1.2.4.md) distinguishes archive integrity, actual native launch, remote builds, Developer ID signing and notarization. The [public figure-data guide](figure_data_access.md) provides raw-data and replot instructions. A private reviewer-response document is not a public release asset.
+
+The source revision is now preserved in [Zenodo DOI10.5281/zenodo.24691968](https://doi.org/10.5281/zenodo.24691968). That record archives the source ZIP only. Both macOS binaries are attached to the GitHub release, and raw PKLs are obtained via the separate data guide. [Public download verification](release_publication.json) records anonymous access and checksums.
