@@ -1,0 +1,40 @@
+{
+  "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0062379&type=manuscript",
+  "status": 200,
+  "final_url": "https://corpus-prod.f505aadad1e46610c8f8563037eb3c4b.r2.cloudflarestorage.com/10.1371/journal.pone.0062379/1/pone.0062379.xml?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20261129T152945Z&X-Amz-SignedHeaders=host&X-Amz-Credential=8260ac00150bac2a2b0d76db61250012%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Expires=86400&X-Amz-Signature=20664928c7e07cadd94ba9735b0fa4c9e4ab88de540be10ca0079a4ade41500d",
+  "content_type": "text/xml",
+  "saved_as": "wang2013.xml",
+  "bytes": 126317,
+  "sha256": "27e4415266a65be4fed44befa46f468cb83df6995142f6eb6c7f8cb76d24e479"
+}
+{
+  "url": "https://journals.plos.org/plosone/article/figure?id=10.1371/journal.pone.0062379.t001",
+  "status": 200,
+  "final_url": "https://journals.plos.org/plosone/article/figure?id=10.1371/journal.pone.0062379.t001",
+  "content_type": "text/html;charset=UTF-8",
+  "saved_as": "wang2013-table.html",
+  "bytes": 59578,
+  "sha256": "e6cc595418db06a75650db8235e24bc0b3b087e7a1f4a8101196ee9f57fd5170"
+}
+{
+  "url": "https://www.biorxiv.org/content/10.1101/2021.10.05.463257v2.full",
+  "status": 403,
+  "error": "HTTP Error 403: Forbidden"
+}
+{
+  "url": "https://api.biorxiv.org/details/biorxiv/2021.10.05.463257",
+  "status": 200,
+  "final_url": "https://api.biorxiv.org/details/biorxiv/2021.10.05.463257",
+  "content_type": "application/json",
+  "saved_as": "liu2021-api.json",
+  "bytes": 79,
+  "sha256": "977e2a9f9976cd24d2b4d685faf791783ef4e999560dd5632847c83a66fcc3e4"
+}
+{
+  "url": "https://www.jneurosci.org/content/26/4/1314",
+  "status": 403,
+  "error": "HTTP Error 403: Forbidden"
+}
+Source SHA256: ec895ae7d093682751f8116efb89db329d3086ec354d3181cc32c1ff65f1efee
+Defaults: {'n_E': 60, 'n_I': 50, 'n_NSE': 280, 'gamma_ei': 0, 'gamma_ie': 0, 'gamma_ee': 1, 'gamma_ii': 0, 'top_down': 0, 'n_Ctr': 125, 'S': 0, 'R': 0}
+Saved source-audit.json

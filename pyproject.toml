@@ -1,10 +1,16 @@
 [build-system]
-requires = ["setuptools>=61"]
+requires = ["setuptools>=66.1"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "dessine"
-version = "0.0.0"
+version = "1.2.4"
 description = "DESSiNe: Brian2-based SNN GUI tools"
-requires-python = ">=3.10"
-dependencies = []
+requires-python = ">=3.11"
+dynamic = ["dependencies"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.package-data]
+dessine = ["assets/images/*.PNG", "assets/ico/*.ico", "assets/icons/*.icns"]

@@ -1,0 +1,32 @@
+124 INFO: PyInstaller: 6.15.0, contrib hooks: 2025.8
+124 INFO: Python: 3.11.13
+140 INFO: Platform: macOS-14.4.1-arm64-arm-64bit
+140 INFO: Python environment: /private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv
+146 INFO: Removing temporary files and cleaning cache in /Users/Jer_ry/Library/Application Support/pyinstaller
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/__main__.py", line 321, in <module>
+    run()
+  File "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/__main__.py", line 215, in run
+    run_build(pyi_config, spec_file, **vars(args))
+  File "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/__main__.py", line 70, in run_build
+    PyInstaller.building.build_main.main(pyi_config, spec_file, **kwargs)
+  File "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/building/build_main.py", line 1282, in main
+    build(specfile, distpath, workpath, clean_build)
+  File "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/building/build_main.py", line 1175, in build
+    shutil.rmtree(f)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.13/Frameworks/Python.framework/Versions/3.11/lib/python3.11/shutil.py", line 752, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.13/Frameworks/Python.framework/Versions/3.11/lib/python3.11/shutil.py", line 672, in _rmtree_safe_fd
+    _rmtree_safe_fd(dirfd, fullname, onerror)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.13/Frameworks/Python.framework/Versions/3.11/lib/python3.11/shutil.py", line 672, in _rmtree_safe_fd
+    _rmtree_safe_fd(dirfd, fullname, onerror)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.13/Frameworks/Python.framework/Versions/3.11/lib/python3.11/shutil.py", line 672, in _rmtree_safe_fd
+    _rmtree_safe_fd(dirfd, fullname, onerror)
+  [Previous line repeated 1 more time]
+  File "/opt/homebrew/Cellar/python@3.11/3.11.13/Frameworks/Python.framework/Versions/3.11/lib/python3.11/shutil.py", line 703, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/opt/homebrew/Cellar/python@3.11/3.11.13/Frameworks/Python.framework/Versions/3.11/lib/python3.11/shutil.py", line 701, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+PermissionError: [Errno 1] Operation not permitted: '_sqlite3.cpython-311-darwin.so'

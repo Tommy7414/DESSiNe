@@ -1,0 +1,18 @@
+{
+  "status": "pass",
+  "cells": 16,
+  "trials": 442,
+  "metrics": [
+    "n_requested",
+    "n_decided",
+    "n_right",
+    "n_left",
+    "n_no_decision",
+    "mean_decision_ms",
+    "std_decision_ms",
+    "accuracy_given_decision",
+    "no_decision_fraction"
+  ],
+  "raw_trajectory_reanalysis": false,
+  "scope": "Recorded scalar metrics only; no convergence or published-model replication claim."
+}

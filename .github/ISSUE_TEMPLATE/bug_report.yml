@@ -1,0 +1,29 @@
+name: Bug report
+description: Report an installation, simulation or analysis problem.
+title: "[Bug] "
+body:
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment and DESSiNe source
+      description: OS/version and CPU architecture; app asset/release or commit/source hash; Python and dependency versions for source/wheel installs.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Exact commands or GUI actions, expected result, and observed result. A small reproducible example helps.
+    validations:
+      required: true
+  - type: textarea
+    id: settings
+    attributes:
+      label: Simulation or analysis settings
+      description: Population sizes, gamma values, top-down settings, evidence, threshold, timing, seed if known, generator/protocol, and relevant result metadata or analysis windows. Write unknown where unavailable.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error output
+      description: Full traceback or macOS dialog text; for an app include the downloaded asset filename. Add screenshots or logs if useful.
+      render: text

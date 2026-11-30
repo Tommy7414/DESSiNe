@@ -14,3 +14,20 @@ dist/
 # Keep the folder itself if you want
 !data/.gitkeep
 .DS_Store
+
+# Local validation and application build outputs
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+*.egg-info/
+app-dist/
+app-release/
+publication-output/
+validation/latest/
+
+# Private review records and regenerated artifacts
+validation/history/
+validation/**/reply-*.json
+validation/**/reviewer-comment-inventory.json
+validation/**/*.whl

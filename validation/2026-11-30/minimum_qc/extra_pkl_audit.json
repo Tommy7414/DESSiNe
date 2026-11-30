@@ -1,0 +1,538 @@
+[
+  {
+    "path": "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/Spiking-neural-model_GUIAPP/olddata/EE1.2_EI0.0_IE0.0_II0.0_coh0_trialCount10_trialN0.pkl",
+    "sha256": "2bc39562e0d4ec2a38d15f1f2a195f7d069edcc1adfe43aa3b9961d508cddd64",
+    "metadata": {},
+    "has_metadata": false,
+    "container": "dict",
+    "unchanged": true
+  },
+  {
+    "path": "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/Spiking-neural-model_GUIAPP/olddata/EE1.2_EI0.0_IE0.0_II0.0_coh0_trialCount10_trialN2.pkl",
+    "sha256": "14e35b4c8fef5d2aaf6ec655d60456848331338d5831e34774288dd547754383",
+    "metadata": {},
+    "has_metadata": false,
+    "container": "dict",
+    "unchanged": true
+  },
+  {
+    "path": "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/Spiking-neural-model_GUIAPP/olddata/EE1.2_EI0.0_IE0.0_II0.0_coh0_trialCount10_trialN3.pkl",
+    "sha256": "691df994f089f017aa0f8f6e02c68c518d7a8c00561a721356a6854306b0e2bb",
+    "metadata": {},
+    "has_metadata": false,
+    "container": "dict",
+    "unchanged": true
+  },
+  {
+    "path": "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/Spiking-neural-model_GUIAPP/olddata/EE1.2_EI0.0_IE0.0_II0.0_coh0_trialCount10_trialN4.pkl",
+    "sha256": "7f32a5f581ccfeb647332076aceb181f97e505469a738d0f67523729f5f31ac1",
+    "metadata": {},
+    "has_metadata": false,
+    "container": "dict",
+    "unchanged": true
+  },
+  {
+    "path": "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/Spiking-neural-model_GUIAPP/olddata/EE1.2_EI0.0_IE0.0_II0.0_coh3.2_trialCount10_trialN2.pkl",
+    "sha256": "968826ccf723d743f895735bd58862dc364dbc9c1d208d0a5bbe9d829d73bd75",
+    "metadata": {},
+    "has_metadata": false,
+    "container": "dict",
+    "unchanged": true
+  },
+  {
+    "path": "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/Spiking-neural-model_GUIAPP/olddata/EE1.2_EI0.0_IE0.0_II0.0_coh3.2_trialCount10_trialN3.pkl",
+    "sha256": "92cb46515498d9ae27245c6633ccaa74a222081e4a52d4582bf7700bc3a8bdf5",
+    "metadata": {},
+    "has_metadata": false,
+    "container": "dict",
+    "unchanged": true
+  },
+  {
+    "path": "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/Spiking-neural-model_GUIAPP/olddata/EE1.2_EI0.0_IE0.0_II0.0_coh3.2_trialCount10_trialN4.pkl",
+    "sha256": "b0fbc87c614cc4b559eebde1142cbba79af03bf2356e15de55a2ade97d636aee",
+    "metadata": {},
+    "has_metadata": false,
+    "container": "dict",
+    "unchanged": true
+  },
+  {
+    "path": "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/]'?/data/EE1.25_EI0.0_IE0.0_II0.0_coh0.0_trialCount1_20250223_054707.pkl",
+    "sha256": "35d3c8be23248f6bcd79be21077e9a16eb14409b7422e2ab543a5bbb12650c2a",
+    "metadata": {
+      "gamma_ee": 1.25,
+      "gamma_ei": 0.0,
+      "gamma_ie": 0.0,
+      "gamma_ii": 0.0,
+      "coherence": 0.0,
+      "num_trial": 1,
+      "threshold": 60,
+      "trial_len": 2000,
+      "BG_len": 200,
+      "input_amp": 0.00156,
+      "timestamp": "20250223_054707"
+    },
+    "has_metadata": true,
+    "container": "dict",
+    "unchanged": true
+  },
+  {
+    "path": "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/]'?/data/EE1.25_EI0.0_IE0.0_II0.0_coh0.0_trialCount1_20250625_054707.pkl",
+    "sha256": "b0637231b4c54fc4b1e830596f44e82e1743f8d83e97d86b153e3d0476dafe40",
+    "metadata": {
+      "gamma_ee": 1.25,
+      "gamma_ei": 0.0,
+      "gamma_ie": 0.0,
+      "gamma_ii": 0.0,
+      "coherence": 3.2,
+      "num_trial": 5,
+      "threshold": 60,
+      "trial_len": 2000,
+      "BG_len": 200,
+      "input_amp": 0.00156,
+      "timestamp": "20250625_231553"
+    },
+    "has_metadata": true,
+    "container": "dict",
+    "unchanged": true
+  },
+  {
+    "path": "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/]'?/data/EE1.25_EI0.0_IE0.0_II0.0_coh0.0_trialCount20_20250429_013340.pkl",
+    "sha256": "ec2b4608fed6e8806f74ff10edd1e5499836ccdb727a038608ebb824f3a496a7",
+    "metadata": {
+      "gamma_ee": 1.25,
+      "gamma_ei": 0.0,
+      "gamma_ie": 0.0,
+      "gamma_ii": 0.0,
+      "coherence": 0.0,
+      "num_trial": 20,
+      "threshold": 60,
+      "trial_len": 2000,
+      "BG_len": 200,
+      "input_amp": 0.00156,
+      "timestamp": "20250429_013340"
+    },
+    "has_metadata": true,
+    "container": "dict",
+    "unchanged": true
+  },
+  {
+    "path": "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/]'?/data/EE1.25_EI0.0_IE0.0_II0.0_coh0.0_trialCount50_20250730_201644.pkl",
+    "sha256": "f598ab5258f079b789b69e29b3ffe6f0e460c08e218b69eafd5eb8ca8886f8a9",
+    "metadata": {
+      "gamma_ee": 1.25,
+      "gamma_ei": 0.0,
+      "gamma_ie": 0.0,
+      "gamma_ii": 0.0,
+      "coherence": 0.0,
+      "num_trial": 50,
+      "threshold": 60,
+      "trial_len": 2000,
+      "BG_len": 200,
+      "input_amp": 0.00156,
+      "timestamp": "20250730_201644"
+    },
+    "has_metadata": true,
+    "container": "dict",
+    "unchanged": true
+  },
+  {
+    "path": "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/]'?/data/EE1.25_EI0.0_IE0.0_II0.0_coh0.0_trialCount50_20250731_010937.pkl",
+    "sha256": "77df3b030333e927e687aac296a60efe1e3f114ce2941d1707fed88a88756316",
+    "metadata": {
+      "gamma_ee": 1.25,
+      "gamma_ei": 0.0,
+      "gamma_ie": 0.0,
+      "gamma_ii": 0.0,
+      "coherence": 0.0,
+      "num_trial": 50,
+      "threshold": 60,
+      "trial_len": 2000,
+      "BG_len": 200,
+      "input_amp": 0.00156,
+      "timestamp": "20250731_010937"
+    },
+    "has_metadata": true,
+    "container": "dict",
+    "unchanged": true
+  },
+  {
+    "path": "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/]'?/data/EE1.25_EI0.0_IE0.0_II0.0_coh0_trialCount5_20250428_233214.pkl",
+    "sha256": "717c0cbe23d80538e3f9541b5dce253d60106535cadaac5a8efc3765b6dd1d9e",
+    "metadata": {
+      "gamma_ee": 1.25,
+      "gamma_ei": 0.0,
+      "gamma_ie": 0.0,
+      "gamma_ii": 0.0,
+      "coherence": 0,
+      "num_trial": 5,
+      "threshold": 60,
+      "trial_len": 2000,
+      "BG_len": 200,
+      "input_amp": 0.00156,
+      "timestamp": "20250428_233214"
+    },
+    "has_metadata": true,
+    "container": "dict",
+    "unchanged": true
+  },
+  {
+    "path": "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/]'?/data/EE1.25_EI0.0_IE0.0_II0.0_coh0_trialCount5_20250624_083633.pkl",
+    "sha256": "221cd9a31370858dfb51c0000d549b98fb4730981b086a467d2afafc43bcb219",
+    "metadata": {
+      "gamma_ee": 1.25,
+      "gamma_ei": 0.0,
+      "gamma_ie": 0.0,
+      "gamma_ii": 0.0,
+      "coherence": 0,
+      "num_trial": 5,
+      "threshold": 60,
+      "trial_len": 2000,
+      "BG_len": 200,
+      "input_amp": 0.00156,
+      "timestamp": "20250624_083633"
+    },
+    "has_metadata": true,
+    "container": "dict",
+    "unchanged": true
+  },
+  {
+    "path": "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/]'?/data/EE1.25_EI0.0_IE0.0_II0.0_coh0_trialCount5_20250626_121021.pkl",
+    "sha256": "0f84468eb6138f358239e72bba83f36d7f554110ce708a67015f31454acebf83",
+    "metadata": {
+      "gamma_ee": 1.25,
+      "gamma_ei": 0.0,
+      "gamma_ie": 0.0,
+      "gamma_ii": 0.0,
+      "coherence": 0,
+      "num_trial": 5,
+      "threshold": 60,
+      "trial_len": 2000,
+      "BG_len": 200,
+      "input_amp": 0.00156,
+      "timestamp": "20250626_121021"
+    },
+    "has_metadata": true,
+    "container": "dict",
+    "unchanged": true
+  },
+  {
+    "path": "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/]'?/data/EE1.25_EI0.0_IE0.0_II0.0_coh12.8_trialCount50_20250801_160101.pkl",
+    "sha256": "b4ddc94e3b9fb16d4c6aa08bdeebd0851ee9228222491e672a465b2e8dda7f83",
+    "metadata": {
+      "gamma_ee": 1.25,
+      "gamma_ei": 0.0,
+      "gamma_ie": 0.0,
+      "gamma_ii": 0.0,
+      "coherence": 12.8,
+      "num_trial": 50,
+      "threshold": 60,
+      "trial_len": 2000,
+      "BG_len": 200,
+      "input_amp": 0.00156,
+      "timestamp": "20250801_160101"
+    },
+    "has_metadata": true,
+    "container": "dict",
+    "unchanged": true
+  },
+  {
+    "path": "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/]'?/data/EE1.25_EI0.0_IE0.0_II0.0_coh12.8_trialCount5_20250428_233214.pkl",
+    "sha256": "bf775c1f0243629cbe400e417f1298d4a54a2ca9c5fe6319e52a76a276c5acb4",
+    "metadata": {
+      "gamma_ee": 1.25,
+      "gamma_ei": 0.0,
+      "gamma_ie": 0.0,
+      "gamma_ii": 0.0,
+      "coherence": 12.8,
+      "num_trial": 5,
+      "threshold": 60,
+      "trial_len": 2000,
+      "BG_len": 200,
+      "input_amp": 0.00156,
+      "timestamp": "20250428_233214"
+    },
+    "has_metadata": true,
+    "container": "dict",
+    "unchanged": true
+  },
+  {
+    "path": "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/]'?/data/EE1.25_EI0.0_IE0.0_II0.0_coh12.8_trialCount5_20250626_121021.pkl",
+    "sha256": "684c9fcbb001ddc7480f9934d3c8b9acc2fdf957bd5415b7c54e009d15656c9b",
+    "metadata": {
+      "gamma_ee": 1.25,
+      "gamma_ei": 0.0,
+      "gamma_ie": 0.0,
+      "gamma_ii": 0.0,
+      "coherence": 12.8,
+      "num_trial": 5,
+      "threshold": 60,
+      "trial_len": 2000,
+      "BG_len": 200,
+      "input_amp": 0.00156,
+      "timestamp": "20250626_121021"
+    },
+    "has_metadata": true,
+    "container": "dict",
+    "unchanged": true
+  },
+  {
+    "path": "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/]'?/data/EE1.25_EI0.0_IE0.0_II0.0_coh12.8_trialCount5_20250801_122138.pkl",
+    "sha256": "a154eb00f97bdfaf562d1917e574075028ccb3bdbb097e11e14a1b98734355d1",
+    "metadata": {
+      "gamma_ee": 1.25,
+      "gamma_ei": 0.0,
+      "gamma_ie": 0.0,
+      "gamma_ii": 0.0,
+      "coherence": 12.8,
+      "num_trial": 5,
+      "threshold": 60,
+      "trial_len": 2000,
+      "BG_len": 200,
+      "input_amp": 0.00156,
+      "timestamp": "20250801_122138"
+    },
+    "has_metadata": true,
+    "container": "dict",
+    "unchanged": true
+  },
+  {
+    "path": "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/]'?/data/EE1.25_EI0.0_IE0.0_II0.0_coh25.6_trialCount5_20250428_233214.pkl",
+    "sha256": "cf1a02f14ef6c45b50bc0903501797889d295bb24c97b980e1807a2b85f13256",
+    "metadata": {
+      "gamma_ee": 1.25,
+      "gamma_ei": 0.0,
+      "gamma_ie": 0.0,
+      "gamma_ii": 0.0,
+      "coherence": 25.6,
+      "num_trial": 5,
+      "threshold": 60,
+      "trial_len": 2000,
+      "BG_len": 200,
+      "input_amp": 0.00156,
+      "timestamp": "20250428_233214"
+    },
+    "has_metadata": true,
+    "container": "dict",
+    "unchanged": true
+  },
+  {
+    "path": "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/]'?/data/EE1.25_EI0.0_IE0.0_II0.0_coh25.6_trialCount5_20250626_121021.pkl",
+    "sha256": "46d8fd586266799465ee976707d6a3c115ac84840604a128a02ee54014ea589f",
+    "metadata": {
+      "gamma_ee": 1.25,
+      "gamma_ei": 0.0,
+      "gamma_ie": 0.0,
+      "gamma_ii": 0.0,
+      "coherence": 25.6,
+      "num_trial": 5,
+      "threshold": 60,
+      "trial_len": 2000,
+      "BG_len": 200,
+      "input_amp": 0.00156,
+      "timestamp": "20250626_121021"
+    },
+    "has_metadata": true,
+    "container": "dict",
+    "unchanged": true
+  },
+  {
+    "path": "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/]'?/data/EE1.25_EI0.0_IE0.0_II0.0_coh3.2_trialCount50_20250730_221818.pkl",
+    "sha256": "f42c96b05e35962ff83423165ae6a9724b8473e90d72a83acf7cb0e9efeb841e",
+    "metadata": {
+      "gamma_ee": 1.25,
+      "gamma_ei": 0.0,
+      "gamma_ie": 0.0,
+      "gamma_ii": 0.0,
+      "coherence": 3.2,
+      "num_trial": 50,
+      "threshold": 60,
+      "trial_len": 2000,
+      "BG_len": 200,
+      "input_amp": 0.00156,
+      "timestamp": "20250730_221818"
+    },
+    "has_metadata": true,
+    "container": "dict",
+    "unchanged": true
+  },
+  {
+    "path": "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/]'?/data/EE1.25_EI0.0_IE0.0_II0.0_coh3.2_trialCount5_20250428_233214.pkl",
+    "sha256": "948c2d388de83cedd8647cc86d8371827b13d305cedbd4545a497ddf8c23ea9f",
+    "metadata": {
+      "gamma_ee": 1.25,
+      "gamma_ei": 0.0,
+      "gamma_ie": 0.0,
+      "gamma_ii": 0.0,
+      "coherence": 3.2,
+      "num_trial": 5,
+      "threshold": 60,
+      "trial_len": 2000,
+      "BG_len": 200,
+      "input_amp": 0.00156,
+      "timestamp": "20250428_233214"
+    },
+    "has_metadata": true,
+    "container": "dict",
+    "unchanged": true
+  },
+  {
+    "path": "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/]'?/data/EE1.25_EI0.0_IE0.0_II0.0_coh3.2_trialCount5_20250626_111701.pkl",
+    "sha256": "7091b30c3e9622273daca7105f4192fa9002a8e7fff3ce78722bb8f35d29f7b8",
+    "metadata": {
+      "gamma_ee": 1.25,
+      "gamma_ei": 0.0,
+      "gamma_ie": 0.0,
+      "gamma_ii": 0.0,
+      "coherence": 3.2,
+      "num_trial": 5,
+      "threshold": 60,
+      "trial_len": 2000,
+      "BG_len": 200,
+      "input_amp": 0.00156,
+      "timestamp": "20250626_111701"
+    },
+    "has_metadata": true,
+    "container": "dict",
+    "unchanged": true
+  },
+  {
+    "path": "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/]'?/data/EE1.25_EI0.0_IE0.0_II0.0_coh3.2_trialCount5_20250626_121021.pkl",
+    "sha256": "dc6cf2a17fad4a84d18a98715d807f74ce7305268371879975814797b73792fd",
+    "metadata": {
+      "gamma_ee": 1.25,
+      "gamma_ei": 0.0,
+      "gamma_ie": 0.0,
+      "gamma_ii": 0.0,
+      "coherence": 3.2,
+      "num_trial": 5,
+      "threshold": 60,
+      "trial_len": 2000,
+      "BG_len": 200,
+      "input_amp": 0.00156,
+      "timestamp": "20250626_121021"
+    },
+    "has_metadata": true,
+    "container": "dict",
+    "unchanged": true
+  },
+  {
+    "path": "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/]'?/data/EE1.25_EI0.0_IE0.0_II0.0_coh51.2_trialCount5_20250428_233214.pkl",
+    "sha256": "a8af2ddc92cef8df778c00ae35d34f65efc81e0ba90386c2b91375b290f5a296",
+    "metadata": {
+      "gamma_ee": 1.25,
+      "gamma_ei": 0.0,
+      "gamma_ie": 0.0,
+      "gamma_ii": 0.0,
+      "coherence": 51.2,
+      "num_trial": 5,
+      "threshold": 60,
+      "trial_len": 2000,
+      "BG_len": 200,
+      "input_amp": 0.00156,
+      "timestamp": "20250428_233214"
+    },
+    "has_metadata": true,
+    "container": "dict",
+    "unchanged": true
+  },
+  {
+    "path": "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/]'?/data/EE1.25_EI0.0_IE0.0_II0.0_coh51.2_trialCount5_20250626_121021.pkl",
+    "sha256": "1343074284c5c0d233295d801d7062d7c74c8155a5a0750fe578ecc9a2fedaf5",
+    "metadata": {
+      "gamma_ee": 1.25,
+      "gamma_ei": 0.0,
+      "gamma_ie": 0.0,
+      "gamma_ii": 0.0,
+      "coherence": 51.2,
+      "num_trial": 5,
+      "threshold": 60,
+      "trial_len": 2000,
+      "BG_len": 200,
+      "input_amp": 0.00156,
+      "timestamp": "20250626_121021"
+    },
+    "has_metadata": true,
+    "container": "dict",
+    "unchanged": true
+  },
+  {
+    "path": "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/]'?/data/EE1.25_EI0.0_IE0.0_II0.0_coh6.4_trialCount50_20250801_121236.pkl",
+    "sha256": "2faf8b848f5df2aea01e4cb457eca6f1d829b54a1431cdd198b2555576d65789",
+    "metadata": {
+      "gamma_ee": 1.25,
+      "gamma_ei": 0.0,
+      "gamma_ie": 0.0,
+      "gamma_ii": 0.0,
+      "coherence": 6.4,
+      "num_trial": 50,
+      "threshold": 60,
+      "trial_len": 2000,
+      "BG_len": 200,
+      "input_amp": 0.00156,
+      "timestamp": "20250801_121236"
+    },
+    "has_metadata": true,
+    "container": "dict",
+    "unchanged": true
+  },
+  {
+    "path": "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/]'?/data/EE1.25_EI0.0_IE0.0_II0.0_coh6.4_trialCount5_20250624_031828.pkl",
+    "sha256": "37e1e2dd40b8bf14748ccf9c65659d77b18b414a3fbb64be3965c21c97fa3d75",
+    "metadata": {
+      "gamma_ee": 1.25,
+      "gamma_ei": 0.0,
+      "gamma_ie": 0.0,
+      "gamma_ii": 0.0,
+      "coherence": 6.4,
+      "num_trial": 5,
+      "threshold": 60,
+      "trial_len": 2000,
+      "BG_len": 300,
+      "input_amp": 0.00156,
+      "timestamp": "2025-06-24T03:18:28.148854"
+    },
+    "has_metadata": true,
+    "container": "dict",
+    "unchanged": true
+  },
+  {
+    "path": "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/]'?/data/EE1.25_EI0.0_IE0.0_II0.0_coh6.4_trialCount5_20250626_121021.pkl",
+    "sha256": "eb6e082d9c6fb857266df59e963da3d0f66214984bc1277105460a8f5bc2844e",
+    "metadata": {
+      "gamma_ee": 1.25,
+      "gamma_ei": 0.0,
+      "gamma_ie": 0.0,
+      "gamma_ii": 0.0,
+      "coherence": 6.4,
+      "num_trial": 5,
+      "threshold": 60,
+      "trial_len": 2000,
+      "BG_len": 200,
+      "input_amp": 0.00156,
+      "timestamp": "20250626_121021"
+    },
+    "has_metadata": true,
+    "container": "dict",
+    "unchanged": true
+  },
+  {
+    "path": "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/]'?/data/Functions.pkl",
+    "sha256": "28fabad123aa454dbbcef21c44e7146d1fc2b76d7c185acda328c37acb47f9c8",
+    "metadata": {
+      "gamma_ee": 1.25,
+      "gamma_ei": 0.0,
+      "gamma_ie": 0.0,
+      "gamma_ii": 0.0,
+      "coherence": 6.4,
+      "num_trial": 5,
+      "threshold": 60,
+      "trial_len": 2000,
+      "BG_len": 200,
+      "input_amp": 0.00156,
+      "timestamp": "20250428_233214"
+    },
+    "has_metadata": true,
+    "container": "dict",
+    "unchanged": true
+  }
+]

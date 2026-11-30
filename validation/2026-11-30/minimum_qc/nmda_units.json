@@ -1,0 +1,35 @@
+{
+  "model_voltage_declaration": "v : 1; numeric rest/reset/threshold -0.07/-0.055/-0.05",
+  "current_formula": "1/(1+0.001*exp(-0.062*v)/3.57)",
+  "printed_reference_formula": "1/(1+Mg_mM*exp(-0.062*V_mV/3.57))",
+  "voltage_physical_calibration_is_assumed_for_comparison_not_author_confirmed": true,
+  "references": [
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0062379",
+    "https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0062379.e008&type=thumbnail",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4512247/"
+  ],
+  "rows": [
+    {
+      "raw_v": -0.07,
+      "assumed_physical_mV": -70.0,
+      "current_factor": 0.9997187487515665,
+      "same_code_algebra_with_mV_and_1mM": 0.04447072032135603,
+      "printed_Wang2013_Lo2015_equation_factor": 0.22869647692639844
+    },
+    {
+      "raw_v": -0.055,
+      "assumed_physical_mV": -55.0,
+      "current_factor": 0.9997190101201755,
+      "same_code_algebra_with_mV_and_1mM": 0.10551128204160029,
+      "printed_Wang2013_Lo2015_equation_factor": 0.27784386036985054
+    },
+    {
+      "raw_v": -0.05,
+      "assumed_physical_mV": -50.0,
+      "current_factor": 0.9997190971890734,
+      "same_code_algebra_with_mV_and_1mM": 0.13854419239651206,
+      "printed_Wang2013_Lo2015_equation_factor": 0.29559830271569126
+    }
+  ],
+  "conclusion": "Current implementation is not algebraically identical to the displayed paper equation. Both the raw-value unit convention and the placement of 3.57 need explicit author confirmation; no formula is changed."
+}

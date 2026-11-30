@@ -1,0 +1,57 @@
+{
+  "bundle": "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/dist/DESSiNe_DMApp.app",
+  "argv": [
+    "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/dist/DESSiNe_DMApp.app/Contents/MacOS/DESSiNe_DMApp"
+  ],
+  "started_utc": "2026-11-30T16:01:56.747566+00:00",
+  "launch_method": "direct bundle executable, native Cocoa Qt; separate from Finder/Gatekeeper test",
+  "environment_removed": [
+    "PYTHONPATH",
+    "PYTHONHOME",
+    "QT_QPA_PLATFORM",
+    "MPLBACKEND",
+    "QT_PLUGIN_PATH",
+    "QT_QPA_PLATFORM_PLUGIN_PATH"
+  ],
+  "pid": 31383,
+  "exit_before_cleanup": null,
+  "window_observation": {
+    "available": true,
+    "matching": [
+      {
+        "kCGWindowOwnerPID": 31383,
+        "kCGWindowNumber": 14556,
+        "kCGWindowLayer": 0
+      },
+      {
+        "kCGWindowOwnerPID": 31383,
+        "kCGWindowNumber": 14543,
+        "kCGWindowLayer": 0
+      },
+      {
+        "kCGWindowOwnerPID": 31383,
+        "kCGWindowNumber": 14542,
+        "kCGWindowLayer": 0
+      },
+      {
+        "kCGWindowOwnerPID": 31383,
+        "kCGWindowNumber": 14541,
+        "kCGWindowLayer": 0
+      },
+      {
+        "kCGWindowOwnerPID": 31383,
+        "kCGWindowNumber": 14540,
+        "kCGWindowLayer": 0
+      },
+      {
+        "kCGWindowOwnerPID": 31383,
+        "kCGWindowNumber": 14539,
+        "kCGWindowLayer": 0
+      }
+    ]
+  },
+  "running_before_cleanup": true,
+  "final_exit_code": -15,
+  "cleanup_complete": true,
+  "finished_utc": "2026-11-30T16:02:11.994607+00:00"
+}

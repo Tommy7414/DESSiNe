@@ -1,0 +1,220 @@
+{
+  "created_utc": "2026-11-30T15:55:14.249529+00:00",
+  "task": "Submission 1.2.4 canonical frozen source standard-wheel clean-install validation",
+  "status": "pass",
+  "verification_basis": "current-frozen-package-snapshot",
+  "checkout": "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN",
+  "verification_source_root": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/frozen-source",
+  "source_manifest_path": "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/submission-release/wheel/source-manifest.json",
+  "source_manifest_file_sha256": "21a7c69f41d2f57cfecc446bd2b5eafee2dcac5119201dfb74e195ee3b701d92",
+  "manifest_sha256": "3b0a517e972f4213a27b78e2c4436ca898ef232f96fcd43defe5fa30d72bbb3d",
+  "manifest_file_count": 30,
+  "temporary_root": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi",
+  "venv": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv",
+  "build_source": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/build-source",
+  "outside_checkout": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/outside-checkout",
+  "wheelhouse": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/wheelhouse",
+  "fresh_venv": true,
+  "reused_venv": false,
+  "system_site_packages": false,
+  "host_python": "/opt/homebrew/opt/python@3.11/bin/python3.11",
+  "commands": [
+    {
+      "label": "build-toolchain",
+      "argv": [
+        "/opt/homebrew/opt/python@3.11/bin/python3.11",
+        "-I",
+        "-c",
+        "import json,platform,setuptools,wheel;print(json.dumps({'python':platform.python_version(),'setuptools':setuptools.__version__,'wheel':wheel.__version__}))"
+      ],
+      "cwd": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/outside-checkout",
+      "started_utc": "2026-11-30T15:55:14.277182+00:00",
+      "log": "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/submission-release/wheel/build-toolchain.log",
+      "exit_code": 0,
+      "finished_utc": "2026-11-30T15:55:14.409265+00:00",
+      "log_sha256": "47bdf11982f1085c6218b763c75b9845828f193fc7e246953857dcfab8f3c674"
+    },
+    {
+      "label": "build-wheel",
+      "argv": [
+        "/opt/homebrew/opt/python@3.11/bin/python3.11",
+        "-I",
+        "-m",
+        "pip",
+        "wheel",
+        "--no-input",
+        "--disable-pip-version-check",
+        "--no-index",
+        "--no-build-isolation",
+        "--no-deps",
+        "--wheel-dir",
+        "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/submission-release/wheel",
+        "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/build-source"
+      ],
+      "cwd": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/outside-checkout",
+      "started_utc": "2026-11-30T15:55:14.409731+00:00",
+      "log": "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/submission-release/wheel/build-wheel.log",
+      "exit_code": 0,
+      "finished_utc": "2026-11-30T15:55:15.697132+00:00",
+      "log_sha256": "939218b5f14cd01b947f02e1673f43fc9fd6ab62f1659a6911669df28d20adf6"
+    },
+    {
+      "label": "create-fresh-venv",
+      "argv": [
+        "/opt/homebrew/opt/python@3.11/bin/python3.11",
+        "-I",
+        "-m",
+        "venv",
+        "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv"
+      ],
+      "cwd": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/outside-checkout",
+      "started_utc": "2026-11-30T15:55:15.701940+00:00",
+      "log": "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/submission-release/wheel/create-fresh-venv.log",
+      "exit_code": 0,
+      "finished_utc": "2026-11-30T15:55:17.984680+00:00",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "fresh-venv-before-install",
+      "argv": [
+        "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/bin/python",
+        "-I",
+        "-c",
+        "import importlib.metadata as m,json,sys,site;print(json.dumps({'prefix':sys.prefix,'base_prefix':sys.base_prefix,'user_site_enabled':site.ENABLE_USER_SITE,'distributions':sorted((d.metadata['Name'],d.version) for d in m.distributions())},indent=2))"
+      ],
+      "cwd": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/outside-checkout",
+      "started_utc": "2026-11-30T15:55:17.985745+00:00",
+      "log": "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/submission-release/wheel/fresh-venv-before-install.log",
+      "exit_code": 0,
+      "finished_utc": "2026-11-30T15:55:18.046042+00:00",
+      "log_sha256": "5611b255848ac2c06fc39c7ef2c5c4ef1734b18948a6405adca784091887d318"
+    },
+    {
+      "label": "install-wheel-offline",
+      "argv": [
+        "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/bin/python",
+        "-I",
+        "-m",
+        "pip",
+        "install",
+        "--no-input",
+        "--disable-pip-version-check",
+        "--no-index",
+        "--find-links",
+        "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/wheelhouse",
+        "--report",
+        "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/submission-release/wheel/install-report.json",
+        "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/submission-release/wheel/dessine-1.2.4-py3-none-any.whl"
+      ],
+      "cwd": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/outside-checkout",
+      "started_utc": "2026-11-30T15:55:18.792942+00:00",
+      "log": "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/submission-release/wheel/install-wheel-offline.log",
+      "exit_code": 0,
+      "finished_utc": "2026-11-30T15:55:33.878424+00:00",
+      "log_sha256": "683322c6830211b3eb39cbce3e1e2ede457c7c762b7efcef3f66044ce2f49e1d"
+    },
+    {
+      "label": "verify-installed",
+      "argv": [
+        "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/bin/python",
+        "-I",
+        "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/outside-checkout/verify_installed.py",
+        "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/submission-release/wheel/clean_install_state.json",
+        "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/submission-release/wheel/installed_verification.json"
+      ],
+      "cwd": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/outside-checkout",
+      "started_utc": "2026-11-30T15:55:33.880271+00:00",
+      "log": "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/submission-release/wheel/verify-installed.log",
+      "exit_code": 0,
+      "finished_utc": "2026-11-30T15:56:12.087838+00:00",
+      "log_sha256": "d04dd50eab85e7a8ebd206d005d9984c0c587d0426fc71c71939557bace61463"
+    },
+    {
+      "label": "pip-check",
+      "argv": [
+        "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/bin/python",
+        "-I",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "cwd": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/outside-checkout",
+      "started_utc": "2026-11-30T15:56:12.089325+00:00",
+      "log": "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/submission-release/wheel/pip-check.log",
+      "exit_code": 0,
+      "finished_utc": "2026-11-30T15:56:12.354039+00:00",
+      "log_sha256": "9261363b733079a641c2e4cc9bc46ffa1d8336945a87f807b6cf68847dbc9b09"
+    },
+    {
+      "label": "pip-freeze",
+      "argv": [
+        "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/bin/python",
+        "-I",
+        "-m",
+        "pip",
+        "freeze",
+        "--all"
+      ],
+      "cwd": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/outside-checkout",
+      "started_utc": "2026-11-30T15:56:12.354585+00:00",
+      "log": "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/submission-release/wheel/pip-freeze.log",
+      "exit_code": 0,
+      "finished_utc": "2026-11-30T15:56:12.737686+00:00",
+      "log_sha256": "d8fd21789966aa0a3ec39a9f7f08a3345996f82e251ad5d4a8c6baf281e2192b"
+    },
+    {
+      "label": "pip-inspect",
+      "argv": [
+        "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/bin/python",
+        "-I",
+        "-m",
+        "pip",
+        "inspect",
+        "--local"
+      ],
+      "cwd": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/outside-checkout",
+      "started_utc": "2026-11-30T15:56:12.738387+00:00",
+      "log": "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/submission-release/wheel/pip-inspect.log",
+      "exit_code": 0,
+      "finished_utc": "2026-11-30T15:56:13.019825+00:00",
+      "log_sha256": "f19fb0c87bdcebe9c46e3f31cb5613eb08e69ef2f8fc93dc9b1c1a628e90bba4"
+    }
+  ],
+  "build_isolation": false,
+  "build_tooling_source": "Existing host setuptools/wheel; build uses --no-build-isolation",
+  "runtime_install_mode": "Fresh isolated venv; normal wheel install; offline cache archives",
+  "system_packages_modified": false,
+  "published": false,
+  "limitations": [
+    "Build uses existing host setuptools/wheel with --no-build-isolation.",
+    "Runtime install uses cached wheel archives; this does not re-test network download availability.",
+    "Imports do not create GUI windows or execute full scientific simulations; full pytest/coverage and native GUI evidence are separate."
+  ],
+  "environment_controls": {
+    "HOME": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/isolated-home",
+    "PYTHONPATH": "removed",
+    "PYTHONHOME": "removed",
+    "PYTHONUSERBASE": "removed",
+    "VIRTUAL_ENV": "removed",
+    "PYTHONNOUSERSITE": "1",
+    "PIP_CONFIG_FILE": "/dev/null",
+    "PIP_CACHE_DIR": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/pip-cache",
+    "XDG_CACHE_HOME": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/cache",
+    "MPLCONFIGDIR": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/matplotlib",
+    "MPLBACKEND": "Agg",
+    "QT_QPA_PLATFORM": "offscreen"
+  },
+  "wheel": "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/submission-release/wheel/dessine-1.2.4-py3-none-any.whl",
+  "wheel_sha256": "4990af53bcbe42e3b2fae8de01528a98e4fdc9fa7087416a34acb341cccdc26f",
+  "wheel_size_bytes": 5061597,
+  "python": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/bin/python",
+  "venv_pyvenv_cfg": "home = /opt/homebrew/opt/python@3.11/bin\ninclude-system-site-packages = false\nversion = 3.11.13\nexecutable = /opt/homebrew/Cellar/python@3.11/3.11.13/Frameworks/Python.framework/Versions/3.11/bin/python3.11\ncommand = /opt/homebrew/opt/python@3.11/bin/python3.11 -m venv /var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv\n",
+  "cached_wheel_archive_count": 47,
+  "cached_archives_root": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse",
+  "snapshot_before": "snapshot-before.json",
+  "snapshot_after": "snapshot-after.json",
+  "snapshot_unchanged": true,
+  "live_workspace_comparison": "live-workspace-comparison.json",
+  "live_workspace_matches_snapshot": true,
+  "finished_utc": "2026-11-30T15:56:13.037776+00:00"
+}

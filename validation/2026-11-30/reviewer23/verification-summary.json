@@ -1,0 +1,100 @@
+{
+  "checked_unix": 1796012879.7210739,
+  "status": "pass for completed local gates; external/scientific gates remain explicit",
+  "manifest_sha256": "cc144e93df22659b05c28a2b7d4ded6141540d921e48293236ff4056ff3c1dd8",
+  "input_count": 52,
+  "snapshot_unchanged": true,
+  "live_matches": true,
+  "full_suite": {
+    "tests": 87,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "result": "87 passed in 84.53s"
+  },
+  "coverage": {
+    "overall": {
+      "covered_lines": 1546,
+      "num_statements": 3376,
+      "covered_branches": 293,
+      "num_branches": 824,
+      "line_percent": 45.79383886255924,
+      "branch_percent": 35.55825242718446
+    },
+    "core": {
+      "covered_lines": 876,
+      "num_statements": 1252,
+      "covered_branches": 136,
+      "num_branches": 252,
+      "line_percent": 69.96805111821087,
+      "branch_percent": 53.96825396825397
+    },
+    "validation": {
+      "covered_lines": 432,
+      "num_statements": 933,
+      "covered_branches": 119,
+      "num_branches": 364,
+      "line_percent": 46.30225080385852,
+      "branch_percent": 32.69230769230769
+    },
+    "apps": {
+      "covered_lines": 238,
+      "num_statements": 1191,
+      "covered_branches": 38,
+      "num_branches": 208,
+      "line_percent": 19.98320738874895,
+      "branch_percent": 18.26923076923077
+    }
+  },
+  "wheel_sha256": "4c7750e35f49e9bbaf6ee3288ad3161c1319e544d58bc809682af01813549701",
+  "wheel_passed": true,
+  "mac_apps_source_bound": true,
+  "mac_distribution_notarized": false,
+  "linux_runtime_tested": false,
+  "remote_current_revision_ci_verified": false,
+  "pdf_sha256": "73038b33476503c520b684ecd35207e3845eba7d28c70e99dbf28fe1a758fad4",
+  "pdf_pages": 27,
+  "pdf_references": 32,
+  "protected_model_files_unchanged": [
+    "src/dessine/core/network_set.py",
+    "src/dessine/core/validation_analysis.py",
+    "src/dessine/validation/simulation.py"
+  ],
+  "original_manuscript_unchanged": true,
+  "historical_figure_sources": "awaiting_author",
+  "changed_project_files": [
+    "src/dessine/core/functions.py",
+    "src/dessine/apps/DESSiNe_EL.py",
+    "docs/api.md",
+    "docs/data_format.md",
+    "docs/figure_data_mapping.md",
+    "docs/tutorial.md",
+    "pyinstaller/DESSiNe_ELApp.spec",
+    "pyinstaller/DESSiNe_DMApp.spec",
+    ".github/workflows/numerical-tests.yml",
+    "README.md",
+    "VALIDATION.md"
+  ],
+  "added_project_files": [
+    "tests/test_missing_summaries.py",
+    "docs/model_provenance.md",
+    "docs/linux_install.md",
+    "docs/figure7_replacement.md",
+    "docs/scientific_rationale_draft.md",
+    "docs/deployment.md",
+    "docs/manuscript_reviewer23.patch",
+    "docs/superpowers/plans/2026-11-30-reviewer23-final.md",
+    "pyinstaller/requirements-build.txt",
+    "pyinstaller/official-release-workflow.patch",
+    ".github/workflows/macos-bundle-check.yml",
+    ".github/ISSUE_TEMPLATE/bug_report.yml"
+  ],
+  "local_document_links": "pass",
+  "next_gates": [
+    "author scientific/data provenance",
+    "Developer ID/notarization and clean-download test",
+    "available Linux runtime",
+    "official commit/version publication and actual remote CI"
+  ],
+  "author_original_tex_sha256": "08281084c5dc2ceaabc62c0a9cf14518ed7669e64ead6c0a12e88b26a8997b19"
+}

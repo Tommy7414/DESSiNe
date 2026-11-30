@@ -1,0 +1,46 @@
+{
+  "created_utc": "2026-11-30T15:55:14.231874+00:00",
+  "kind": "current frozen source package snapshot",
+  "files_sha256": {
+    "README.md": "e0941f1ccc6e93a0cb6a695cdaeba7819a444089437b3dfa6ca367139a62fda4",
+    "pyproject.toml": "83cf8950d214698a8c46b30560bf6a94c33fc9b7572d4601886b8e6a9bb14807",
+    "requirements-validation.txt": "1a6ec4b6f92b8af660311c6398dae915bf2a053fdc602437150e0aeb00b731c3",
+    "requirements.txt": "5f3252ecb093ace8ef5a4022746f84e098b06e9f186c0a6d5c2fea9437c24ff6",
+    "setup.cfg": "a0c515c944023ee0d7ccb948c03743c3baac92cdedb2502ee36def60d7319047",
+    "src/dessine/__init__.py": "4019495e063b1f4f0c4d286801c4862f419feead9cb43e1d49e20c891025ab52",
+    "src/dessine/apps/DESSiNe_DM.py": "d687599268502b127bac84df20f71746255197fe1ef5f82d008bec94e0af1fe0",
+    "src/dessine/apps/DESSiNe_EL.py": "537159c16a59815dd79de2d47ae57c74a063909bfecfbe7969547fa79cdaf305",
+    "src/dessine/apps/__init__.py": "f087e5702a1cdb18f27c56bff061f531aecde20ca2d6452231e4846d6c10b3ea",
+    "src/dessine/assets/ico/dessine_dm.ico": "4cc0a913df68eb918d48a1cbbcbec7064dc5aa9026a28ac48318569b6231a646",
+    "src/dessine/assets/ico/dessine_el.ico": "58fd39ca296a767de4ea801eeede04e062f5dd747728dc31446db48bc4f4ff0e",
+    "src/dessine/assets/icons/dessine_dm.icns": "4cc0a913df68eb918d48a1cbbcbec7064dc5aa9026a28ac48318569b6231a646",
+    "src/dessine/assets/icons/dessine_el.icns": "58fd39ca296a767de4ea801eeede04e062f5dd747728dc31446db48bc4f4ff0e",
+    "src/dessine/assets/images/DESSiNe_DM.PNG": "4cc0a913df68eb918d48a1cbbcbec7064dc5aa9026a28ac48318569b6231a646",
+    "src/dessine/assets/images/DESSiNe_EL.PNG": "58fd39ca296a767de4ea801eeede04e062f5dd747728dc31446db48bc4f4ff0e",
+    "src/dessine/core/__init__.py": "6e453882704d0fceab683fa4905ca2a9955723c27dab54de85f680dd04b7475a",
+    "src/dessine/core/data_generator.py": "867a7465404f0e3a72f94a5df0a4aef607c995154820d79b27d508e5d25da781",
+    "src/dessine/core/functions.py": "e82b68f6a5d76992489eb6a9f9200af29eb0acffb69a72ac15ca80996de57ab4",
+    "src/dessine/core/network_set.py": "ec895ae7d093682751f8116efb89db329d3086ec354d3181cc32c1ff65f1efee",
+    "src/dessine/core/plot_func.py": "93ec763d65b2bac21d4e9e359ebf2ca1704d425a4d8c39a1e8d5659cc943aa59",
+    "src/dessine/core/validation_analysis.py": "6d655e73c896fde0577a958476b583ada3586e3874e2590c00b8deaa6a609f17",
+    "src/dessine/validation/__init__.py": "17fe0ca797134df0dfb9709beb333e3770379de00d9e9e7100f8e57fa16b5b71",
+    "src/dessine/validation/__main__.py": "62300daae518af28e17f9b57c51e02512138d849787adcffb9521a03252bb00b",
+    "src/dessine/validation/alignment_audit.py": "189507802968d0ede07ee32906528d7e648a214102916cae6b0bb310a00e3509",
+    "src/dessine/validation/audit.py": "cb6ed32f9dcefc94d70a018a7a416a7b092c96ae54db96e89b9e32abc6cc6f76",
+    "src/dessine/validation/data_io.py": "bfa7e08587a38730f648f19daaf79b345eee266910e3af016fd89279301c0b23",
+    "src/dessine/validation/experiment.py": "57d296c65a5e53cc1b30e240bf37d2c2109fe4c646e944591889c8d88289dfa9",
+    "src/dessine/validation/report.py": "3fce8fc48c58484065883fadfc519c7d8773479cadd0788c2fd5b8422ade7e1c",
+    "src/dessine/validation/report_documents.py": "fa6239dadefc6d98d835c9790e1d5894a264005ece0467495f79ff078035c10c",
+    "src/dessine/validation/simulation.py": "06dc3804a37a15b9a1facb7b636d73d8cf8ecf76870d1b9236e82b1727145ff5"
+  },
+  "manifest_sha256": "3b0a517e972f4213a27b78e2c4436ca898ef232f96fcd43defe5fa30d72bbb3d",
+  "file_count": 30,
+  "excluded": [
+    "__pycache__",
+    "*.pyc",
+    ".DS_Store"
+  ],
+  "absent_optional_inputs": [
+    "setup.py"
+  ]
+}

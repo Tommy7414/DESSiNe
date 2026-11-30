@@ -1,0 +1,527 @@
+[
+  {
+    "filename": "Brian2-2.9.0-cp311-cp311-macosx_11_0_arm64.whl",
+    "name": "Brian2",
+    "version": "2.9.0",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/Brian2-2.9.0-cp311-cp311-macosx_11_0_arm64.whl",
+    "sha256": "e8f16cbefa0eaff42b4b679d5547e3e432396ae3e9d19941354605ce30b4e050",
+    "size_bytes": 1164576,
+    "original_wheel_tags": [
+      "cp311-cp311-macosx_11_0_arm64"
+    ]
+  },
+  {
+    "filename": "Cython-3.2.4-cp311-cp311-macosx_11_0_arm64.whl",
+    "name": "Cython",
+    "version": "3.2.4",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/Cython-3.2.4-cp311-cp311-macosx_11_0_arm64.whl",
+    "sha256": "ff9af2134c05e3734064808db95b4dd7341a39af06e8945d05ea358e1741aaed",
+    "size_bytes": 2953769,
+    "original_wheel_tags": [
+      "cp311-cp311-macosx_11_0_arm64"
+    ]
+  },
+  {
+    "filename": "Jinja2-3.1.6-py3-none-any.whl",
+    "name": "Jinja2",
+    "version": "3.1.6",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/Jinja2-3.1.6-py3-none-any.whl",
+    "sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67",
+    "size_bytes": 134899,
+    "original_wheel_tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "filename": "MarkupSafe-3.0.3-cp311-cp311-macosx_11_0_arm64.whl",
+    "name": "MarkupSafe",
+    "version": "3.0.3",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/MarkupSafe-3.0.3-cp311-cp311-macosx_11_0_arm64.whl",
+    "sha256": "4bd4cd07944443f5a265608cc6aab442e4f74dff8088b0dfc8238647b8f6ae9a",
+    "size_bytes": 12058,
+    "original_wheel_tags": [
+      "cp311-cp311-macosx_11_0_arm64"
+    ]
+  },
+  {
+    "filename": "MarkupSafe-3.0.4-cp311-cp311-macosx_11_0_arm64.whl",
+    "name": "MarkupSafe",
+    "version": "3.0.4",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/MarkupSafe-3.0.4-cp311-cp311-macosx_11_0_arm64.whl",
+    "sha256": "7d3391b2188d18737cb2fa147028b1096236eaa7e156446c650a489fa2cadc91",
+    "size_bytes": 12063,
+    "original_wheel_tags": [
+      "cp311-cp311-macosx_11_0_arm64"
+    ]
+  },
+  {
+    "filename": "PyQt5-5.15.11-cp38-abi3-macosx_11_0_arm64.whl",
+    "name": "PyQt5",
+    "version": "5.15.11",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/PyQt5-5.15.11-cp38-abi3-macosx_11_0_arm64.whl",
+    "sha256": "c8b03dd9380bb13c804f0bdb0f4956067f281785b5e12303d529f0462f9afdc2",
+    "size_bytes": 6579776,
+    "original_wheel_tags": [
+      "cp38-abi3-macosx_11_0_arm64"
+    ]
+  },
+  {
+    "filename": "PyQt5_Qt5-5.15.18-py3-none-macosx_11_0_arm64.whl",
+    "name": "PyQt5-Qt5",
+    "version": "5.15.18",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/PyQt5_Qt5-5.15.18-py3-none-macosx_11_0_arm64.whl",
+    "sha256": "c656af9c1e6aaa7f59bf3d8995f2fa09adbf6762b470ed284c31dca80d686a26",
+    "size_bytes": 36798484,
+    "original_wheel_tags": [
+      "py3-none-macosx_11_0_arm64"
+    ]
+  },
+  {
+    "filename": "PyQt5_Qt5-5.15.19-py3-none-macosx_11_0_arm64.whl",
+    "name": "PyQt5-Qt5",
+    "version": "5.15.19",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/PyQt5_Qt5-5.15.19-py3-none-macosx_11_0_arm64.whl",
+    "sha256": "66fa299dcdea1f430edbd6f6ca3dcb20430f19c508d13e3aa851d19034b7be7e",
+    "size_bytes": 36838788,
+    "original_wheel_tags": [
+      "py3-none-macosx_11_0_arm64"
+    ]
+  },
+  {
+    "filename": "PyQt5_sip-12.18.0-cp311-cp311-macosx_10_9_universal2.whl",
+    "name": "PyQt5_sip",
+    "version": "12.18.0",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/PyQt5_sip-12.18.0-cp311-cp311-macosx_10_9_universal2.whl",
+    "sha256": "13c32e9025d0ab5fe960ef64dcb4c6f7ec26156ddce2cf2f195600aa26e8f9fe",
+    "size_bytes": 122724,
+    "original_wheel_tags": [
+      "cp311-cp311-macosx_10_9_universal2"
+    ]
+  },
+  {
+    "filename": "PyQt5_sip-12.20.1-cp311-cp311-macosx_10_9_universal2.whl",
+    "name": "PyQt5_sip",
+    "version": "12.20.1",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/PyQt5_sip-12.20.1-cp311-cp311-macosx_10_9_universal2.whl",
+    "sha256": "7be2c759917fc9be925f001c1ad0d0532f8ea4131016ef3f31087e86113489fa",
+    "size_bytes": 124348,
+    "original_wheel_tags": [
+      "cp311-cp311-macosx_10_9_universal2"
+    ]
+  },
+  {
+    "filename": "contourpy-1.3.3-cp311-cp311-macosx_11_0_arm64.whl",
+    "name": "contourpy",
+    "version": "1.3.3",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/contourpy-1.3.3-cp311-cp311-macosx_11_0_arm64.whl",
+    "sha256": "23416f38bfd74d5d28ab8429cc4d63fa67d5068bd711a85edb1c3fb0c3e2f381",
+    "size_bytes": 270149,
+    "original_wheel_tags": [
+      "cp311-cp311-macosx_11_0_arm64"
+    ]
+  },
+  {
+    "filename": "cycler-0.12.1-py3-none-any.whl",
+    "name": "cycler",
+    "version": "0.12.1",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/cycler-0.12.1-py3-none-any.whl",
+    "sha256": "85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30",
+    "size_bytes": 8321,
+    "original_wheel_tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "filename": "filelock-3.18.0-py3-none-any.whl",
+    "name": "filelock",
+    "version": "3.18.0",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/filelock-3.18.0-py3-none-any.whl",
+    "sha256": "c401f4f8377c4464e6db25fff06205fd89bdd83b65eb0488ed1b160f780e21de",
+    "size_bytes": 16215,
+    "original_wheel_tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "filename": "filelock-3.19.1-py3-none-any.whl",
+    "name": "filelock",
+    "version": "3.19.1",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/filelock-3.19.1-py3-none-any.whl",
+    "sha256": "d38e30481def20772f5baf097c122c3babc4fcdb7e14e57049eb9d88c6dc017d",
+    "size_bytes": 15988,
+    "original_wheel_tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "filename": "filelock-3.20.0-py3-none-any.whl",
+    "name": "filelock",
+    "version": "3.20.0",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/filelock-3.20.0-py3-none-any.whl",
+    "sha256": "339b4732ffda5cd79b13f4e2711a31b0365ce445d95d243bb996273d072546a2",
+    "size_bytes": 16054,
+    "original_wheel_tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "filename": "fonttools-4.59.0-cp311-cp311-macosx_10_9_universal2.whl",
+    "name": "fonttools",
+    "version": "4.59.0",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/fonttools-4.59.0-cp311-cp311-macosx_10_9_universal2.whl",
+    "sha256": "841b2186adce48903c0fef235421ae21549020eca942c1da773ac380b056ab3c",
+    "size_bytes": 2782387,
+    "original_wheel_tags": [
+      "cp311-cp311-macosx_10_9_universal2"
+    ]
+  },
+  {
+    "filename": "fonttools-4.69.1-cp311-cp311-macosx_10_9_universal2.whl",
+    "name": "fonttools",
+    "version": "4.69.1",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/fonttools-4.69.1-cp311-cp311-macosx_10_9_universal2.whl",
+    "sha256": "1b7a214d39cd38e9904c4302ef3f3987c72c1a36577d91c04efa718cb61252b2",
+    "size_bytes": 3745253,
+    "original_wheel_tags": [
+      "cp311-cp311-macosx_10_9_universal2"
+    ]
+  },
+  {
+    "filename": "kiwisolver-1.4.9-cp311-cp311-macosx_11_0_arm64.whl",
+    "name": "kiwisolver",
+    "version": "1.4.9",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/kiwisolver-1.4.9-cp311-cp311-macosx_11_0_arm64.whl",
+    "sha256": "2405a7d98604b87f3fc28b1716783534b1b4b8510d8142adca34ee0bc3c87543",
+    "size_bytes": 65309,
+    "original_wheel_tags": [
+      "cp311-cp311-macosx_11_0_arm64"
+    ]
+  },
+  {
+    "filename": "kiwisolver-1.5.1-cp311-cp311-macosx_11_0_arm64.whl",
+    "name": "kiwisolver",
+    "version": "1.5.1",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/kiwisolver-1.5.1-cp311-cp311-macosx_11_0_arm64.whl",
+    "sha256": "dc1a26b8e53395a01c2c611e58602fa47461f136fba7cd5542e6db6d64be1839",
+    "size_bytes": 64071,
+    "original_wheel_tags": [
+      "cp311-cp311-macosx_11_0_arm64"
+    ]
+  },
+  {
+    "filename": "matplotlib-3.10.5-cp311-cp311-macosx_11_0_arm64.whl",
+    "name": "matplotlib",
+    "version": "3.10.5",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/matplotlib-3.10.5-cp311-cp311-macosx_11_0_arm64.whl",
+    "sha256": "903352681b59f3efbf4546985142a9686ea1d616bb054b09a537a06e4b892ccf",
+    "size_bytes": 8102130,
+    "original_wheel_tags": [
+      "cp311-cp311-macosx_11_0_arm64"
+    ]
+  },
+  {
+    "filename": "more_itertools-10.7.0-py3-none-any.whl",
+    "name": "more-itertools",
+    "version": "10.7.0",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/more_itertools-10.7.0-py3-none-any.whl",
+    "sha256": "d43980384673cb07d2f7d2d918c616b30c659c089ee23953f601d6609c67510e",
+    "size_bytes": 65278,
+    "original_wheel_tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "filename": "more_itertools-10.8.0-py3-none-any.whl",
+    "name": "more-itertools",
+    "version": "10.8.0",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/more_itertools-10.8.0-py3-none-any.whl",
+    "sha256": "52d4362373dcf7c52546bc4af9a86ee7c4579df9a8dc268be0a2f949d376cc9b",
+    "size_bytes": 69667,
+    "original_wheel_tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "filename": "mpmath-1.3.0-py3-none-any.whl",
+    "name": "mpmath",
+    "version": "1.3.0",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/mpmath-1.3.0-py3-none-any.whl",
+    "sha256": "a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c",
+    "size_bytes": 536198,
+    "original_wheel_tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "filename": "numpy-2.3.1-cp311-cp311-macosx_14_0_arm64.whl",
+    "name": "numpy",
+    "version": "2.3.1",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/numpy-2.3.1-cp311-cp311-macosx_14_0_arm64.whl",
+    "sha256": "0bb3a4a61e1d327e035275d2a993c96fa786e4913aa089843e6a2d9dd205c66a",
+    "size_bytes": 5378989,
+    "original_wheel_tags": [
+      "cp311-cp311-macosx_14_0_arm64"
+    ]
+  },
+  {
+    "filename": "numpy-2.4.4-cp311-cp311-macosx_14_0_arm64.whl",
+    "name": "numpy",
+    "version": "2.4.4",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/numpy-2.4.4-cp311-cp311-macosx_14_0_arm64.whl",
+    "sha256": "86b6f55f5a352b48d7fbfd2dbc3d5b780b2d79f4d3c121f33eb6efb22e9a2015",
+    "size_bytes": 5476566,
+    "original_wheel_tags": [
+      "cp311-cp311-macosx_14_0_arm64"
+    ]
+  },
+  {
+    "filename": "numpy-2.4.6-cp311-cp311-macosx_14_0_arm64.whl",
+    "name": "numpy",
+    "version": "2.4.6",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/numpy-2.4.6-cp311-cp311-macosx_14_0_arm64.whl",
+    "sha256": "4cfe66903cc32a9921a6733d96b19bb6abf310397581bbad89c228f5abaf0ee8",
+    "size_bytes": 5469159,
+    "original_wheel_tags": [
+      "cp311-cp311-macosx_14_0_arm64"
+    ]
+  },
+  {
+    "filename": "packaging-26.0-py3-none-any.whl",
+    "name": "packaging",
+    "version": "26.0",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/packaging-26.0-py3-none-any.whl",
+    "sha256": "b36f1fef9334a5588b4166f8bcd26a14e521f2b55e6b9de3aaa80d3ff7a37529",
+    "size_bytes": 74366,
+    "original_wheel_tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "filename": "packaging-26.2-py3-none-any.whl",
+    "name": "packaging",
+    "version": "26.2",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/packaging-26.2-py3-none-any.whl",
+    "sha256": "5fc45236b9446107ff2415ce77c807cee2862cb6fac22b8a73826d0693b0980e",
+    "size_bytes": 100195,
+    "original_wheel_tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "filename": "packaging-26.4-py3-none-any.whl",
+    "name": "packaging",
+    "version": "26.4",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/packaging-26.4-py3-none-any.whl",
+    "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+    "size_bytes": 140049,
+    "original_wheel_tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "filename": "pandas-2.3.1-cp311-cp311-macosx_11_0_arm64.whl",
+    "name": "pandas",
+    "version": "2.3.1",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/pandas-2.3.1-cp311-cp311-macosx_11_0_arm64.whl",
+    "sha256": "fe7317f578c6a153912bd2292f02e40c1d8f253e93c599e82620c7f69755c74f",
+    "size_bytes": 10823181,
+    "original_wheel_tags": [
+      "cp311-cp311-macosx_11_0_arm64"
+    ]
+  },
+  {
+    "filename": "pandas-2.3.3-cp311-cp311-macosx_11_0_arm64.whl",
+    "name": "pandas",
+    "version": "2.3.3",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/pandas-2.3.3-cp311-cp311-macosx_11_0_arm64.whl",
+    "sha256": "8fe25fc7b623b0ef6b5009149627e34d2a4657e880948ec3c840e9402e5c1b45",
+    "size_bytes": 10833831,
+    "original_wheel_tags": [
+      "cp311-cp311-macosx_11_0_arm64"
+    ]
+  },
+  {
+    "filename": "pandas-3.0.2-cp311-cp311-macosx_11_0_arm64.whl",
+    "name": "pandas",
+    "version": "3.0.2",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/pandas-3.0.2-cp311-cp311-macosx_11_0_arm64.whl",
+    "sha256": "dbbd4aa20ca51e63b53bbde6a0fa4254b1aaabb74d2f542df7a7959feb1d760c",
+    "size_bytes": 9926987,
+    "original_wheel_tags": [
+      "cp311-cp311-macosx_11_0_arm64"
+    ]
+  },
+  {
+    "filename": "pillow-11.3.0-cp311-cp311-macosx_11_0_arm64.whl",
+    "name": "pillow",
+    "version": "11.3.0",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/pillow-11.3.0-cp311-cp311-macosx_11_0_arm64.whl",
+    "sha256": "9c412fddd1b77a75aa904615ebaa6001f169b26fd467b4be93aded278266b288",
+    "size_bytes": 4686560,
+    "original_wheel_tags": [
+      "cp311-cp311-macosx_11_0_arm64"
+    ]
+  },
+  {
+    "filename": "pillow-13.0.0-cp311-cp311-macosx_11_0_arm64.whl",
+    "name": "pillow",
+    "version": "13.0.0",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/pillow-13.0.0-cp311-cp311-macosx_11_0_arm64.whl",
+    "sha256": "37290fbef0c73e2d51d594eb78fded7dc7170d1c3ad0a890269e6fd8c8c4e061",
+    "size_bytes": 4856298,
+    "original_wheel_tags": [
+      "cp311-cp311-macosx_11_0_arm64"
+    ]
+  },
+  {
+    "filename": "pyparsing-3.2.3-py3-none-any.whl",
+    "name": "pyparsing",
+    "version": "3.2.3",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/pyparsing-3.2.3-py3-none-any.whl",
+    "sha256": "a749938e02d6fd0b59b356ca504a24982314bb090c383e3cf201c95ef7e2bfcf",
+    "size_bytes": 111120,
+    "original_wheel_tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "filename": "python_dateutil-2.9.0.post0-py3-none-any.whl",
+    "name": "python-dateutil",
+    "version": "2.9.0.post0",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/python_dateutil-2.9.0.post0-py3-none-any.whl",
+    "sha256": "a8b2bc7bffae282281c8140a97d3aa9c14da0b136dfe83f850eea9a5f7470427",
+    "size_bytes": 229892,
+    "original_wheel_tags": [
+      "py2-none-any",
+      "py3-none-any"
+    ]
+  },
+  {
+    "filename": "python_dateutil-4.0.0-py3-none-any.whl",
+    "name": "python-dateutil",
+    "version": "4.0.0",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/python_dateutil-4.0.0-py3-none-any.whl",
+    "sha256": "a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c",
+    "size_bytes": 92853,
+    "original_wheel_tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "filename": "pytz-2025.2-py3-none-any.whl",
+    "name": "pytz",
+    "version": "2025.2",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/pytz-2025.2-py3-none-any.whl",
+    "sha256": "5ddf76296dd8c44c26eb8f4b6f35488f3ccbf6fbbd7adee0b7262d43f0ec2f00",
+    "size_bytes": 509225,
+    "original_wheel_tags": [
+      "py2-none-any",
+      "py3-none-any"
+    ]
+  },
+  {
+    "filename": "pytz-2026.3.post1-py3-none-any.whl",
+    "name": "pytz",
+    "version": "2026.3.post1",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/pytz-2026.3.post1-py3-none-any.whl",
+    "sha256": "dd95840dd199baea12d9cc096a1d452caa6596a1c1e4b5f3dbd1541855d5e815",
+    "size_bytes": 508283,
+    "original_wheel_tags": [
+      "py2-none-any",
+      "py3-none-any"
+    ]
+  },
+  {
+    "filename": "pytz-2026.6-py3-none-any.whl",
+    "name": "pytz",
+    "version": "2026.6",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/pytz-2026.6-py3-none-any.whl",
+    "sha256": "7fed3fee8fd6bd4a2b7b75a8d56021d0624127bf69bd5691f115db929ac570b3",
+    "size_bytes": 506321,
+    "original_wheel_tags": [
+      "py2-none-any",
+      "py3-none-any"
+    ]
+  },
+  {
+    "filename": "scipy-1.16.1-cp311-cp311-macosx_14_0_arm64.whl",
+    "name": "scipy",
+    "version": "1.16.1",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/scipy-1.16.1-cp311-cp311-macosx_14_0_arm64.whl",
+    "sha256": "0a55ffe0ba0f59666e90951971a884d1ff6f4ec3275a48f472cfb64175570f77",
+    "size_bytes": 20909790,
+    "original_wheel_tags": [
+      "cp311-cp311-macosx_14_0_arm64"
+    ]
+  },
+  {
+    "filename": "scipy-1.17.1-cp311-cp311-macosx_14_0_arm64.whl",
+    "name": "scipy",
+    "version": "1.17.1",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/scipy-1.17.1-cp311-cp311-macosx_14_0_arm64.whl",
+    "sha256": "a3472cfbca0a54177d0faa68f697d8ba4c80bbdc19908c3465556d9f7efce9ee",
+    "size_bytes": 20334032,
+    "original_wheel_tags": [
+      "cp311-cp311-macosx_14_0_arm64"
+    ]
+  },
+  {
+    "filename": "six-1.17.0-py3-none-any.whl",
+    "name": "six",
+    "version": "1.17.0",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/six-1.17.0-py3-none-any.whl",
+    "sha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274",
+    "size_bytes": 11050,
+    "original_wheel_tags": [
+      "py2-none-any",
+      "py3-none-any"
+    ]
+  },
+  {
+    "filename": "sympy-1.14.0-py3-none-any.whl",
+    "name": "sympy",
+    "version": "1.14.0",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/sympy-1.14.0-py3-none-any.whl",
+    "sha256": "e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5",
+    "size_bytes": 6299353,
+    "original_wheel_tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "filename": "tzdata-2025.2-py3-none-any.whl",
+    "name": "tzdata",
+    "version": "2025.2",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/tzdata-2025.2-py3-none-any.whl",
+    "sha256": "1a403fada01ff9221ca8044d701868fa132215d84beb92242d9acd2147f667a8",
+    "size_bytes": 347839,
+    "original_wheel_tags": [
+      "py2-none-any",
+      "py3-none-any"
+    ]
+  },
+  {
+    "filename": "tzdata-2026.3-py3-none-any.whl",
+    "name": "tzdata",
+    "version": "2026.3",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/tzdata-2026.3-py3-none-any.whl",
+    "sha256": "dc096730c87af6cab1b171c9d532be840741ff5d459015e7f6947bd7d7e54931",
+    "size_bytes": 348168,
+    "original_wheel_tags": [
+      "py2-none-any",
+      "py3-none-any"
+    ]
+  },
+  {
+    "filename": "tzdata-2026.6-py3-none-any.whl",
+    "name": "tzdata",
+    "version": "2026.6",
+    "source_cache": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-q_ylo6yz/wheelhouse/tzdata-2026.6-py3-none-any.whl",
+    "sha256": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec",
+    "size_bytes": 348210,
+    "original_wheel_tags": [
+      "py2-none-any",
+      "py3-none-any"
+    ]
+  }
+]

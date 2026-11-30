@@ -1,0 +1,57 @@
+% Proposed replacement QC section. Keep operating instructions in Example Usage.
+\section*{Quality control}
+Quality control distinguishes functional verification, numerical analysis
+checks, and scientific model benchmarks. Executable tests cover analytic
+linear-drift, double-well and finite-lag Ornstein--Uhlenbeck references,
+decision-time definitions, both choice populations, no-decision outcomes,
+trajectory alignment, compatible metadata-based merging, and short actual
+Brian2 simulations. The local execution record, source hashes, JUnit output
+and coverage are supplied with the supplementary validation package. Coverage
+does not represent complete interactive GUI or cross-platform verification.
+A Numerical QC workflow is provided; a successful remote execution of this
+revised numerical test suite has not been verified.
+
+The four functional checks are retained here rather than in Example Usage:
+\begin{enumerate}
+\item \textbf{Single-session monitoring:} population activity and decision/event
+annotations are checked against the recorded quantities; this is not a
+universal claim of post-decision convergence to a winning attractor.
+\item \textbf{Landscape analysis:} analytic reference fixtures test integration
+sign and scale; empirical plots require explicit alignment and sufficient
+state-bin support. Concavity or progressively deepening wells is not imposed
+as a universal expected outcome.
+\item \textbf{Decision summaries:} accepted left and right decisions enter
+stimulus-relative decision-time summaries. Conditional accuracy and the
+no-decision fraction are reported separately; zero evidence has no designated
+correct response.
+\item \textbf{Data reuse:} trajectory alignment, lossless trial merging and
+metadata/protocol compatibility are checked; grouping is determined by
+embedded metadata rather than filenames.
+\end{enumerate}
+
+Sampling sensitivity was assessed using existing archived cohorts, state-bin
+widths of 0.1, 0.2 and 0.4 Hz, drift lags of 10, 20 and 40 ms, and requested
+bootstrap sample sizes of 50, 100 and 200 trials, resampled with replacement
+first across files and then trials. The existing practical target required
+at least 80\% usable bootstrap replicates and a 95th-percentile normalized
+error no greater than 0.20 relative to the finite full-cohort estimate.
+Some configurations met this target and others did not. These overlapping
+finite-reference comparisons do not establish a universal trial-count
+threshold or numerical convergence.
+
+A held-out confirmation used 360 trials across two connectivity settings and
+six evidence levels, with 30 trials per cell. Both settings displayed the
+expected descriptive accuracy/decision-time trends over positive evidence.
+However, the tested selective-inhibition configuration did not improve the
+joint efficiency endpoint. The opposing-attractor time-evolution claim
+remained unresolved because common-state support was insufficient.
+
+Whole-network timestep equivalence was not established. At zero evidence,
+halving the integration step increased conditional mean decision time by
+approximately 29--35\%. Input-count discretization also changes with the
+timestep, and the mapping of the normalized NMDA voltage expression to the
+published physical-unit formulation requires clarification. No neuronal or
+synaptic equation was changed during this validation. The supplementary
+qualitative benchmark explicitly separates observed behavior, results not
+reproduced, and unresolved mechanisms, including BSI modulation. These checks
+do not constitute quantitative replication of all original-model results.

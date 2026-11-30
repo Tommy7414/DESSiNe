@@ -1,0 +1,531 @@
+{
+  "audit_date": "2026-11-29",
+  "scope": "Direct visual and source audit of submitted Figures 1 and 7-11; no regeneration of results",
+  "reviewed_pdf": {
+    "path": "/Users/Jer_ry/Desktop/DESSiNe_main_0313_v2_2.pdf",
+    "sha256": "1ab68de963d65f32b456f4d703ee9663862f640207e6193f7d667b5d561f9f13",
+    "physical_page_count": 10,
+    "two_manuscript_pages_per_physical_page": true
+  },
+  "source_tex": {
+    "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/paper_tex/main.tex",
+    "sha256": "08281084c5dc2ceaabc62c0a9cf14518ed7669e64ead6c0a12e88b26a8997b19"
+  },
+  "source_pdf": {
+    "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/paper_tex/DESSiNe_main_0313_v2.pdf",
+    "sha256": "3137083362cf5486dad01acfca5473ba092d85ce284b0aedf3c9aa81529e451d",
+    "page_count": 20
+  },
+  "source_data_linkage_policy": "No source PKL files assigned to screenshots. The user confirmed no known source filenames/plot records; keep linkage pending. No software version inferred from image/PDF timestamps or release references.",
+  "figures": [
+    {
+      "figure_number": 1,
+      "source_texlabel": "fig0",
+      "pdfpage": 2,
+      "pdf_position": "left",
+      "source_pdf_page": 3,
+      "readable_parameters": {
+        "population_labels": [
+          "Exc_L",
+          "Exc_R",
+          "Inh_L",
+          "Inh_R",
+          "ExcBg"
+        ],
+        "controller_labels": [
+          "Ctr1",
+          "Ctr2",
+          "Ctr3",
+          "Ctr4"
+        ],
+        "sensory_label": "Sensory Input"
+      },
+      "observed_plot_settings": {
+        "top_down_line_style": "solid",
+        "excitatory_connections": "black triangle-headed",
+        "inhibitory_connections": "red bar-headed",
+        "sensory_arrows": "blue",
+        "population_label_mapping": {
+          "Exc_L": "E_L",
+          "Exc_R": "E_R",
+          "Inh_L": "I_L",
+          "Inh_R": "I_R",
+          "ExcBg": "NSE"
+        }
+      },
+      "trial_count": null,
+      "author_needs": [
+        "confirm population mapping",
+        "editable vector original if population labels are to be changed"
+      ],
+      "image_source": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/fig1.png",
+      "sha256": "315a6ae410132856c0945db774a53e41bbaf28a1e371a606e27bda2c2d7b8607",
+      "image_dimensions_px": [
+        1994,
+        1438
+      ],
+      "image_rgb_pixel_sha256": "6ea78ba52a29c9bf1bb0b06d709c699ffef57d63b8bf3948d88e215714b9f034",
+      "pdf_image_identity_verified_by_rgb_pixels": true,
+      "matching_pdf_embedded_image_indices": [
+        0
+      ],
+      "source-data-status": "not_applicable_schematic",
+      "source_record_paths": [],
+      "historical_software_version": null,
+      "source_tex_path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/paper_tex/main.tex",
+      "source_data_identification_from_matching_parameters": "not performed; condition match alone is insufficient",
+      "protocol": "conceptual circuit schematic",
+      "author_confirmation_status": "population mapping requires author confirmation"
+    },
+    {
+      "figure_number": 7,
+      "source_texlabel": "fig1",
+      "pdfpage": 7,
+      "pdf_position": "upper left",
+      "source_pdf_page": 13,
+      "readable_parameters": {
+        "decision_text_visible": "E_R Firing, RT = 1160.9...",
+        "decision_text_clipped": true,
+        "legend_neuron_indices": [
+          0
+        ],
+        "time_tick_values": [
+          0,
+          500,
+          1000,
+          1500
+        ],
+        "membrane_tick_range": [
+          -0.08,
+          0
+        ],
+        "rate_plot_y_range": [
+          0,
+          120
+        ]
+      },
+      "observed_plot_settings": {
+        "panel_layout": [
+          3,
+          3
+        ],
+        "rows": [
+          "excitatory E_L/E_R",
+          "inhibitory I_L/I_R",
+          "NSE"
+        ],
+        "columns": [
+          "representative membrane trace",
+          "spike raster",
+          "population rate"
+        ],
+        "axis_labels_present": false,
+        "axis_units_present": false,
+        "phase_markers_present": false,
+        "threshold_line_present": false,
+        "post_decision_phase_independently_identifiable": false,
+        "unit_labels_supported_by_current_plot_source": {
+          "x": "Time (ms)",
+          "left_y": "Membrane potential (model units)",
+          "middle_y": "Neuron index",
+          "right_y": "Firing rate (Hz)"
+        },
+        "warning": "Source-supported labels do not establish historical run settings. Physical V/mV calibration requires author confirmation and cannot be inferred from the numerical range.",
+        "membrane_state_representation": "network_set.py declares v dimensionless (: 1); plot_data plots raw v without volt conversion",
+        "physical_membrane_calibration_verified": false
+      },
+      "trial_count": {
+        "displayed_sessions": 1,
+        "source_trials": null
+      },
+      "author_needs": [
+        "source_record_identifiers",
+        "source_trial_selection",
+        "historical_software_version",
+        "historical_random_seed",
+        "full_simulation_parameters",
+        "historical_analysis_parameters",
+        "actual background/stimulus-offset/postdecision event times",
+        "actual decision definition and smoothing widths",
+        "unclipped decision readout",
+        "full monitor recording or reproducible replacement",
+        "physical calibration of dimensionless membrane state before any V/mV labeling"
+      ],
+      "image_source": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/Fig1_DESSiNe_EL.png",
+      "sha256": "9f1ba11521280b682e389c9569a44711faa5513ee0d7cf9fd6b625ac3f95da75",
+      "image_dimensions_px": [
+        1802,
+        1066
+      ],
+      "image_rgb_pixel_sha256": "751e36ca4068fc3bbc1bf255168bcc8cc731318ad47e396f3e63a756bcaa736b",
+      "pdf_image_identity_verified_by_rgb_pixels": true,
+      "matching_pdf_embedded_image_indices": [
+        0
+      ],
+      "source-data-status": "pending_author_confirmation",
+      "source_record_paths": [],
+      "historical_software_version": null,
+      "source_tex_path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/paper_tex/main.tex",
+      "source_data_identification_from_matching_parameters": "not performed; condition match alone is insufficient",
+      "protocol": "historical screenshot; exact run and analysis protocol pending author confirmation",
+      "author_confirmation_status": "user confirmed source filenames and plotting records are unavailable; keep mapping pending"
+    },
+    {
+      "figure_number": 8,
+      "source_texlabel": "fig2",
+      "pdfpage": 7,
+      "pdf_position": "lower left",
+      "source_pdf_page": 13,
+      "readable_parameters": {
+        "gamma_ee": 1.25,
+        "gamma_ei": 1.25,
+        "gamma_ie": 1.25,
+        "gamma_ii": 0.0,
+        "evidence_strength_percent": 0.0,
+        "top_down": null,
+        "S": null,
+        "R": null
+      },
+      "observed_plot_settings": {
+        "panel_count": 1,
+        "curve_count": 1,
+        "linestyle": "dashed",
+        "x_label": "Delta E rate (Hz)",
+        "x_tick_range_hz": [
+          -40,
+          40
+        ],
+        "y_label": "U(x) (a.u.)",
+        "potential_reference_visible": "approximately U(0)=0",
+        "shape": "central maximum with falling edges; two bounded minima are not displayed",
+        "lag_ms": null,
+        "bin_width_hz": null
+      },
+      "trial_count": null,
+      "author_needs": [
+        "source_record_identifiers",
+        "source_trial_selection",
+        "historical_software_version",
+        "historical_random_seed",
+        "full_simulation_parameters",
+        "historical_analysis_parameters",
+        "lag, binning, normalization, baseline and unsupported-bin policy"
+      ],
+      "image_source": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/Fig2_DESSiNe_EL.png",
+      "sha256": "88711e0b573a97ac2bd200c9e39f6af99e76147fe4bbd9dd62503f9e523d63bc",
+      "image_dimensions_px": [
+        1884,
+        1218
+      ],
+      "image_rgb_pixel_sha256": "a566e3505cde038b03cd3e94bbb126725fecb8d987db262bd5575799bd2cdd48",
+      "pdf_image_identity_verified_by_rgb_pixels": true,
+      "matching_pdf_embedded_image_indices": [
+        1
+      ],
+      "source-data-status": "pending_author_confirmation",
+      "source_record_paths": [],
+      "historical_software_version": null,
+      "source_tex_path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/paper_tex/main.tex",
+      "source_data_identification_from_matching_parameters": "not performed; condition match alone is insufficient",
+      "protocol": "historical screenshot; exact run and analysis protocol pending author confirmation",
+      "author_confirmation_status": "user confirmed source filenames and plotting records are unavailable; keep mapping pending"
+    },
+    {
+      "figure_number": 9,
+      "source_texlabel": "fig3",
+      "pdfpage": 7,
+      "pdf_position": "lower right",
+      "source_pdf_page": 14,
+      "readable_parameters": {
+        "displayed_windows_ms": [
+          [
+            650,
+            850
+          ],
+          [
+            700,
+            900
+          ],
+          [
+            750,
+            950
+          ],
+          [
+            800,
+            1000
+          ],
+          [
+            850,
+            1050
+          ],
+          [
+            900,
+            1100
+          ]
+        ],
+        "window_width_ms": 200,
+        "window_step_ms": 50,
+        "boundary_control_B": 15.0,
+        "gamma_ee": null,
+        "gamma_ei": null,
+        "gamma_ie": null,
+        "gamma_ii": null,
+        "evidence_strength_percent": null
+      },
+      "observed_plot_settings": {
+        "panel_count": 1,
+        "curve_count": 6,
+        "window_overlap": true,
+        "x_label": "Delta E rate (Hz)",
+        "x_tick_range_hz": [
+          -15,
+          15
+        ],
+        "y_label": "U(x) (a.u.)",
+        "boundary_control_text": "Boundary value B (integrate from x = -B):",
+        "potential_reference_visible": "near-zero left boundary; U(0) is not zero",
+        "time_origin_visible": false,
+        "monotonic_deepening_visible": false,
+        "shape": "central heights rise for second/third windows then fall",
+        "parameter_legend_present": false,
+        "GUI_controls_visible": true,
+        "alignment_claim_verified": false
+      },
+      "trial_count": null,
+      "author_needs": [
+        "source_record_identifiers",
+        "source_trial_selection",
+        "historical_software_version",
+        "historical_random_seed",
+        "full_simulation_parameters",
+        "historical_analysis_parameters",
+        "explicit alignment policy and time origin",
+        "contributing trials and increments for every window/bin",
+        "confirm whether parameter condition equals Figure 8"
+      ],
+      "image_source": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/Fig3_DESSiNe_EL.png",
+      "sha256": "0c89ebbb7cf57abc145ee3398af85701fb8f4641d4ca09478734eda31eb90a46",
+      "image_dimensions_px": [
+        1748,
+        1240
+      ],
+      "image_rgb_pixel_sha256": "f0fa55c6847dc65e8184bd03bf49fc17af0b1b1b09ce28da6ad7ef9319da8168",
+      "pdf_image_identity_verified_by_rgb_pixels": true,
+      "matching_pdf_embedded_image_indices": [
+        3
+      ],
+      "source-data-status": "pending_author_confirmation",
+      "source_record_paths": [],
+      "historical_software_version": null,
+      "source_tex_path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/paper_tex/main.tex",
+      "source_data_identification_from_matching_parameters": "not performed; condition match alone is insufficient",
+      "protocol": "historical screenshot; exact run and analysis protocol pending author confirmation",
+      "author_confirmation_status": "user confirmed source filenames and plotting records are unavailable; keep mapping pending"
+    },
+    {
+      "figure_number": 10,
+      "source_texlabel": "fig4",
+      "pdfpage": 7,
+      "pdf_position": "upper right",
+      "source_pdf_page": 14,
+      "readable_parameters": {
+        "legend_conditions": [
+          {
+            "color": "blue",
+            "gamma_ee": 1.25,
+            "gamma_ei": 1.25,
+            "gamma_ie": 1.25,
+            "gamma_ii": 0.0,
+            "evidence_strength_percent": 0.0
+          },
+          {
+            "color": "orange",
+            "gamma_ee": 1.25,
+            "gamma_ei": 0.0,
+            "gamma_ie": 0.0,
+            "gamma_ii": 0.0,
+            "evidence_strength_percent": 0.0
+          },
+          {
+            "color": "green",
+            "gamma_ee": 1.25,
+            "gamma_ei": 0.5,
+            "gamma_ie": 0.5,
+            "gamma_ii": 0.0,
+            "evidence_strength_percent": 0.0
+          }
+        ],
+        "top_down": null,
+        "S": null,
+        "R": null
+      },
+      "observed_plot_settings": {
+        "panel_count": 1,
+        "curve_count": 3,
+        "linestyle": "dashed",
+        "x_label": "Delta E rate (Hz)",
+        "x_tick_range_hz": [
+          -30,
+          30
+        ],
+        "y_label": "U(x) (a.u.)",
+        "potential_reference_visible": "each curve near-zero at left boundary; positive central maxima",
+        "same_potential_reference_as_figure8": false,
+        "current_caption_wrong_crossreference": "Fig. 2 is not the full-scale Figure 8"
+      },
+      "trial_count": null,
+      "author_needs": [
+        "source_record_identifiers",
+        "source_trial_selection",
+        "historical_software_version",
+        "historical_random_seed",
+        "full_simulation_parameters",
+        "historical_analysis_parameters",
+        "per-curve source subsets",
+        "bound/baseline/normalization differences from Figure 8"
+      ],
+      "image_source": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/Fig4_DESSiNe_EL.png",
+      "sha256": "74694d12090b7ee72e59bb240a21a702bbbcc74e9a6d8482faff4dcc0861f508",
+      "image_dimensions_px": [
+        1748,
+        1240
+      ],
+      "image_rgb_pixel_sha256": "565053a7ac0d71efacb518b572c3355a7f9ba48e397433121d1e50b991d4ba2b",
+      "pdf_image_identity_verified_by_rgb_pixels": true,
+      "matching_pdf_embedded_image_indices": [
+        2
+      ],
+      "source-data-status": "pending_author_confirmation",
+      "source_record_paths": [],
+      "historical_software_version": null,
+      "source_tex_path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/paper_tex/main.tex",
+      "source_data_identification_from_matching_parameters": "not performed; condition match alone is insufficient",
+      "protocol": "historical screenshot; exact run and analysis protocol pending author confirmation",
+      "author_confirmation_status": "user confirmed source filenames and plotting records are unavailable; keep mapping pending"
+    },
+    {
+      "figure_number": 11,
+      "source_texlabel": "fig5",
+      "pdfpage": 8,
+      "pdf_position": "upper left",
+      "source_pdf_page": 15,
+      "readable_parameters": {
+        "legend_conditions": [
+          {
+            "color": "blue",
+            "gamma_ee": 1.25,
+            "gamma_ei": 0.0,
+            "gamma_ie": 0.0,
+            "gamma_ii": 0.0
+          },
+          {
+            "color": "orange",
+            "gamma_ee": 1.25,
+            "gamma_ei": 1.25,
+            "gamma_ie": 1.25,
+            "gamma_ii": 0.0
+          }
+        ],
+        "visible_evidence_markers_percent": [
+          3.2,
+          6.4,
+          12.8,
+          25.6,
+          51.2
+        ],
+        "top_down": null,
+        "S": null,
+        "R": null
+      },
+      "observed_plot_settings": {
+        "panel_layout": [
+          2,
+          1
+        ],
+        "group_count": 2,
+        "top_y_label": "Performance",
+        "bottom_y_label": "Reaction Time (ms)",
+        "x_label": "Evidence Strength (%)",
+        "x_scale": "logarithmic",
+        "x_tick_values_percent": [
+          1,
+          3.2,
+          6.4,
+          12.8,
+          25.6,
+          51.2,
+          100
+        ],
+        "zero_percent_marker_visible": false,
+        "smooth_performance_lines": true,
+        "RT_lines": "dashed",
+        "RT_marker": "square",
+        "RT_error_bars_present": true,
+        "error_bar_definition_verified": false,
+        "generating_route_verified": false,
+        "current_GUI_multigroup_layout_compatible": true,
+        "current_GUI_single_group_layout": "one panel with dual y-axes",
+        "standalone_script_origin_proved": false,
+        "performance_denominator_verified": false,
+        "RT_population_verified": false,
+        "RT_time_origin_verified": false,
+        "historical_baseline_RT_definition": "E_R-choice-only mean and population SD of stored RT, no background subtraction",
+        "current_RT_definition": "both-decision-side mean/SD, stimulus-relative by metadata BG_len",
+        "warning": "Definitions describe inspected source paths; neither establishes which version generated the historical PNG."
+      },
+      "trial_count": null,
+      "author_needs": [
+        "source_record_identifiers",
+        "source_trial_selection",
+        "historical_software_version",
+        "historical_random_seed",
+        "full_simulation_parameters",
+        "historical_analysis_parameters",
+        "requested/decided/no-decision counts per group and evidence strength",
+        "performance denominator",
+        "RT population and time origin",
+        "error-bar definition and psychometric fit settings",
+        "whether hidden zero-evidence data enter fits",
+        "exact GUI branch or standalone plotting command"
+      ],
+      "image_source": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/Fig5_DESSiNe_EL.png",
+      "sha256": "1b8e42d51d43688a2f794cf065d247529afe4517b70aebea2f8fbca92749e048",
+      "image_dimensions_px": [
+        1468,
+        1066
+      ],
+      "image_rgb_pixel_sha256": "a234cad30e93b4913c4d78d78e71575cf25c269250a73e57a842b18849017a63",
+      "pdf_image_identity_verified_by_rgb_pixels": true,
+      "matching_pdf_embedded_image_indices": [
+        0
+      ],
+      "source-data-status": "pending_author_confirmation",
+      "source_record_paths": [],
+      "historical_software_version": null,
+      "source_tex_path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/paper_tex/main.tex",
+      "source_data_identification_from_matching_parameters": "not performed; condition match alone is insufficient",
+      "protocol": "historical screenshot; exact run and analysis protocol pending author confirmation",
+      "author_confirmation_status": "user confirmed source filenames and plotting records are unavailable; keep mapping pending"
+    }
+  ],
+  "archive_caveat": {
+    "audit_path": "validation/2026-11-29/legacy_audit.json",
+    "file_count": 85,
+    "requested_trials": 4906,
+    "meaning": "archive audit, not figure provenance"
+  },
+  "alignment_caveat": {
+    "audit_path": "validation/2026-11-29/legacy_alignment_audit.json",
+    "requested_trials": 700,
+    "recorded_trials": 422,
+    "maximum_retained_tail_after_stored_RT_ms": 29.90000000000009,
+    "proper_decision_aligned_contributors_per_positive_650_to_1100_ms_window": 0,
+    "baseline_absolute_fallback_contributors_per_window": 422,
+    "screenshot_source_identity_verified": false
+  },
+  "diagnostic_confidence": {
+    "visible_caption_and_label_mismatches": "high, direct image evidence",
+    "historical_generating_code_and_data": "unverified"
+  },
+  "no_scientific_sources_modified": true
+}

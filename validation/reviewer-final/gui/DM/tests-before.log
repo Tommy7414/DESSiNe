@@ -1,0 +1,126 @@
+FFFFF                                                                    [100%]
+=================================== FAILURES ===================================
+_________ test_live_redraw_keeps_time_rate_labels_after_clearing_axes __________
+
+app = <PyQt5.QtWidgets.QApplication object at 0x112719240>
+
+    def test_live_redraw_keeps_time_rate_labels_after_clearing_axes(app):
+        network = RecordedNetwork()
+        dialog = dialog_for(network)
+        snapshots = []
+        def capture(event):
+            axes = event.canvas.figure.axes
+            if len(axes) == 1:
+                snapshots.append((axes[0].get_xlabel(), axes[0].get_ylabel(),
+                                  event_positions(axes[0])))
+        dialog.plot_widget.canvas.mpl_connect('draw_event', capture)
+        try:
+            dialog.run_trial()
+            assert len(snapshots) >= 8
+>           assert all('ms' in x and 'Hz' in y for x, y, _ in snapshots)
+E           assert False
+E            +  where False = all(<generator object test_live_redraw_keeps_time_rate_labels_after_clearing_axes.<locals>.<genexpr> at 0x125bd6200>)
+
+tests/test_dm_annotations.py:101: AssertionError
+----------------------------- Captured stdout call -----------------------------
+No decision by the end of max_duration = 60. ms
+high EL: 0
+low EL: 0
+high ER: 0
+low ER: 0
+No decision.
+----------------------------- Captured stderr call -----------------------------
+2026-11-30 23:21:27.509 Python[14438:3848470] XType: Using static font registry.
+____ test_actual_gui_preserves_prefix_crossing_acceptance_and_final_readout ____
+
+app = <PyQt5.QtWidgets.QApplication object at 0x112719240>
+
+    def test_actual_gui_preserves_prefix_crossing_acceptance_and_final_readout(app):
+        # The hand-specified prefix crosses at 30 ms. Its 200th high sample is
+        # 49.9 ms, so the existing 10-ms runner accepts at 50 ms and turns input off.
+        # The separate final-smoothed readout first crosses at 25 ms.
+        network = RecordedNetwork({'ER': 30.}, {'ER': 25.})
+        dialog = dialog_for(network)
+        try:
+            dialog.run_trial()
+>           assert dialog.trial_events['accepted_decision_ms'] == 50.
+                   ^^^^^^^^^^^^^^^^^^^
+E           AttributeError: 'RunningTrialDialog' object has no attribute 'trial_events'
+
+tests/test_dm_annotations.py:116: AttributeError
+----------------------------- Captured stdout call -----------------------------
+Threshold reached at t (after sensory)= 30.0 ms
+high EL: 0
+low EL: 0
+high ER: 5250
+low ER: 5250
+ER firing 25.0
+________ test_final_smoothed_crossing_does_not_invent_an_accepted_stop _________
+
+app = <PyQt5.QtWidgets.QApplication object at 0x112719240>
+
+    def test_final_smoothed_crossing_does_not_invent_an_accepted_stop(app):
+        network = RecordedNetwork({}, {'ER': 25.})
+        dialog = dialog_for(network)
+        try:
+            dialog.run_trial()
+>           assert dialog.trial_events['accepted_decision_ms'] is None
+                   ^^^^^^^^^^^^^^^^^^^
+E           AttributeError: 'RunningTrialDialog' object has no attribute 'trial_events'
+
+tests/test_dm_annotations.py:144: AttributeError
+----------------------------- Captured stdout call -----------------------------
+No decision by the end of max_duration = 60. ms
+high EL: 0
+low EL: 0
+high ER: 550
+low ER: 550
+ER firing 25.0
+_____________ test_two_qualifying_pools_keep_both_prefix_crossings _____________
+
+app = <PyQt5.QtWidgets.QApplication object at 0x112719240>
+
+    def test_two_qualifying_pools_keep_both_prefix_crossings(app):
+        network = RecordedNetwork({'EL': 28., 'ER': 30.}, {'EL': 25., 'ER': 26.})
+        dialog = dialog_for(network)
+        try:
+            dialog.run_trial()
+>           assert dialog.trial_events['accepted_crossings_ms'] == {'E_L': 28., 'E_R': 30.}
+                   ^^^^^^^^^^^^^^^^^^^
+E           AttributeError: 'RunningTrialDialog' object has no attribute 'trial_events'
+
+tests/test_dm_annotations.py:163: AttributeError
+----------------------------- Captured stdout call -----------------------------
+Threshold reached at t (after sensory)= 30.0 ms
+high EL: 5250
+low EL: 5250
+high ER: 5240
+low ER: 5240
+No Semi decision.
+__________ test_final_plot_data_route_fits_titles_labels_and_legends ___________
+
+app = <PyQt5.QtWidgets.QApplication object at 0x112719240>
+
+    def test_final_plot_data_route_fits_titles_labels_and_legends(app):
+        from matplotlib.backends.backend_agg import FigureCanvasAgg
+        from matplotlib.figure import Figure
+        from dessine.core.plot_func import plot_data
+        network = RecordedNetwork(end_ms=550.)
+        canvas = FigureCanvasAgg(Figure(figsize=(10., 7.)))
+        plot_data(canvas, network.monitors, 4, 3, 6, NO_decision=True,
+                  background_ms=20., stimulus_off_ms=None)
+        renderer = canvas.get_renderer()
+        for axis in canvas.figure.axes:
+>           assert axis.get_title()
+E           AssertionError: assert ''
+E            +  where '' = get_title()
+E            +    where get_title = <Axes: xlabel='Time from simulation start (ms)', ylabel='Membrane potential\n(model units)'>.get_title
+
+tests/test_dm_annotations.py:181: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_dm_annotations.py::test_live_redraw_keeps_time_rate_labels_after_clearing_axes
+FAILED tests/test_dm_annotations.py::test_actual_gui_preserves_prefix_crossing_acceptance_and_final_readout
+FAILED tests/test_dm_annotations.py::test_final_smoothed_crossing_does_not_invent_an_accepted_stop
+FAILED tests/test_dm_annotations.py::test_two_qualifying_pools_keep_both_prefix_crossings
+FAILED tests/test_dm_annotations.py::test_final_plot_data_route_fits_titles_labels_and_legends
+5 failed in 16.37s

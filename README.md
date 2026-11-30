@@ -1,3 +1,22 @@
+# DESSiNe 1.2.4 reviewer revision
+
+Pinned reviewer source: `reviewer-v1.2.4`. [Numerical QC for this tag](https://github.com/Tommy7414/DESSiNe/actions/workflows/numerical-tests.yml?query=branch%3Areviewer-v1.2.4) records the remote result after the source push.
+
+For file roles and current versus historical outputs, see [the file guide](docs/files_guide.md). Both current macOS apps are placed directly in `dist/`; use the version shown in their window titles.
+
+Start with the [worked tutorial](docs/tutorial.md), [core API](docs/api.md), [versioned data format](docs/data_format.md), [current figure audit](docs/figure_audit.md), and [deployment guide](docs/deployment.md).
+
+Quick replot of identified publication results without simulation or raw LFS downloads:
+
+```bash
+python -m pip install -e .
+python examples/publication_figures.py --output publication-output
+```
+
+Use `--raw --data-dir data` for current-engine reanalysis of checksum-verified original PKLs. The small estimates are separate from a new simulation. Scientific limits and reviewer-response scope are in [VALIDATION.md](VALIDATION.md); software tests do not establish whole-network convergence or complete published-model replication.
+
+---
+
 # A Brian2-based Spiking Neural Network Model for Decision-Making
 
 This repository implements a spiking neural network model of **two-choice decision-making**, exploring how **balanced inhibition** and **selective inhibition** can shape decision dynamics. The model follows ideas from:
@@ -59,42 +78,98 @@ The codebase is organized under a `src/` package layout:
 ### `src/dessine/assets/` — GUI resources
 - icons and images used by the GUIs and PyInstaller builds.
 
-### `paper/` — LaTeX manuscript and figures
-- Software manuscript, bibliography, journal template files, and figures.
-- See [`paper/README.md`](paper/README.md) for the draft inventory, build command,
-  and version-control workflow.
+### `paper/` — manuscript and adopted figures
+- The revised author manuscript is `paper/main.tex`; `jors_template.tex` remains the original template.
+- See `paper/README.md` and `paper/figure_data_manifest.json` for build instructions and exact figure sources.
 
-### `data/` — example result files (Git LFS)
- - This folder contains example `.pkl` files tracked via **Git LFS**.  
- - If you download the repository as a ZIP from GitHub, these `.pkl` files may download as **LFS pointer files** and cannot be loaded directly.  
- Please follow the “Download example data (Git LFS)” instructions below.
+### `data/` — archived result files (Git LFS)
+- The current figure manifest identifies the archived files used for the revised figures; unknown historical settings remain unknown.
+- Small saved estimates in `examples/figure_data/` support a quick replot without downloading the raw archive. Obtain actual PKLs rather than LFS pointer text for raw reanalysis.
 ---
+
+## Documentation and programmatic use
+
+- [Research workflow tutorial](docs/tutorial.md): DM inspection, EL batches, landscapes and Performance/RT, with provided-data and local-demonstration routes.
+- [Core Python API](docs/api.md): supported entry points, units, return values and a small research-copy GABA-decay modification.
+- [Data-format specification](docs/data_format.md): schema version 2, metadata, trial records, time origins, grouping and legacy limitations.
+- [Executable headless example](examples/batch_simulation.py): seed, small batch, PKL reload, summaries, trial-level CSV export and noninteractive figures. After installation, run `python examples/batch_simulation.py` from the checkout root; edit its illustrative constants for your study. One trial per strength checks the workflow, not a scientific effect.
+- [Current figure audit](docs/figure_audit.md), [captions](docs/captions.md) and [source manifest](docs/current_figure_data_mapping.json): the identified replacement figures and their analysis settings. The [historical mapping](docs/figure_data_mapping.md) describes the earlier screenshots separately.
+- [New Figure 7 demonstration](docs/figure7_replacement.md): recorded monitor arrays, declared settings, event timings and a publication rendering, explicitly separate from the historical figure.
+- [Executable deployment](docs/deployment.md): DM/EL PyInstaller builds and the signing/notarization boundary.
+- Author-review drafts: [parameter provenance](docs/model_provenance.md) and [spiking-model scope](docs/scientific_rationale_draft.md). These do not establish the history of unverified coefficients or a spiking-versus-rate benchmark.
+
+**GUI-readable format and identical simulation protocol are different claims.**
+Core and EL files share the container/schema and can be opened in EL. Core
+continues sensory input for 150 ms after acceptance and then simulates 200 ms
+without input; its saved E trajectories retain the accepted prefix, with final
+smoothed I rates truncated to that grid. EL instead removes sensory input at
+acceptance and saves its 500-ms post-decision recording. Metadata distinguishes
+these generators/protocols; do not merge them as one experiment. DM's interactive
+decision display also differs from the batch classifier.
 
 
 ## Installation and Dependencies
 
-* **Python 3.7+** recommended
+* **Python 3.11 is the verified environment**; package metadata requires Python >=3.11. Other Python versions/platforms require their own verification.
 * **[Brian2](https://brian2.readthedocs.io/)** for the spiking neural network simulation
 * **PyQt5** for the GUI
-* **Matplotlib**, **NumPy**, **pickle**, etc.
+* **Matplotlib**, **NumPy** and the other pinned runtime packages in `requirements.txt`; `pickle` and CSV support are part of Python's standard library.
 
-You can install the necessary packages with:
+For a code-only checkout that skips automatic downloads of large Git LFS objects:
 
 ```bash
-pip install brian2 pyqt5 matplotlib numpy pandas
+GIT_LFS_SKIP_SMUDGE=1 git clone https://github.com/Tommy7414/DESSiNe.git
+cd DESSiNe
 ```
+
+These instructions also work with a supplied revised checkout. Local revisions
+must be published before cloning the public repository retrieves them. From the
+checkout root, create a Python 3.11 environment and build/install a standard wheel
+using a new, empty wheel directory:
+
+```bash
+python3.11 -m venv .venv
+source .venv/bin/activate
+python -m pip wheel --no-deps --wheel-dir wheelhouse .
+python -m pip install wheelhouse/dessine-*.whl
+python -m pip check
+```
+
+On Windows, activate `.venv\Scripts\activate` instead. `requirements.txt` is the
+single source of the existing pinned runtime dependencies: `pyproject.toml`
+reads it when building package metadata, so installing the package installs those
+dependencies. For tests, additionally run `python -m pip install -r requirements-validation.txt`
+and `python -m pytest`. The existing CI job also uses Python 3.11. Editable
+installation (`python -m pip install -e .`) remains useful when modifying source.
+No PyPI release is required. The [reviewer revision summary](docs/reviewer_revision_summary.md) and [final verification record](docs/final_verification.json) identify the final tests and app checks. Prior installation records describe earlier sources and do not establish that later edits pass.
 
 ---
 ## How to Use the GUIs
 
-### Option A (recommended): Download prebuilt apps from GitHub Releases
+For Linux, use Python 3.11 and the [Linux installation guide](docs/linux_install.md),
+which separates Qt/X11 libraries, offscreen startup and Agg headless use. The
+pinned PyQt5 release provides a glibc x86_64 Linux wheel, with no native Linux
+ARM64 wheel. The local Linux retest was blocked because the existing
+Docker daemon was unreachable; the numerical-QC workflow is a separate offscreen/headless check, and interactive Linux remains unverified; see the [actual diagnostic log](validation/2026-11-30/reviewer23/linux/README.md).
+
+### Option A: Prebuilt apps and release verification
+
+The inspected macOS v1.2.3 EL archive loses Qt framework symlinks and fails
+strict bundle verification after extraction. Rebuilt local DM/EL apps and
+symlink-preserving packaging address that defect, but they remain ad-hoc signed,
+without Developer ID notarization. A working local launch is not Gatekeeper
+approval for a downloaded release. Use the source/wheel route while a corrected,
+verified release is pending, and see [deployment and diagnostics](docs/deployment.md)
+for the actual build/test scope. Disabling macOS security is not an installation
+step.
+
 1. Go to the GitHub **Releases** page of this repository.
 2. Download the packaged app for your OS:
    - macOS: `DESSiNe_DMApp-<version>-macos.zip`, `DESSiNe_ELApp-<version>-macos.zip`
    - Windows: `DESSiNe_DMApp-<version>-windows-x64.zip`, `DESSiNe_ELApp-<version>-windows-x64.zip`
    - Linux: `DESSiNe_DMApp-<version>-linux-x64.zip`, `DESSiNe_ELApp-<version>-linux-x64.zip`
 3. Unzip and launch:
-   - macOS: right-click the `.app` → **Open** (Gatekeeper may block first launch)
+   - macOS: check the release's CPU architecture, signing/notarization status and verification record before launch; report a damaged-app error with the exact asset name.
    - Windows/Linux: run the extracted executable
 
 > The DM app is for real-time inspection (single trial).  
@@ -107,30 +182,28 @@ Create a Python environment and install dependencies, then run the entry scripts
 
 (Example)
 ```bash
-pip install -r requirements.txt
-pip install -e .
+python -m pip install -e .
 python src/dessine/apps/DESSiNe_DM.py
 python src/dessine/apps/DESSiNe_EL.py
-````
+```
 
 ---
 
 ### Download example data (Git LFS)
 
-This repository includes example `.pkl` files under `data/`, tracked with **Git LFS**.
-If you use GitHub “Download ZIP”, the `.pkl` files may become **LFS pointer files** and will fail to load.
+The revised figures use the identified cohorts in [the current manifest](docs/current_figure_data_mapping.json). The public [data directory](https://github.com/Tommy7414/DESSiNe/tree/main/data) contains the legacy archive; use the manifest included with this revision, since older releases do not include it. Historical seeds, population sizes, timestep and generating versions remain incomplete, so these files are not a fully specified controlled tutorial experiment. Use the supplied small arrays for the quick replot, checksum-verified PKLs for raw reanalysis, or the separate local simulation example for new data.
 
-To download the real `.pkl` files:
+After the code-only clone, `git lfs ls-files` can list tracked LFS paths without
+fetching their objects. For raw reanalysis, use the manifest's `source_files` paths and use
+`git lfs pull --include="…" --exclude=""` with only its exact comma-separated
+repository paths (replace the ellipsis). An unfiltered `git lfs pull` can download
+all large example data and is unnecessary for installation or tests.
+[Git LFS documents the skip-smudge setting](https://github.com/git-lfs/git-lfs/blob/main/docs/man/git-lfs-config.adoc).
+GitHub “Download ZIP” can contain LFS pointers instead of actual PKL content;
+pointer text cannot be loaded as a simulation result.
 
-```bash
-brew install git-lfs          # macOS (Homebrew)
-git lfs install
-git clone https://github.com/Tommy7414/DESSiNe-A-Brian2-Based-SNN-Software-for-Modeling-Perceptual-Decision-Making.git
-cd DESSiNe-A-Brian2-Based-SNN-Software-for-Modeling-Perceptual-Decision-Making
-git lfs pull
-```
-
-You can then load the `.pkl` files in `DESSiNe_EL` via “Load data and plot”.
+Open verified files in EL via **Load data and plot** → **choose files**. Fetching
+LFS objects alone does not establish which runs produced a publication figure.
 
 ---
 
@@ -196,47 +269,68 @@ EL provides three common workflows:
 
 1. **Neuron Model**
    * Spiking neuron implementation with AMPA, NMDA, and GABA synaptic currents.
-   * Each neuron’s membrane potential follows a set of differential equations defined in `Network_set.py`.
+   * Each neuron’s membrane potential follows equations defined in `src/dessine/core/network_set.py`.
 2. **Network Structure**
    * Two excitatory populations (E\_L, E\_R) competing to make a **decision**.
    * Inhibitory populations (I\_L, I\_R) providing balanced or selective inhibition.
    * Non-specific excitatory neurons (NSE) contributing background drive.
    * Optional top-down input to modulate excitatory/inhibitory populations differently.
 3. **Key Features**
-   * **Selective Inhibition**: Weighted suppression of the “losing” population to sharpen decision signals.
+   * **Selective Inhibition**: Configurable inhibitory connectivity for investigating competition and stability; behavioral effects depend on the parameter regime.
    * **Top-Down**: Additional input for biasing or speeding up decisions.
    * **Evidence Strength**: Stimulus bias that drives one excitatory population more than the other.
-   * **Energy Landscapes**: Interpreting population states as stable attractors that can be visualized over time or aggregated across trials.
+   * **Energy Landscapes**: Effective potentials from finite-lag population-rate drift, used to explore projected dynamics; identifying circuit attractors requires additional evidence.
 
 ---
 
 ## Saving & Loading Results
 
-**Pickle files (`.pkl`).** Results are saved **by `DESSiNe_EL` or by scripts in `Functions.py`** (e.g., `run_experiment`, `save_result_with_metadata`). `DESSiNe_DM` is live-only and does **not** save files. The EL app can load **multiple** `.pkl` files, group them by **internal metadata**, merge compatible trials automatically, and make combined plots.
+**Pickle files (`.pkl`).** Results are saved **by `DESSiNe_EL`, `data_generator()`, or helpers in `src/dessine/core/functions.py`** (e.g., `save_result_with_metadata`). `DESSiNe_DM` is live-only and does **not** save files. The EL app can load **multiple** `.pkl` files, group them by **internal metadata**, merge compatible trials automatically, and make combined plots.
 
-**Metadata (minimal, behavior-relevant).**
-Saved files always include:
+**Schema version 2 metadata.** Current standard writers include:
 
 ```
 gamma_ee, gamma_ei, gamma_ie, gamma_ii,
-evidence strength (%), num_trial, threshold, trial_len, BG_len, input_amp,
-timestamp, top_down  [and S, R if top_down=True]
+evidence_strength (%), num_trial, threshold, trial_len, BG_len, input_amp,
+timestamp, top_down [and S, R if enabled], schema_version,
+n_E, n_I, n_NSE, n_Ctr, dt_ms, generator, protocol, decision_classifier,
+smoothing_exc_sigma_ms, smoothing_inh_sigma_ms, decision_time_origin,
+source_sha256, analysis_source_sha256, generator_source_sha256, source_identity_status
 ```
 
-Neuron counts are **not** stored/used for grouping.
+Population sizes, simulation settings, protocols, smoothing and available source
+hashes participate in grouping. `n_Ctr` participates only when top-down is enabled.
+Missing population fields can be `"UNKNOWN"`; packaged-source hashes can be `None`.
+Unknown legacy provenance is not replaced with current defaults. See the
+[complete specification](docs/data_format.md) for exact rules and conditional fields.
 
 **Result data (`result_list`).**
 Each trial stores the decision flags and RT plus arrays used for energy-landscape analysis, in the format:
 `[ER_flag, EL_flag, ER_RT, EL_RT, times, (ER-EL), rateER, rateEL, rateIL, rateIR]` (or `None` if no decision).
+
+Times and stored crossings are absolute milliseconds; subtract the saved
+`BG_len` for stimulus-relative RT. Rates are Hz. Current core outputs preserve
+the original excitatory prefix and crop inhibitory tails to its time grid;
+they do not save the continuation. The performance summary is
+`P(right | decision)`, with both-choice mean/SD RT; report no-decision fraction
+separately. Zero-evidence accuracy is undefined. No-decision PKLs contain no
+trajectory for that trial.
 
 ---
 
 ## Example: Generating and Plotting Performance Curves (revised)
 
 1. **Run New Trial (performance/RT)** in `DESSiNe_EL.py`
-   Choose **Run new trial (performance/RT)** → set (optional) top-down `S, R` and network/simulation parameters → click **Run**. The app sweeps the six evidence strengths **\[0, 3.2, 6.4, 12.8, 25.6, 51.2] (%)**, then plots **Performance vs. Evidence Strength** and **Reaction Time**. You can optionally save **six** `.pkl` files (one per evidence strength), each with the metadata above.
+   Choose **Run new trials (performance/RT)** → set (optional) top-down `S, R` and network/simulation parameters → click **Run**. The app sweeps the six evidence strengths **\[0, 3.2, 6.4, 12.8, 25.6, 51.2] (%)**, then plots **Performance vs. Evidence Strength** and **Reaction Time**. You can optionally save **six** `.pkl` files (one per evidence strength), each with the metadata above.
 2. **Post-hoc plotting**
-   Later, choose **Use existing data to plot** in EL, select your `.pkl` files, and regenerate Performance/RT or Energy-landscape figures. For Performance/RT, a parameter group is plotted **only if** all six evidence strengths files are present.
+   Later, choose **Load data and plot** in EL, select your `.pkl` files, and regenerate Performance/RT or Energy-landscape figures. For Performance/RT, a parameter group is plotted **only if** all six evidence strengths files are present.
+
+Undefined choice/RT summaries remain gaps in Performance/RT plots; a completely
+undefined RT panel is labeled accordingly. Loaded single/multiple groups and live
+batches share two panels of connected raw summaries without fitted curves.
+All six evidence-strength files are still required for GUI grouping;
+a present file with no decisions differs from an absent file. Live plotting
+still precedes the save prompt. See the tutorial before interpreting legacy RTs.
 
 ---
 
@@ -251,15 +345,70 @@ These bundles embed Python and dependencies (no separate install). Double-click 
 
 ---
 
-### Optional code sanity check
+### Numerical validation
 
-In `DESSiNe_DM.py`, the “Evidence Strengths(%)” input should be applied as `amp * (1 ± evidence_strength/100)` (to match EL and your docs). If you haven’t already, make sure DM divides by **100** internally.
+DM and batch simulation share the percentage conversion `amp * (1 ± evidence_strength/100)`. Reproducible analytic tests, actual Brian2 checks, read-only archived-data analysis and the bounded headless study are described in [VALIDATION.md](VALIDATION.md). Reports distinguish conditional accuracy, both-choice stimulus-relative decision time, and no-decision probability. The supplied CI configuration does not imply that remote CI has already passed.
 
 ---
+
+## Support and Reporting Issues
+
+Search [existing GitHub Issues](https://github.com/Tommy7414/DESSiNe/issues) first.
+To report a bug or ask a usage question, choose **New issue** and describe the
+smallest sequence of commands or GUI actions that reproduces it. Repository
+Issues were confirmed enabled on 2026-11-30. The included bug-report form becomes
+available after these revisions are published.
+
+Please include:
+
+- OS version and CPU architecture; DESSiNe release/commit or recorded source hash.
+- For a downloaded app, its exact asset filename and the full launch/error text.
+- For source or wheel use, Python version and relevant dependency versions
+  (`python -m pip freeze` provides a reproducible list).
+- Expected and observed behavior, full traceback/log, and reproduction steps.
+- Relevant population sizes, gamma/top-down values, evidence, timing, threshold,
+  seed if known, generator/protocol and metadata or analysis-window settings.
+  Mark unavailable provenance as unknown.
+
+Include screenshots when they clarify the problem. The
+[tutorial](docs/tutorial.md), [API](docs/api.md) and [data format](docs/data_format.md)
+describe the supported workflow and definitions. Model changes still require
+source edits and renewed validation: DESSiNe is task-specific research software,
+without a general neuron-model plugin or arbitrary GUI grouping interface.
 
 ## References
 
 For theoretical background on balanced and selective inhibition, attractor neural networks, and top-down modulation, please see:
 
-1. **Wang et al. (2013)**: [*Top-Down Modulation on Perceptual Decision...*](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0062379)
-2. **Liu et al. (2021)**: [*Choose carefully, act quickly...*](https://www.biorxiv.org/content/10.1101/2021.10.05.463257v2)
+1. Wong KF, Huk AC, Shadlen MN, Wang XJ. Neural Circuit Dynamics Underlying Accumulation of Time-Varying Evidence during Perceptual Decision Making. Frontiers in Computational Neuroscience. 2007;1:6. Available from: https://doi.org/10.3389/neuro.10.006.2007.
+2. O’Connell RG, Shadlen MN, Wong-Lin K, Kelly SP. Bridging Neural and Computational Viewpoints on Perceptual Decision-Making. Trends in Neurosciences. 2018;41(11):83852. Available from: https://doi.org/10.1016/j.tins.2018.06.005.
+3. O’Connell RG, Kelly SP. Neurophysiology of Human Perceptual Decision-Making. Annual Review of Neuroscience. 2021;44:495-516. Epub 2021-05-04. Available from: https://doi.org/10.1146/annurev-neuro-092019-100200.
+4. Okazawa G, Kiani R. Neural Mechanisms That Make Perceptual Decisions Flexible. Annual Review of Physiology. 2023;85:191-215. Epub 2022-11-07. Available from: https://doi.org/10.1146/annurev-physiol-031722-024731.
+5. Wong KF, Wang XJ. A recurrent network mechanism of time integration in perceptual decisions. The Journal of Neuroscience. 2006;26(4):1314-28. Available from: https://doi.org/10.1523/JNEUROSCI.3733-05.2006.
+6. Wang X. Decision Making in Recurrent Neuronal Circuits. Neuron. 2008 Oct;60(2):215-34. Available from: https://doi.org/10.1016/j.neuron.2008.09.034.
+7. Rubin R, Abbott LF, Sompolinsky H. Balanced Excitation and Inhibition Are Required for High-Capacity, Noise-Robust Neuronal Selectivity. Proceedings of the National Academy of Sciences. 2017 Oct;114(44):E9366-75. Available from: https://doi.org/10.1073/pnas.1705841114.
+8. Pettine WW, Louie K, Murray JD, Wang X. Excitatory–Inhibitory Tone Shapes Decision Strategies in a Hierarchical Neural Network Model of Multi-Attribute Choice. PLOS Computational Biology. 2021 Mar;17(3):e1008791. Available from: https://doi.org/10.1371/journal.pcbi.1008791
+9. Roach JP, Churchland AK, Engel TA. Choice Selective Inhibition Drives Stability and Competition in Decision Circuits. Nature Communications. 2023 Jan;14(1):147. Available from: https://doi.org/10.1038/s41467-023-35822-8.
+10. Roxin A, Ledberg A. Neurobiological Models of Two-Choice Decision Making Can Be Reduced to a One-Dimensional Nonlinear Diffusion Equation. PLOS Computational Biology. 2008 Mar;4(3):1-13. Available from: https://doi.org/10.1371/journal.pcbi.1000046.
+11. Ye L, Li C. Quantifying the Landscape of Decision Making From Spiking Neural Networks. Frontiers in Computational Neuroscience. 2021;15:740601. Available from: https://www.frontiersin.org/articles/10.3389/fncom.2021.740601.
+12. Finkelstein A, Fontolan L, Economo MN, Li N, Romani S, Svoboda K. Attractor Dynamics Gate Cortical Information Flow During Decision-Making. Nature Neuroscience. 2021;24(6):843-50. Available from: https://doi.org/10.1038/s41593-021-00840-6.
+13. Liu B, White AJ, Lo CC. Augmenting flexibility: mutual inhibition between inhibitory neurons expands functional diversity. iScience. 2025;28(2):111718. Available from: https://www.sciencedirect.com/science/article/pii/S2589004224029456.
+14. Wang S, Falcone R, Richmond B, Averbeck BB. Attractor dynamics reflect decision confidence in macaque prefrontal cortex. Nature Neuroscience. 2023;26(11):1970-80. Available from: https://doi.org/10.1038/s41593-023-01445-x.
+15. Albantakis L, Deco G. Changes of Mind in an Attractor Network of Decision-Making. PLOS Computational Biology. 2011;7(6):e1002086. Available from: https://doi.org/10.1371/journal.pcbi.1002086.
+16. Berlemont K, Nadal J. Perceptual Decision-Making: Biases in Post-Error Reaction Times Explained by Attractor Network Dynamics. Journal of Neuroscience. 2019;39(5):833-53. Available from: https://doi.org/10.1523/JNEUROSCI.1015-18.2018.
+17. Parmelee C, Moore S, Morrison K, Curto C. Core Motifs Predict Dynamic Attractors in Combinatorial Threshold-Linear Networks. PLOS ONE. 2022 Mar;17(3):e0264456. Available from: https://doi.org/10.1371/journal.pone.0264456.
+18. Bhatia A, Moza S, Bhalla US. Precise excitation–inhibition balance controls gain and timing in the hippocampus. eLife. 2019;8:e43415. Available from: https://doi.org/10.7554/eLife.43415.
+19. Wang CT, Lee CT, Wang XJ, Lo CC. Top-Down Modulation on Perceptual Decision with Balanced Inhibition through Feedforward and Feedback Inhibitory Neurons. PLOS ONE. 2013;8(4):e62379. Available from: https://doi.org/10.1371/journal.pone.0062379.
+20. Lo CC, Wang CT, Wang XJ. Speed-accuracy tradeoff by a control signal with balanced excitation and inhibition. Journal of Neurophysiology. 2015;114(1):650-61. Available from: https://doi.org/10.1152/jn.00845.2013.
+21. Hennequin G, Agnes EJ, Vogels TP. Inhibitory Plasticity: Balance, Control, and Codependence. Annual Review of Neuroscience. 2017;40:557-79. Available from: https://doi.org/10.1146/annurev-neuro-072116-031005.
+22. Reppert TR, Heitz RP, Schall JD. Neural mechanisms for executive controlof speed-accuracy trade-off. Cell Reports. 2023;42(11):113422. Available from: https://doi.org/10.1016/j.celrep.2023.113422.
+23. Machens CK, Romo R, Brody CD. Flexible Control of Mutual Inhibition: A Neural Model of Two-Interval Discrimination. Science. 2005;307(5712):1121-4. Available from: https://doi.org/10.1126/science.1104171.
+24. Jovanic T, Schneider-Mizell CM, Shao M, Masson JB, Denisov G, Fetter RD, et al. Competitive Disinhibition Mediates Behavioral Choice and Sequences in Drosophila. Cell. 2016;167(3):858-70.e19. Available from: https://doi.org/10.1016/j.cell.2016.09.009.
+25. Mahajan NR, Mysore SP. Donut-like Organization of Inhibition Underlies Categorical Neural Responses in the Midbrain. Nature Communications. 2022;13(1):1680. Available from: https://doi.org/10.1038/s41467-022-29318-0.
+26. Liu B, Lo CC, Wu KA. Choose Carefully, Act Quickly: Efficient Decision Making with Selective Inhibition in Attractor Neural Networks. bioRxiv. 2021. Preprint. Available from: https://www.biorxiv.org/content/10.1101/2021.10.05.463257.
+27. Najafi F, Elsayed GF, Cao R, Pnevmatikakis E, Latham PE, Cunningham JP, et al. Excitatory and Inhibitory Subnetworks Are Equally Selective during Decision-Making and Emerge Simultaneously during Learning. Neuron.2020;105(1):165-79.e8. Available from: https://doi.org/10.1016/j.neuron.2019.09.045.
+28. Shinn MW. PyDDM: A drift-diffusion modeling (DDM) framework for Python(software); 2018. GitHub repository, MIT License, accessed 30 July 2025. https://github.com/mwshinn/pyddm.
+29. Gast R, Rose D, Salomon C, M¨oller H, Weiskopf N, Kn¨osche T. PyRates —A Python framework for rate-based neural simulations. PLOS ONE.2019;14(12):e0225900. Available from: https://doi.org/10.1371/journal.pone.0225900.
+30. Chandrasekaran C, Hawkins G. ChaRTr: An R toolbox for modeling choices and response times in decision-making tasks. Journal of Neuroscience Methods. 2019;328:108432. Available from: https://doi.org/10.1016/j.jneumeth.2019.108432.
+31. Stimberg M, Brette R, Goodman DF. Brian 2, an intuitive and efficient neural simulator. eLife. 2019 Aug;8:e47314.
+32. Gewaltig MO, Diesmann M. NEST (NEural Simulation Tool). Scholarpedia. 2007;2(4):1430

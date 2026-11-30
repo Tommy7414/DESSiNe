@@ -1,0 +1,36 @@
+{
+  "checked_utc": "2026-11-30T03:58:43.385144+00:00",
+  "commands": [
+    {
+      "argv": [
+        "git",
+        "apply",
+        "--check",
+        "/Users/Jer_ry/Desktop/DESSiNe test for Codex/pyinstaller/official-release-workflow.patch"
+      ],
+      "exit_code": 0,
+      "output": ""
+    },
+    {
+      "argv": [
+        "git",
+        "apply",
+        "/Users/Jer_ry/Desktop/DESSiNe test for Codex/pyinstaller/official-release-workflow.patch"
+      ],
+      "exit_code": 0,
+      "output": ""
+    }
+  ],
+  "applied_matches_candidate": true,
+  "checks": {
+    "events_preserved": true,
+    "permissions_preserved": true,
+    "runner_matrix_preserved": true,
+    "release_job_preserved": true,
+    "standalone_gate_readonly": true,
+    "Build with PyInstaller (Windows) preserved": true,
+    "Build with PyInstaller (Linux) preserved": true,
+    "packaging_python_syntax": true
+  },
+  "pass": true
+}

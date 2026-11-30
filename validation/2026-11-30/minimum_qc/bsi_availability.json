@@ -1,0 +1,20 @@
+{
+  "known_audit_files": 85,
+  "known_top_down_files": 0,
+  "additional_files": 31,
+  "additional_with_metadata": 24,
+  "additional_top_down_files": 0,
+  "additional_without_metadata": [
+    "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/Spiking-neural-model_GUIAPP/olddata/EE1.2_EI0.0_IE0.0_II0.0_coh0_trialCount10_trialN0.pkl",
+    "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/Spiking-neural-model_GUIAPP/olddata/EE1.2_EI0.0_IE0.0_II0.0_coh0_trialCount10_trialN2.pkl",
+    "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/Spiking-neural-model_GUIAPP/olddata/EE1.2_EI0.0_IE0.0_II0.0_coh0_trialCount10_trialN3.pkl",
+    "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/Spiking-neural-model_GUIAPP/olddata/EE1.2_EI0.0_IE0.0_II0.0_coh0_trialCount10_trialN4.pkl",
+    "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/Spiking-neural-model_GUIAPP/olddata/EE1.2_EI0.0_IE0.0_II0.0_coh3.2_trialCount10_trialN2.pkl",
+    "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/Spiking-neural-model_GUIAPP/olddata/EE1.2_EI0.0_IE0.0_II0.0_coh3.2_trialCount10_trialN3.pkl",
+    "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/Spiking-neural-model_GUIAPP/olddata/EE1.2_EI0.0_IE0.0_II0.0_coh3.2_trialCount10_trialN4.pkl"
+  ],
+  "additional_originals_unchanged": true,
+  "scope": "The workspace and supplied DESSiNe_main_source tree, excluding virtual-environment package test data. No claim about other disks or user-held datasets.",
+  "bsi_behavior_benchmark": "not evaluated; no eligible identified historical BSI cohort found",
+  "implementation_note": "Ctr1/3 AMPA and Ctr2/4 GABA project directly to E_L/E_R, a feedforward arrangement; not the Wang feedback pathway. Both on_pre state increment and current expression contain g, making per-event current proportional to g squared. Nominal S/R are not directly physiological input-current strength/ratio."
+}

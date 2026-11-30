@@ -1,0 +1,116 @@
+{
+  "status": "pass",
+  "python": "/opt/homebrew/opt/python@3.11/bin/python3.11",
+  "seed": 20261130,
+  "params": {
+    "n_E": 4,
+    "n_I": 3,
+    "n_NSE": 8,
+    "gamma_ei": 0.0,
+    "gamma_ie": 0.0,
+    "gamma_ee": 1.2,
+    "gamma_ii": 0.0,
+    "top_down": false,
+    "n_Ctr": 125,
+    "S": 0,
+    "R": 0
+  },
+  "settings": {
+    "background_ms": 40,
+    "maximum_stimulus_ms": 200,
+    "input_amplitude_model_units": 0.006,
+    "evidence_percent": 51.2,
+    "threshold_hz": 60,
+    "dt_ms": 0.1
+  },
+  "deterministic_events": {
+    "trial_start_ms": 0.0,
+    "stimulus_on_ms": 20.0,
+    "stimulus_off_ms": 50.0,
+    "accepted_decision_ms": 50.0,
+    "accepted_crossings_ms": {
+      "E_R": 30.0
+    }
+  },
+  "actual_events": {
+    "trial_start_ms": 0.0,
+    "stimulus_on_ms": 40.0,
+    "stimulus_off_ms": 80.0,
+    "accepted_decision_ms": 80.0,
+    "accepted_crossings_ms": {
+      "E_R": 46.7
+    }
+  },
+  "actual_completed_ms": 580.0000000000001,
+  "actual_wall_seconds": 41.64454388618469,
+  "actual_phases_captured": [
+    "background",
+    "post-decision",
+    "stimulus"
+  ],
+  "source_sha256_before": {
+    "src/dessine/apps/DESSiNe_DM.py": "9be152bb05e4b659eb901a3eaa459c9cd4471b49b3d13f05ee73912364037fd8",
+    "src/dessine/core/plot_func.py": "93ec763d65b2bac21d4e9e359ebf2ca1704d425a4d8c39a1e8d5659cc943aa59",
+    "src/dessine/core/network_set.py": "ec895ae7d093682751f8116efb89db329d3086ec354d3181cc32c1ff65f1efee",
+    "src/dessine/__init__.py": "4019495e063b1f4f0c4d286801c4862f419feead9cb43e1d49e20c891025ab52"
+  },
+  "source_sha256_after": {
+    "src/dessine/apps/DESSiNe_DM.py": "9be152bb05e4b659eb901a3eaa459c9cd4471b49b3d13f05ee73912364037fd8",
+    "src/dessine/core/plot_func.py": "93ec763d65b2bac21d4e9e359ebf2ca1704d425a4d8c39a1e8d5659cc943aa59",
+    "src/dessine/core/network_set.py": "ec895ae7d093682751f8116efb89db329d3086ec354d3181cc32c1ff65f1efee",
+    "src/dessine/__init__.py": "4019495e063b1f4f0c4d286801c4862f419feead9cb43e1d49e20c891025ab52"
+  },
+  "sources_unchanged": true,
+  "model_equations_changed": false,
+  "decision_algorithm_changed": false,
+  "scope": "Offscreen actual Qt GUI plus one bounded real Brian2 trial; illustrative tiny network, not a scientific benchmark or packaged/native-app verification.",
+  "files": {
+    "actual-final-nine-panels.png": "adc3fa2a0e3ce3c9cca825bb1ee62f762cd018a66a72d7ad1e10349b5d790d43",
+    "actual-final-window-top.png": "c7acfbd4a7915fb73d048f2c0a800602e455cb00539d85578bdf1e2c9b2a79d7",
+    "actual-final-window.png": "1f718500f1c2e414530055f5524d4fcd9f065187ceb73c2702fc8f14b729c72e",
+    "actual-live-background.png": "813afcfbcca425e755bf43afa300f9d2cf181fe76f95859ae65622df032157b6",
+    "actual-live-post-decision.png": "87d46a89c23afee593d4b39c7eab37e0356928bba7a7b8cafb0f6626062c09d2",
+    "actual-live-stimulus.png": "db87560652bbddf4b7dc2b40d1164af111123fdcd1c54c98fcd02adf1b26cb45",
+    "actual-window-background.png": "a8170c3abd602758f98ae8d4882b875e23ee1dceac6962a0cb1a02ba68dfc3f9",
+    "actual-window-post-decision.png": "1e0bcec4b8cff05cac362b1c55466ff4b95bdf8f0474b922ec2ae022b3ab376d",
+    "actual-window-stimulus.png": "1349ba6373827f3e92b0bcd26e33e4374a07a43fd006b723d5df8d289e1a4c1d",
+    "bounded_actual_monitors.npz": "5c071def51efae9a0174f96d799d4962a07453fa79e72308c0f13d483f157347",
+    "deterministic-final-nine-panels.png": "dbafa88c9a24f52c676a118bfed1aca290ef5ed86cb8d6257f7e2c3bfa0db9fc",
+    "deterministic-final-window.png": "5d0dd93de7de680f345490f7920ae42af3abca067520c697d955b869dff7eb8c",
+    "deterministic-live-background.png": "5eb9da693cb7a98f41e0636fde059caebe0a0cf52cacc1c03528e4d9fe8e9b55",
+    "deterministic-live-post-decision.png": "4a24d56ebe9ce44213ab7b37dc3ff10546043164b3499338cd4beb478a0cee59",
+    "deterministic-live-stimulus.png": "b2732f272c79139a47a45456198ebce49f3dc438df1b1787fcc17df46f9b9b42",
+    "deterministic-window-background.png": "2690f959d0aba25dd5a6c9ce11edcc8ee336e4b784177e0088622e75f35a90a8",
+    "deterministic-window-post-decision.png": "363d9dde59bd82c54040675a4b30abb69966377d975c8ce68590727bc64f58a4",
+    "deterministic-window-redrawn.png": "4504468052a75c313cb9106128871243aa1156d7bee5c337f77a0ba606dd3890",
+    "deterministic-window-stimulus.png": "e5263b6cfcee49ccbf38044b53fd9b7c3875718d8952e39047e4a8f09eb36350"
+  },
+  "layout_followup": "layout-verification.json",
+  "final_source_sha256": {
+    "src/dessine/apps/DESSiNe_DM.py": "d687599268502b127bac84df20f71746255197fe1ef5f82d008bec94e0af1fe0",
+    "src/dessine/core/plot_func.py": "93ec763d65b2bac21d4e9e359ebf2ca1704d425a4d8c39a1e8d5659cc943aa59",
+    "tests/test_dm_annotations.py": "1240924b43421d082ee0491e7285f9d7e3c57ed529d2dd9484b873df4499858a",
+    "src/dessine/core/network_set.py": "ec895ae7d093682751f8116efb89db329d3086ec354d3181cc32c1ff65f1efee"
+  },
+  "layout_replay_only_no_second_simulation": true,
+  "original_run_output_sha256": {
+    "actual-final-nine-panels.png": "d084740bb01304b12ac51dd64516e15d412575269d5165434cb4c7211dc0267f",
+    "actual-final-window.png": "1056a5407d215db3506b00d84f2ff4ec473c9b056a3d8a5936c353538f1a94f8",
+    "actual-live-background.png": "813afcfbcca425e755bf43afa300f9d2cf181fe76f95859ae65622df032157b6",
+    "actual-live-post-decision.png": "87d46a89c23afee593d4b39c7eab37e0356928bba7a7b8cafb0f6626062c09d2",
+    "actual-live-stimulus.png": "db87560652bbddf4b7dc2b40d1164af111123fdcd1c54c98fcd02adf1b26cb45",
+    "actual-window-background.png": "a8170c3abd602758f98ae8d4882b875e23ee1dceac6962a0cb1a02ba68dfc3f9",
+    "actual-window-post-decision.png": "1e0bcec4b8cff05cac362b1c55466ff4b95bdf8f0474b922ec2ae022b3ab376d",
+    "actual-window-stimulus.png": "1349ba6373827f3e92b0bcd26e33e4374a07a43fd006b723d5df8d289e1a4c1d",
+    "bounded_actual_monitors.npz": "5c071def51efae9a0174f96d799d4962a07453fa79e72308c0f13d483f157347",
+    "deterministic-final-nine-panels.png": "dbafa88c9a24f52c676a118bfed1aca290ef5ed86cb8d6257f7e2c3bfa0db9fc",
+    "deterministic-final-window.png": "5d0dd93de7de680f345490f7920ae42af3abca067520c697d955b869dff7eb8c",
+    "deterministic-live-background.png": "5eb9da693cb7a98f41e0636fde059caebe0a0cf52cacc1c03528e4d9fe8e9b55",
+    "deterministic-live-post-decision.png": "4a24d56ebe9ce44213ab7b37dc3ff10546043164b3499338cd4beb478a0cee59",
+    "deterministic-live-stimulus.png": "b2732f272c79139a47a45456198ebce49f3dc438df1b1787fcc17df46f9b9b42",
+    "deterministic-window-background.png": "2690f959d0aba25dd5a6c9ce11edcc8ee336e4b784177e0088622e75f35a90a8",
+    "deterministic-window-post-decision.png": "363d9dde59bd82c54040675a4b30abb69966377d975c8ce68590727bc64f58a4",
+    "deterministic-window-stimulus.png": "e5263b6cfcee49ccbf38044b53fd9b7c3875718d8952e39047e4a8f09eb36350"
+  },
+  "lifecycle_followup": "lifecycle-verification.json"
+}

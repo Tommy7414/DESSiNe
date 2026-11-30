@@ -1,0 +1,26 @@
+[
+  {
+    "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2021.10.05.463257",
+    "timestamp_utc": "2026-11-29T20:08:34.200314+00:00",
+    "status": 200,
+    "content_type": "application/json",
+    "saved_as": "liu2021-doi-api.json",
+    "sha256": "e13f54fe3878886aa661a10d694d95d886893b83bb7ebf177c8fe727a3d8d65f",
+    "bytes": 4195
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16436619/",
+    "timestamp_utc": "2026-11-29T20:08:34.988573+00:00",
+    "status": 203,
+    "content_type": "text/html; charset=utf-8",
+    "saved_as": "wongwang2006-pubmed.html",
+    "sha256": "6ae0466f8c980fb386bc9c88f837a9182cca1f4874c0dd3f4edae56c938b0334",
+    "bytes": 5590
+  },
+  {
+    "url": "https://www.biorxiv.org/content/early/2021/11/02/2021.10.05.463257.source.xml",
+    "timestamp_utc": "2026-11-29T20:08:35.316676+00:00",
+    "status": 403,
+    "error": "HTTP Error 403: Forbidden"
+  }
+]

@@ -1,0 +1,81 @@
+{
+  "current_api_explicit_absolute_curves": 6,
+  "current_gui_default_decision_curves": 0,
+  "current_gui_default_warning_count": 6,
+  "api_arguments": {
+    "alignment": "absolute",
+    "boundary_value": 15,
+    "min_trials": 10,
+    "delta_ms": 20,
+    "bin_width": 0.1
+  },
+  "publication_arguments_differ": {
+    "stop_at_decision": true
+  },
+  "comparisons": [
+    {
+      "window_ms": [
+        650,
+        850
+      ],
+      "current_api_vs_prefix_max_abs_potential_delta": 1.1102230246251565e-16,
+      "current_api_contributing": 422,
+      "full_range_prefix_contributing": 422
+    },
+    {
+      "window_ms": [
+        700,
+        900
+      ],
+      "current_api_vs_prefix_max_abs_potential_delta": 1.6653345369377348e-16,
+      "current_api_contributing": 421,
+      "full_range_prefix_contributing": 422
+    },
+    {
+      "window_ms": [
+        750,
+        950
+      ],
+      "current_api_vs_prefix_max_abs_potential_delta": 5.551115123125783e-17,
+      "current_api_contributing": 421,
+      "full_range_prefix_contributing": 422
+    },
+    {
+      "window_ms": [
+        800,
+        1000
+      ],
+      "current_api_vs_prefix_max_abs_potential_delta": 5.551115123125783e-17,
+      "current_api_contributing": 420,
+      "full_range_prefix_contributing": 422
+    },
+    {
+      "window_ms": [
+        850,
+        1050
+      ],
+      "current_api_vs_prefix_max_abs_potential_delta": 5.551115123125783e-17,
+      "current_api_contributing": 416,
+      "full_range_prefix_contributing": 422
+    },
+    {
+      "window_ms": [
+        900,
+        1100
+      ],
+      "current_api_vs_prefix_max_abs_potential_delta": 5.551115123125783e-17,
+      "current_api_contributing": 411,
+      "full_range_prefix_contributing": 422
+    }
+  ],
+  "application_sources_changed": false,
+  "originals_unchanged": true,
+  "note": "Explicit Python API settings can generate six absolute-time curves. The current GUI does not expose/forward those alignment/support choices and its default positive RT windows have no support for this cohort.",
+  "source_sha256": {
+    "manuscript/figures_minimal/review2/check_current_api.py": "5411d781081c44c7bc8505987ad4412b24d63077871c9113c813d8124753c6ca",
+    "src/dessine/core/functions.py": "4a7a1b4b7c491e7af144fea18c6cdd7a7fbe2d4b504501f2e770b444653b6d40",
+    "src/dessine/core/validation_analysis.py": "afb9c7e2cf33d0ccb1fa91decc393d3bc72db5bcc5b0afd092383b4cae790c81",
+    "src/dessine/apps/DESSiNe_EL.py": "4586762273338a9888d570bbb3689b587433c0438fd812df9a247c7a3bd76a64",
+    "src/dessine/core/network_set.py": "ec895ae7d093682751f8116efb89db329d3086ec354d3181cc32c1ff65f1efee"
+  }
+}

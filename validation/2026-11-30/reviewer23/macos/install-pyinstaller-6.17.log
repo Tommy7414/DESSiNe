@@ -1,0 +1,22 @@
+Collecting pyinstaller==6.17.0
+  Downloading pyinstaller-6.17.0-py3-none-macosx_10_13_universal2.whl.metadata (8.5 kB)
+Requirement already satisfied: altgraph in /private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages (from pyinstaller==6.17.0) (0.17.5)
+Requirement already satisfied: macholib>=1.8 in /private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages (from pyinstaller==6.17.0) (1.16.4)
+Requirement already satisfied: packaging>=22.0 in /private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages (from pyinstaller==6.17.0) (26.4)
+Collecting pyinstaller-hooks-contrib>=2025.9 (from pyinstaller==6.17.0)
+  Downloading pyinstaller_hooks_contrib-2026.10-py3-none-any.whl.metadata (16 kB)
+Requirement already satisfied: setuptools>=42.0.0 in /private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages (from pyinstaller==6.17.0) (80.9.0)
+Downloading pyinstaller-6.17.0-py3-none-macosx_10_13_universal2.whl (1.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.0/1.0 MB 8.0 MB/s eta 0:00:00
+Downloading pyinstaller_hooks_contrib-2026.10-py3-none-any.whl (463 kB)
+Installing collected packages: pyinstaller-hooks-contrib, pyinstaller
+  Attempting uninstall: pyinstaller-hooks-contrib
+    Found existing installation: pyinstaller-hooks-contrib 2025.8
+    Uninstalling pyinstaller-hooks-contrib-2025.8:
+      Successfully uninstalled pyinstaller-hooks-contrib-2025.8
+  Attempting uninstall: pyinstaller
+    Found existing installation: pyinstaller 6.15.0
+    Uninstalling pyinstaller-6.15.0:
+      Successfully uninstalled pyinstaller-6.15.0
+
+Successfully installed pyinstaller-6.17.0 pyinstaller-hooks-contrib-2026.10

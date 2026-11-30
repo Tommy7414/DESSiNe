@@ -1,0 +1,70 @@
+--- a/.github/workflows/build.yml
++++ b/.github/workflows/build.yml
+@@ -46,7 +46,7 @@
+             python -m pip install -r requirements.txt
+           fi
+           python -m pip install -e .
+-          python -m pip install pyinstaller
++          python -m pip install -r pyinstaller/requirements-build.txt
+ 
+       - name: Build with PyInstaller (Windows)
+         if: runner.os == 'Windows'
+@@ -72,25 +72,8 @@
+       - name: Build with PyInstaller (macOS)
+         if: runner.os == 'macOS'
+         run: |
+-          python -m PyInstaller --clean --noconfirm \
+-            --windowed \
+-            --strip \
+-            --name DESSiNe_ELApp \
+-            --collect-all=brian2 \
+-            --collect-all=Cython \
+-            --exclude-module=tkinter \
+-            --icon=src/dessine/assets/icons/dessine_el.icns \
+-            src/dessine/apps/DESSiNe_EL.py
+-
+-          python -m PyInstaller --clean --noconfirm \
+-            --windowed \
+-            --strip \
+-            --name DESSiNe_DMApp \
+-            --collect-all=brian2 \
+-            --collect-all=Cython \
+-            --exclude-module=tkinter \
+-            --icon=src/dessine/assets/icons/dessine_dm.icns \
+-            src/dessine/apps/DESSiNe_DM.py
++          python -m PyInstaller --clean --noconfirm pyinstaller/DESSiNe_ELApp.spec
++          python -m PyInstaller --clean --noconfirm pyinstaller/DESSiNe_DMApp.spec
+ 
+       - name: Build with PyInstaller (Linux)
+         if: runner.os == 'Linux'
+@@ -118,6 +101,8 @@
+           python - <<'PY'
+           import os
+           import pathlib
++          import subprocess
++          import tempfile
+           import zipfile
+ 
+           dist = pathlib.Path("dist")
+@@ -149,7 +134,20 @@
+               if not src.exists():
+                   raise SystemExit(f"Expected build output not found: {src}")
+               zip_name = f"{app_name}-{os.environ['OS_SLUG']}.zip"
+-              zip_target(src, out / zip_name)
++              if os.environ.get("RUNNER_OS") == "macOS":
++                  subprocess.run(["codesign", "--verify", "--deep", "--strict", str(src)], check=True)
++                  subprocess.run([
++                      "ditto", "-c", "-k", "--sequesterRsrc", "--keepParent",
++                      str(src), str(out / zip_name),
++                  ], check=True)
++                  with tempfile.TemporaryDirectory(prefix="dessine-archive-check-") as tmp:
++                      subprocess.run(["ditto", "-x", "-k", str(out / zip_name), tmp], check=True)
++                      subprocess.run([
++                          "codesign", "--verify", "--deep", "--strict",
++                          str(pathlib.Path(tmp) / src.name),
++                      ], check=True)
++              else:
++                  zip_target(src, out / zip_name)
+               print(f"Created: {out / zip_name}")
+           PY
+ 

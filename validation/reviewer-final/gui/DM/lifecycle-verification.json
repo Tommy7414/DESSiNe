@@ -1,0 +1,24 @@
+{
+  "status": "pass",
+  "focused_tests": 9,
+  "pre_fix_regressions_failed": 3,
+  "trial_body_ast_identical": true,
+  "trial_body_ast_sha256": "f370810c29ba41c20c574ccaa998cbef1abd4a21b975aa2047eedb4d2b3c4db5",
+  "baseline_source_sha256": "8b1696676f38d964c823ca23caba0945939c2a4f730799358b0e31dd237974bf",
+  "source_sha256": {
+    "src/dessine/apps/DESSiNe_DM.py": "d687599268502b127bac84df20f71746255197fe1ef5f82d008bec94e0af1fe0",
+    "src/dessine/core/plot_func.py": "93ec763d65b2bac21d4e9e359ebf2ca1704d425a4d8c39a1e8d5659cc943aa59",
+    "tests/test_dm_annotations.py": "1240924b43421d082ee0491e7285f9d7e3c57ed529d2dd9484b873df4499858a",
+    "src/dessine/core/network_set.py": "ec895ae7d093682751f8116efb89db329d3086ec354d3181cc32c1ff65f1efee"
+  },
+  "cases": [
+    "second Start does not advance network/history until manual Reset",
+    "Qt processEvents callback cannot reset or start a nested trial",
+    "simulation exception restores Reset and requires successful Reset before Start"
+  ],
+  "logs": {
+    "before": "lifecycle-before.log",
+    "after": "lifecycle-after.log"
+  },
+  "scope": "Real Qt controls/event delivery with deterministic network boundary; unchanged trial body AST reuses prior bounded actual Brian2 evidence, no model rerun."
+}

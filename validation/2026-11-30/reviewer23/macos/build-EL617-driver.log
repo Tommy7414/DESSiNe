@@ -1,0 +1,34 @@
+{
+  "source_root": "/Users/Jer_ry/Desktop/DESSiNe test for Codex",
+  "python": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/bin/python",
+  "created_utc": "2026-11-29T20:10:59.067869+00:00",
+  "commands": [
+    {
+      "argv": [
+        "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/bin/python",
+        "-I",
+        "-m",
+        "PyInstaller",
+        "--clean",
+        "--noconfirm",
+        "--distpath",
+        "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/reviewer23/macos/local-build617/dist",
+        "--workpath",
+        "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/reviewer23/macos/local-build617/work/EL",
+        "/Users/Jer_ry/Desktop/DESSiNe test for Codex/pyinstaller/DESSiNe_ELApp.spec"
+      ],
+      "started_utc": "2026-11-29T20:10:59.082690+00:00",
+      "log": "build-EL.log",
+      "cwd": "/Users/Jer_ry/Desktop/DESSiNe test for Codex",
+      "exit_code": 0,
+      "finished_utc": "2026-11-29T20:12:07.610845+00:00"
+    }
+  ],
+  "environment_controls": {
+    "PYINSTALLER_CONFIG_DIR": "/tmp/dessine-reviewer23-pyinstaller-cache617",
+    "MPLCONFIGDIR": "/tmp/dessine-reviewer23-mpl",
+    "XDG_CACHE_HOME": "/tmp/dessine-reviewer23-cache"
+  },
+  "build_commands_passed": true,
+  "finished_utc": "2026-11-29T20:12:07.624575+00:00"
+}

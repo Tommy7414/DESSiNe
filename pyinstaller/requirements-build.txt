@@ -1,0 +1,4 @@
+# Native macOS builder verified with Python 3.11.13.
+PyInstaller==6.17.0
+pyinstaller-hooks-contrib==2026.10
+setuptools==80.9.0

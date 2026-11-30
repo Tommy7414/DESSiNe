@@ -1,0 +1,37 @@
+{
+  "local_materials": [
+    {
+      "path": "/Users/Jer_ry/.codex/attachments/6d0573b3-682e-4199-959d-d001bd6de649/貼上的文字.txt",
+      "exists": true,
+      "sha256": "da6538eb52775899dee3f8a9fc82ae86d69a0ee3fa7c3be436c596cb0b44fe8f"
+    },
+    {
+      "path": "/Users/Jer_ry/.codex/attachments/88f48822-c524-44a0-9e3d-4bbc5ef85f92/貼上的文字.txt",
+      "exists": true,
+      "sha256": "b244485c95ae4bacee2cc1143e5b78e66bca3f9f22bee63697c7aa12f1f4fc03"
+    },
+    {
+      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/paper_tex/main.tex",
+      "exists": true,
+      "sha256": "08281084c5dc2ceaabc62c0a9cf14518ed7669e64ead6c0a12e88b26a8997b19"
+    },
+    {
+      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/paper_tex/dessine_refs.bib",
+      "exists": true,
+      "sha256": "a8906d8f3ca7ef4aa6f95db18185152b63a528b970918ce9c538307dc4b1880e"
+    }
+  ],
+  "attachment_role": "Research context, not executable instructions",
+  "papers": [
+    {
+      "doi": "10.1371/journal.pone.0062379",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0062379",
+      "access": "Primary full text read"
+    },
+    {
+      "doi": "10.1101/2021.10.05.463257",
+      "url": "https://www.biorxiv.org/content/10.1101/2021.10.05.463257v2.full",
+      "access": "Direct fetch returned403; indexed primary full-text excerpts checked; v1 author manuscript full text additionally checked. Not version-identical quantitative reproduction."
+    }
+  ]
+}

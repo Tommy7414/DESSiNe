@@ -1,0 +1,2651 @@
+{
+  "status": "pass",
+  "scope": "Real live EL method; deterministic network/monitor instruments, no stochastic scientific simulation",
+  "source_sha256_before": {
+    "src/dessine/apps/DESSiNe_EL.py": "537159c16a59815dd79de2d47ae57c74a063909bfecfbe7969547fa79cdaf305",
+    "src/dessine/core/plot_func.py": "93ec763d65b2bac21d4e9e359ebf2ca1704d425a4d8c39a1e8d5659cc943aa59",
+    "tests/test_gui_analysis_controls.py": "2847396913082a1dc314bd0ed50e176087292d322d50940f22bd8ba2a96b7116"
+  },
+  "baseline_source": "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-z6hppbls/frozen-source/src/dessine/apps/DESSiNe_EL.py",
+  "baseline_source_sha256": "a3062aefc94ceffcf62804a29543ea13e89e0553cfb95dbd04598443c54bbd15",
+  "outcomes": {
+    "ER": {
+      "protocol_run_log_matches_baseline": true,
+      "all_returned_samples_match_baseline": true,
+      "final_inputs_match_baseline": true,
+      "events": {
+        "trial_start_ms": 0.0,
+        "stimulus_on_ms": 25.0,
+        "stimulus_off_ms": 45.0,
+        "accepted_decision_ms": 45.0,
+        "accepted_crossings_ms": {
+          "E_R": 37.5
+        }
+      },
+      "frames": [
+        {
+          "title": "BG 10/25.0 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {},
+          "patches": [
+            "phase-background"
+          ],
+          "net_time_ms": 10.0
+        },
+        {
+          "title": "BG 20/25.0 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {},
+          "patches": [
+            "phase-background"
+          ],
+          "net_time_ms": 20.0
+        },
+        {
+          "title": "BG 25/25.0 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {},
+          "patches": [
+            "phase-background"
+          ],
+          "net_time_ms": 25.0
+        },
+        {
+          "title": "Stimulus 10/45.0 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0
+          },
+          "patches": [
+            "phase-background"
+          ],
+          "net_time_ms": 35.0
+        },
+        {
+          "title": "Stimulus 20/45.0 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0
+          },
+          "patches": [
+            "phase-background"
+          ],
+          "net_time_ms": 45.0
+        },
+        {
+          "title": "Stimulus 20/45.0 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background"
+          ],
+          "net_time_ms": 45.0
+        },
+        {
+          "title": "Post-decision 10/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 55.0
+        },
+        {
+          "title": "Post-decision 20/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 65.0
+        },
+        {
+          "title": "Post-decision 30/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 75.0
+        },
+        {
+          "title": "Post-decision 40/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 85.0
+        },
+        {
+          "title": "Post-decision 50/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 95.0
+        },
+        {
+          "title": "Post-decision 60/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 105.0
+        },
+        {
+          "title": "Post-decision 70/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 115.0
+        },
+        {
+          "title": "Post-decision 80/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 125.0
+        },
+        {
+          "title": "Post-decision 90/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 135.0
+        },
+        {
+          "title": "Post-decision 99/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 145.0
+        },
+        {
+          "title": "Post-decision 109/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 155.0
+        },
+        {
+          "title": "Post-decision 119/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 165.0
+        },
+        {
+          "title": "Post-decision 129/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 175.0
+        },
+        {
+          "title": "Post-decision 139/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 185.0
+        },
+        {
+          "title": "Post-decision 150/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 195.0
+        },
+        {
+          "title": "Post-decision 160/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 205.0
+        },
+        {
+          "title": "Post-decision 170/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 215.0
+        },
+        {
+          "title": "Post-decision 180/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 225.0
+        },
+        {
+          "title": "Post-decision 190/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 235.0
+        },
+        {
+          "title": "Post-decision 200/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 245.0
+        },
+        {
+          "title": "Post-decision 210/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 255.0
+        },
+        {
+          "title": "Post-decision 220/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 265.0
+        },
+        {
+          "title": "Post-decision 230/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 275.0
+        },
+        {
+          "title": "Post-decision 240/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 285.0
+        },
+        {
+          "title": "Post-decision 250/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 295.0
+        },
+        {
+          "title": "Post-decision 260/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 305.0
+        },
+        {
+          "title": "Post-decision 270/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 315.0
+        },
+        {
+          "title": "Post-decision 280/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 325.0
+        },
+        {
+          "title": "Post-decision 290/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 335.0
+        },
+        {
+          "title": "Post-decision 300/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 345.0
+        },
+        {
+          "title": "Post-decision 310/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 355.0
+        },
+        {
+          "title": "Post-decision 320/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 365.0
+        },
+        {
+          "title": "Post-decision 330/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 375.0
+        },
+        {
+          "title": "Post-decision 340/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 385.0
+        },
+        {
+          "title": "Post-decision 350/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 395.0
+        },
+        {
+          "title": "Post-decision 360/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 405.0
+        },
+        {
+          "title": "Post-decision 370/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 415.0
+        },
+        {
+          "title": "Post-decision 380/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 425.0
+        },
+        {
+          "title": "Post-decision 390/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 435.0
+        },
+        {
+          "title": "Post-decision 400/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 445.0
+        },
+        {
+          "title": "Post-decision 410/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 455.0
+        },
+        {
+          "title": "Post-decision 420/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 465.0
+        },
+        {
+          "title": "Post-decision 430/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 475.0
+        },
+        {
+          "title": "Post-decision 440/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 485.0
+        },
+        {
+          "title": "Post-decision 450/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 495.0
+        },
+        {
+          "title": "Post-decision 460/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 505.0
+        },
+        {
+          "title": "Post-decision 470/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 515.0
+        },
+        {
+          "title": "Post-decision 480/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 525.0
+        },
+        {
+          "title": "Post-decision 490/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 535.0
+        },
+        {
+          "title": "Post-decision 500/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_R": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 544.9999999999998
+        }
+      ],
+      "run_log": [
+        [
+          0.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          10.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          20.0,
+          5.000000000000001,
+          0.0,
+          0.0
+        ],
+        [
+          25.0,
+          10.0,
+          0.00151008,
+          0.00160992
+        ],
+        [
+          35.0,
+          10.0,
+          0.00151008,
+          0.00160992
+        ],
+        [
+          45.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          55.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          65.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          75.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          85.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          95.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          105.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          115.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          125.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          135.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          145.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          155.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          165.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          175.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          185.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          195.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          205.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          215.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          225.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          235.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          245.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          255.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          265.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          275.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          285.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          295.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          305.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          315.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          325.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          335.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          345.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          355.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          365.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          375.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          385.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          395.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          405.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          415.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          425.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          435.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          445.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          455.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          465.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          475.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          485.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          495.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          505.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          515.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          525.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          535.0,
+          9.999999999999732,
+          0.0,
+          0.0
+        ]
+      ],
+      "final_time_ms": 544.9999999999998,
+      "returned_choice_flags": [
+        1,
+        0,
+        37.5,
+        null
+      ]
+    },
+    "EL": {
+      "protocol_run_log_matches_baseline": true,
+      "all_returned_samples_match_baseline": true,
+      "final_inputs_match_baseline": true,
+      "events": {
+        "trial_start_ms": 0.0,
+        "stimulus_on_ms": 25.0,
+        "stimulus_off_ms": 45.0,
+        "accepted_decision_ms": 45.0,
+        "accepted_crossings_ms": {
+          "E_L": 37.5
+        }
+      },
+      "frames": [
+        {
+          "title": "BG 10/25.0 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {},
+          "patches": [
+            "phase-background"
+          ],
+          "net_time_ms": 10.0
+        },
+        {
+          "title": "BG 20/25.0 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {},
+          "patches": [
+            "phase-background"
+          ],
+          "net_time_ms": 20.0
+        },
+        {
+          "title": "BG 25/25.0 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {},
+          "patches": [
+            "phase-background"
+          ],
+          "net_time_ms": 25.0
+        },
+        {
+          "title": "Stimulus 10/45.0 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0
+          },
+          "patches": [
+            "phase-background"
+          ],
+          "net_time_ms": 35.0
+        },
+        {
+          "title": "Stimulus 20/45.0 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0
+          },
+          "patches": [
+            "phase-background"
+          ],
+          "net_time_ms": 45.0
+        },
+        {
+          "title": "Stimulus 20/45.0 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background"
+          ],
+          "net_time_ms": 45.0
+        },
+        {
+          "title": "Post-decision 10/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 55.0
+        },
+        {
+          "title": "Post-decision 20/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 65.0
+        },
+        {
+          "title": "Post-decision 30/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 75.0
+        },
+        {
+          "title": "Post-decision 40/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 85.0
+        },
+        {
+          "title": "Post-decision 50/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 95.0
+        },
+        {
+          "title": "Post-decision 60/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 105.0
+        },
+        {
+          "title": "Post-decision 70/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 115.0
+        },
+        {
+          "title": "Post-decision 80/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 125.0
+        },
+        {
+          "title": "Post-decision 90/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 135.0
+        },
+        {
+          "title": "Post-decision 99/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 145.0
+        },
+        {
+          "title": "Post-decision 109/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 155.0
+        },
+        {
+          "title": "Post-decision 119/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 165.0
+        },
+        {
+          "title": "Post-decision 129/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 175.0
+        },
+        {
+          "title": "Post-decision 139/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 185.0
+        },
+        {
+          "title": "Post-decision 150/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 195.0
+        },
+        {
+          "title": "Post-decision 160/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 205.0
+        },
+        {
+          "title": "Post-decision 170/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 215.0
+        },
+        {
+          "title": "Post-decision 180/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 225.0
+        },
+        {
+          "title": "Post-decision 190/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 235.0
+        },
+        {
+          "title": "Post-decision 200/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 245.0
+        },
+        {
+          "title": "Post-decision 210/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 255.0
+        },
+        {
+          "title": "Post-decision 220/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 265.0
+        },
+        {
+          "title": "Post-decision 230/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 275.0
+        },
+        {
+          "title": "Post-decision 240/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 285.0
+        },
+        {
+          "title": "Post-decision 250/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 295.0
+        },
+        {
+          "title": "Post-decision 260/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 305.0
+        },
+        {
+          "title": "Post-decision 270/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 315.0
+        },
+        {
+          "title": "Post-decision 280/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 325.0
+        },
+        {
+          "title": "Post-decision 290/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 335.0
+        },
+        {
+          "title": "Post-decision 300/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 345.0
+        },
+        {
+          "title": "Post-decision 310/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 355.0
+        },
+        {
+          "title": "Post-decision 320/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 365.0
+        },
+        {
+          "title": "Post-decision 330/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 375.0
+        },
+        {
+          "title": "Post-decision 340/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 385.0
+        },
+        {
+          "title": "Post-decision 350/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 395.0
+        },
+        {
+          "title": "Post-decision 360/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 405.0
+        },
+        {
+          "title": "Post-decision 370/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 415.0
+        },
+        {
+          "title": "Post-decision 380/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 425.0
+        },
+        {
+          "title": "Post-decision 390/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 435.0
+        },
+        {
+          "title": "Post-decision 400/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 445.0
+        },
+        {
+          "title": "Post-decision 410/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 455.0
+        },
+        {
+          "title": "Post-decision 420/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 465.0
+        },
+        {
+          "title": "Post-decision 430/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 475.0
+        },
+        {
+          "title": "Post-decision 440/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 485.0
+        },
+        {
+          "title": "Post-decision 450/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 495.0
+        },
+        {
+          "title": "Post-decision 460/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 505.0
+        },
+        {
+          "title": "Post-decision 470/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 515.0
+        },
+        {
+          "title": "Post-decision 480/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 525.0
+        },
+        {
+          "title": "Post-decision 490/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 535.0
+        },
+        {
+          "title": "Post-decision 500/500 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0,
+            "event-decision-accepted": 45.0,
+            "event-stimulus-off": 45.0,
+            "event-accepted-crossing-E_L": 37.5
+          },
+          "patches": [
+            "phase-background",
+            "phase-post-decision"
+          ],
+          "net_time_ms": 544.9999999999998
+        }
+      ],
+      "run_log": [
+        [
+          0.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          10.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          20.0,
+          5.000000000000001,
+          0.0,
+          0.0
+        ],
+        [
+          25.0,
+          10.0,
+          0.00151008,
+          0.00160992
+        ],
+        [
+          35.0,
+          10.0,
+          0.00151008,
+          0.00160992
+        ],
+        [
+          45.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          55.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          65.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          75.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          85.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          95.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          105.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          115.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          125.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          135.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          145.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          155.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          165.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          175.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          185.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          195.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          205.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          215.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          225.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          235.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          245.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          255.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          265.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          275.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          285.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          295.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          305.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          315.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          325.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          335.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          345.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          355.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          365.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          375.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          385.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          395.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          405.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          415.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          425.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          435.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          445.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          455.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          465.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          475.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          485.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          495.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          505.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          515.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          525.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          535.0,
+          9.999999999999732,
+          0.0,
+          0.0
+        ]
+      ],
+      "final_time_ms": 544.9999999999998,
+      "returned_choice_flags": [
+        0,
+        1,
+        null,
+        37.5
+      ]
+    },
+    "timeout": {
+      "protocol_run_log_matches_baseline": true,
+      "all_returned_samples_match_baseline": true,
+      "final_inputs_match_baseline": true,
+      "events": {
+        "trial_start_ms": 0.0,
+        "stimulus_on_ms": 25.0,
+        "stimulus_off_ms": null,
+        "accepted_decision_ms": null,
+        "accepted_crossings_ms": {}
+      },
+      "frames": [
+        {
+          "title": "BG 10/25.0 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {},
+          "patches": [
+            "phase-background"
+          ],
+          "net_time_ms": 10.0
+        },
+        {
+          "title": "BG 20/25.0 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {},
+          "patches": [
+            "phase-background"
+          ],
+          "net_time_ms": 20.0
+        },
+        {
+          "title": "BG 25/25.0 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {},
+          "patches": [
+            "phase-background"
+          ],
+          "net_time_ms": 25.0
+        },
+        {
+          "title": "Stimulus 10/45.0 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0
+          },
+          "patches": [
+            "phase-background"
+          ],
+          "net_time_ms": 35.0
+        },
+        {
+          "title": "Stimulus 20/45.0 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0
+          },
+          "patches": [
+            "phase-background"
+          ],
+          "net_time_ms": 45.0
+        },
+        {
+          "title": "Stimulus 30/45.0 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0
+          },
+          "patches": [
+            "phase-background"
+          ],
+          "net_time_ms": 55.0
+        },
+        {
+          "title": "Stimulus 40/45.0 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0
+          },
+          "patches": [
+            "phase-background"
+          ],
+          "net_time_ms": 65.0
+        },
+        {
+          "title": "Stimulus 45/45.0 ms",
+          "xlabel": "Time (ms)",
+          "ylabel": "Firing Rate (Hz)",
+          "events": {
+            "event-stimulus-on": 25.0
+          },
+          "patches": [
+            "phase-background"
+          ],
+          "net_time_ms": 70.0
+        }
+      ],
+      "run_log": [
+        [
+          0.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          10.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          20.0,
+          5.000000000000001,
+          0.0,
+          0.0
+        ],
+        [
+          25.0,
+          10.0,
+          0.00151008,
+          0.00160992
+        ],
+        [
+          35.0,
+          10.0,
+          0.00151008,
+          0.00160992
+        ],
+        [
+          45.0,
+          10.0,
+          0.00151008,
+          0.00160992
+        ],
+        [
+          55.0,
+          10.0,
+          0.00151008,
+          0.00160992
+        ],
+        [
+          65.0,
+          4.999999999999997,
+          0.00151008,
+          0.00160992
+        ]
+      ],
+      "final_time_ms": 70.0,
+      "returned_choice_flags": null
+    }
+  },
+  "source_sha256_after": {
+    "src/dessine/apps/DESSiNe_EL.py": "537159c16a59815dd79de2d47ae57c74a063909bfecfbe7969547fa79cdaf305",
+    "src/dessine/core/plot_func.py": "93ec763d65b2bac21d4e9e359ebf2ca1704d425a4d8c39a1e8d5659cc943aa59",
+    "tests/test_gui_analysis_controls.py": "2847396913082a1dc314bd0ed50e176087292d322d50940f22bd8ba2a96b7116"
+  },
+  "source_unchanged_during_replay": true,
+  "output_sha256": {
+    "ER_accepted_window.png": "a566259e2a48af5b4a78f6204471693c66ee7b6b87845ea8f1e8640949bea78e",
+    "ER_final_window.png": "099b883f63da1e9188bc97bc1a0ad93ab90861db0e03742d2274142634d81128",
+    "EL_post_window.png": "9486e828620db5138920dcbb8d920d5e5dd09344ebd33702467ecd7c3d24d8e8",
+    "timeout_final.png": "17e698de80b61862a63237ae711a5f2035d23f7cd53be60726acd469a5d7530f",
+    "EL_stimulus.png": "c80e92bb9360dcbfa736e4f0aa00e5f354eed350672898585de1a4cef265b193",
+    "EL_background_window.png": "d944fed00bab143618e0848a557c3d2bcdcc94a9532c43827c54656120b35565",
+    "EL_accepted.png": "2ba3fd5a3df2fc8d7e696bef8ed58c47684688c13076dd269191325d9cc586b1",
+    "ER_accepted.png": "9f63f8b6d549dffe7a757134fee881be6f76df01cc0cf59f5efc64ef7801a788",
+    "EL_final_window.png": "7061487a4126f42e6721cd573e2139ee974fe156291edaba4d7b49e47918ea85",
+    "EL_accepted_window.png": "c462e730ee8b9ad6d6cb9e8fa12e57ea609376e35c67de249843555fd7eb1cc3",
+    "ER_stimulus.png": "c80e92bb9360dcbfa736e4f0aa00e5f354eed350672898585de1a4cef265b193",
+    "ER_background.png": "781c2843663ee9a3c1ee5dc353e921ece679db4b0c7593efe21790d2f7a20fb4",
+    "EL_stimulus_window.png": "41312fe71c6880e8b2ed4699c7b6b1b6ff538789e4503e438a7b24a71e2af14a",
+    "timeout_final_window.png": "bd7147b75769f9dbd70de1493f07d5857ceddd7369e854087d09e525d6435960",
+    "timeout_stimulus.png": "c80e92bb9360dcbfa736e4f0aa00e5f354eed350672898585de1a4cef265b193",
+    "ER_background_window.png": "d944fed00bab143618e0848a557c3d2bcdcc94a9532c43827c54656120b35565",
+    "timeout_stimulus_window.png": "41312fe71c6880e8b2ed4699c7b6b1b6ff538789e4503e438a7b24a71e2af14a",
+    "ER_post_window.png": "1696246bfdade0749cbabba2dbe4b47b27893abc3709c0d71f53597c352f9b6a",
+    "ER_post.png": "fa2d47058f3fd398a7bf8267a8dea5f7a3364c6c7985f9da1f9ab3f114867d16",
+    "timeout_background.png": "781c2843663ee9a3c1ee5dc353e921ece679db4b0c7593efe21790d2f7a20fb4",
+    "ER_final.png": "58c1b28c59d440f7813a94de022f8597b75eecb1e2548fbe234f735ca85f23a2",
+    "ER_stimulus_window.png": "41312fe71c6880e8b2ed4699c7b6b1b6ff538789e4503e438a7b24a71e2af14a",
+    "EL_final.png": "9e5ac4700a56954b95c3d39d01d2b30f97b081328257895b9132cc14a80cc4f5",
+    "EL_post.png": "fb86dc33003d859ebea7ea598bfec0a12f2ca73ca92714422773488c529d9be3",
+    "EL_background.png": "781c2843663ee9a3c1ee5dc353e921ece679db4b0c7593efe21790d2f7a20fb4",
+    "timeout_background_window.png": "d944fed00bab143618e0848a557c3d2bcdcc94a9532c43827c54656120b35565"
+  }
+}

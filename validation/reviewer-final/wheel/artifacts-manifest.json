@@ -1,0 +1,90 @@
+{
+  "source-manifest.json": {
+    "sha256": "21a7c69f41d2f57cfecc446bd2b5eafee2dcac5119201dfb74e195ee3b701d92",
+    "size_bytes": 3569
+  },
+  "summary.json": {
+    "sha256": "3a21163b53abb990c43712d3ba52cef18b3f7896642ba41b767c219fcfa2a1a6",
+    "size_bytes": 5085
+  },
+  "pip-freeze.log": {
+    "sha256": "d8fd21789966aa0a3ec39a9f7f08a3345996f82e251ad5d4a8c6baf281e2192b",
+    "size_bytes": 657
+  },
+  "snapshot-after.json": {
+    "sha256": "6c749d08a01df0e71c5ea9f2cbe2ec0e1bf28713b382f1a2302db4ec0ae3821c",
+    "size_bytes": 3472
+  },
+  "installed_verification.json": {
+    "sha256": "5451508d2f71ac1dc79865bb83f30f49ef30ecb9ab347f505180f5345d6156a5",
+    "size_bytes": 44481
+  },
+  "create-fresh-venv.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size_bytes": 0
+  },
+  "live-workspace-comparison.json": {
+    "sha256": "ce8e7fd60486ee454be11991fdddab47da0e90b45f4f7b95b42241ff165e6b65",
+    "size_bytes": 3563
+  },
+  "build-toolchain.log": {
+    "sha256": "47bdf11982f1085c6218b763c75b9845828f193fc7e246953857dcfab8f3c674",
+    "size_bytes": 65
+  },
+  "build-wheel.log": {
+    "sha256": "939218b5f14cd01b947f02e1673f43fc9fd6ab62f1659a6911669df28d20adf6",
+    "size_bytes": 761
+  },
+  "clean_install_state.json": {
+    "sha256": "bdcd1542e4c5ca9349f5cc310c089e2bd0fa42cc16ee4c3d1bdcefd30d0777e5",
+    "size_bytes": 11899
+  },
+  "cached-wheel-provenance.json": {
+    "sha256": "ea303c65b3dd01eead5cb3f389cdd70bf46623ce24f300484983fcad6daa9a68",
+    "size_bytes": 21122
+  },
+  "snapshot-before.json": {
+    "sha256": "9210178b01735209bedff32d04e37c2a9a14fbd9d017f28eaeb144a66d0f383b",
+    "size_bytes": 3472
+  },
+  "build-copy-before.json": {
+    "sha256": "00afaa9911a7cf5437b060fd43b202de555ca83f4b82f937efe80f68fb22389e",
+    "size_bytes": 3471
+  },
+  "verify_installed.py": {
+    "sha256": "449b44b7be0c1d6d1f22a887ee3de711d94f4449b1ee8d3b3d7afcab63a85510",
+    "size_bytes": 9019
+  },
+  "run_validation.py": {
+    "sha256": "8d3815331d3e9a6b2b319074bba836f22f94f7c1131285750eeacde9cd2f5fba",
+    "size_bytes": 11411
+  },
+  "pip-check.log": {
+    "sha256": "9261363b733079a641c2e4cc9bc46ffa1d8336945a87f807b6cf68847dbc9b09",
+    "size_bytes": 30
+  },
+  "fresh-venv-before-install.log": {
+    "sha256": "5611b255848ac2c06fc39c7ef2c5c4ef1734b18948a6405adca784091887d318",
+    "size_bytes": 345
+  },
+  "install-wheel-offline.log": {
+    "sha256": "683322c6830211b3eb39cbce3e1e2ede457c7c762b7efcef3f66044ce2f49e1d",
+    "size_bytes": 5522
+  },
+  "verify-installed.log": {
+    "sha256": "d04dd50eab85e7a8ebd206d005d9984c0c587d0426fc71c71939557bace61463",
+    "size_bytes": 44634
+  },
+  "pip-inspect.log": {
+    "sha256": "f19fb0c87bdcebe9c46e3f31cb5613eb08e69ef2f8fc93dc9b1c1a628e90bba4",
+    "size_bytes": 533564
+  },
+  "install-report.json": {
+    "sha256": "a44eb5a01efa4bc6792dce6bc1cb3028eff6b3b4d4339e542b288bba2383b8e9",
+    "size_bytes": 529195
+  },
+  "dessine-1.2.4-py3-none-any.whl": {
+    "sha256": "4990af53bcbe42e3b2fae8de01528a98e4fdc9fa7087416a34acb341cccdc26f",
+    "size_bytes": 5061597
+  }
+}

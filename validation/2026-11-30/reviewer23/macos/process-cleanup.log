@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "ps",
+    "-p",
+    "78291,80276",
+    "-o",
+    "pid=,stat=,comm="
+  ],
+  "exit_code": 1,
+  "output": "",
+  "expected": "No rows: both bounded test processes exited."
+}

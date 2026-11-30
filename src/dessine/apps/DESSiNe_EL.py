@@ -20,7 +20,7 @@ from PyQt5.QtWidgets import (
     QApplication, QMainWindow, QDialog, QFileDialog,
     QLabel, QCheckBox, QDoubleSpinBox, QSpinBox,
     QPushButton, QVBoxLayout, QHBoxLayout, QFormLayout,
-    QProgressBar, QMessageBox, QWidget, QRadioButton, QLineEdit
+    QProgressBar, QMessageBox, QWidget, QRadioButton, QLineEdit, QComboBox
 )
 
 from matplotlib.backends.backend_qt5agg import FigureCanvasQTAgg as FigureCanvas
@@ -29,14 +29,22 @@ import matplotlib.pyplot as plt
 
 from brian2 import ms, Hz
 
+from dessine import __version__
+from dessine.core.validation_analysis import metadata_signature, stimulus_amplitudes, detect_decision
+from dessine.validation.data_io import protocol_metadata
+from dessine.core.functions import calculate_performance, calculate_behavior_summary
 from dessine.core.functions import (
     plot_energy_landscapes_on_figure,
     plot_perf_rt_on_figure,
+    plot_behavioral_summary_on_figure,
     load_and_merge_data_with_metadata,
-    _fit_psychometric_logistic_log10,
-    _psychometric_curve
 )
 from dessine.core.network_set import build_network
+from dessine.core.plot_func import annotate_trial_events
+
+
+def _el_window_title(title):
+    return f"DESSiNe_EL v{__version__} — {title}"
 
 
 def _safe_filename(name: str) -> str:
@@ -51,6 +59,27 @@ def _default_save_path(default_filename: str) -> str:
     os.makedirs(base_dir, exist_ok=True)
     
     return os.path.join(base_dir, _safe_filename(default_filename))
+
+
+def _energy_condition_title(metadata):
+    """Describe only condition fields supplied by the generating file/run."""
+    if not metadata:
+        return ''
+    def value(key):
+        item = metadata[key]
+        return f'{item:g}' if isinstance(item, (int, float, np.number)) else str(item)
+    gamma = [f'γ{name.upper()}={value("gamma_"+name)}'
+             for name in ['ee', 'ei', 'ie', 'ii'] if 'gamma_'+name in metadata]
+    details = []
+    if 'evidence_strength' in metadata:
+        details.append(f'Evidence={value("evidence_strength")}%')
+    if 'top_down' in metadata:
+        if metadata['top_down']:
+            controls = ', '.join(f'{key}={value(key)}' for key in ['S', 'R'] if key in metadata)
+            details.append('Top-down on' + (f' ({controls})' if controls else ''))
+        else:
+            details.append('Top-down off')
+    return '\n'.join(part for part in [', '.join(gamma), '; '.join(details)] if part)
 
 ####################
 # MatplotlibWidget
@@ -80,7 +109,7 @@ class PlotDialog(QDialog):
     """
     def __init__(self, parent=None):
         super().__init__(parent)
-        self.setWindowTitle("Plot Window")
+        self.setWindowTitle(_el_window_title("Plot Window"))
         self.resize(800, 600)
         layout = QVBoxLayout()
         self.plot_widget = MatplotlibWidget(self)
@@ -93,10 +122,13 @@ class PlotDialog(QDialog):
                               plot_full_scale=False, 
                               EXC=True, 
                               lim=40,
-                              title_text=None):
-        """Draw energy landscape (full or time-window) with optional title"""
+                              title_text=None, metadata=None, alignment='absolute',
+                              bin_width=.1, min_trials=10, delta_ms=20.,
+                              stop_at_decision=True):
+        """Draw with explicit GUI estimator settings and physical potential units."""
         fig = self.plot_widget.get_figure()
         fig.clear()
+        fig.set_layout_engine('tight', pad=1.1)
         ax = fig.add_subplot(111)
 
         plot_energy_landscapes_on_figure(
@@ -106,11 +138,14 @@ class PlotDialog(QDialog):
             time_window=time_window, 
             plot_full_scale=plot_full_scale, 
             EXC=EXC, 
-            lim=lim
+            lim=lim, metadata=metadata, alignment=alignment, bin_width=bin_width,
+            min_trials=min_trials, delta_ms=delta_ms, stop_at_decision=stop_at_decision
         )
 
         if title_text:
             ax.set_title(title_text, fontsize=12)
+        elif _energy_condition_title(metadata):
+            ax.set_title('Energy landscape\n'+_energy_condition_title(metadata), fontsize=10)
         self.plot_widget.draw()
 
     def draw_perf_rt(self, 
@@ -118,19 +153,19 @@ class PlotDialog(QDialog):
                      perf_array, 
                      rt_mean_array, 
                      rt_std_array,
-                     title_text=None):
-        """Draw performance and RT summary in one panel."""
+                     title_text=None, summaries=None):
+        """Draw choice probability and both-side decision time in two panels."""
         fig = self.plot_widget.get_figure()
         fig.clear()
         ax = fig.add_subplot(111)
 
-        plot_perf_rt_on_figure(
+        _, ax, _ = plot_perf_rt_on_figure(
             evidence_strength_list,
             perf_array,
             rt_mean_array,
             rt_std_array,
             fig, 
-            ax
+            ax, summaries=summaries
         )
 
         if title_text:
@@ -148,7 +183,7 @@ class TimeWindowInputDialog(QDialog):
     """
     def __init__(self, parent=None):
         super().__init__(parent)
-        self.setWindowTitle("Input time windows (start times in ms)")
+        self.setWindowTitle(_el_window_title("Input time windows (start times in ms)"))
         self.resize(300, 150)
 
         layout = QVBoxLayout()
@@ -184,7 +219,7 @@ class TimeWindowInputDialog(QDialog):
         tokens = re.split(r"[,\s]+", text)
         start_list = []
         for tk in tokens:
-            if tk.isdigit():
+            if re.fullmatch(r"[+-]?\d+", tk):
                 start_list.append(int(tk))
             else:
                 QMessageBox.warning(self, "Warning!!!", f"Unrecognize Input: {tk}")
@@ -209,7 +244,7 @@ class ModeSelectionDialog(QDialog):
 
     def __init__(self, parent=None):
         super().__init__(parent)
-        self.setWindowTitle("Mode Selection")
+        self.setWindowTitle(_el_window_title("Mode Selection"))
         self.resize(300, 200)
 
         layout = QVBoxLayout()
@@ -252,7 +287,7 @@ class PlotExistingDialog(QDialog):
     """
     def __init__(self, parent=None):
         super().__init__(parent)
-        self.setWindowTitle("Load data and plot")
+        self.setWindowTitle(_el_window_title("Load data and plot"))
         self.resize(400, 240)
         self.file_paths = []
 
@@ -293,9 +328,9 @@ class PlotExistingDialog(QDialog):
                 meta['gamma_ie'], meta['gamma_ii'],
                 meta['evidence_strength'])
         if not meta.get('top_down', False):
-            return (*base, 'NTD')
+            return (*base, 'NTD', metadata_signature(meta))
         else:
-            return (*base, 'TD', meta.get('S', 0), meta.get('R', 0))
+            return (*base, 'TD', meta.get('S', 0), meta.get('R', 0), metadata_signature(meta))
 
     @staticmethod
     def _make_perf_signature(meta: dict):
@@ -304,9 +339,9 @@ class PlotExistingDialog(QDialog):
         base = (meta['gamma_ee'], meta['gamma_ei'],
                 meta['gamma_ie'], meta['gamma_ii'])
         if not meta.get('top_down', False):
-            return (*base, 'NTD')
+            return (*base, 'NTD', metadata_signature(meta, include_strength=False))
         else:
-            return (*base, 'TD', meta.get('S', 0), meta.get('R', 0)) 
+            return (*base, 'TD', meta.get('S', 0), meta.get('R', 0), metadata_signature(meta, include_strength=False))
          
     def on_select_files(self):
         """Let the user choose many files and store the paths."""
@@ -392,7 +427,7 @@ class PlotExistingDialog(QDialog):
             fig, ax = plt.subplots(figsize=(6, 4))
 
             for idx, (sig, files) in enumerate(param_groups.items()):
-                merged, _ = load_and_merge_data_with_metadata(files)
+                merged, meta = load_and_merge_data_with_metadata(files)
 
                 gEE, gEI, gIE, gII, strength = sig[:5]
                 tail = sig[5:]
@@ -400,7 +435,7 @@ class PlotExistingDialog(QDialog):
                     label = (f"γEE={gEE},γEI={gEI},γIE={gIE},γII={gII}"
                             f"/strength={strength}")
                 else:
-                    _, S, R = tail
+                    _, S, R, *_ = tail
                     label = (f"γEE={gEE},γEI={gEI},γIE={gIE},γII={gII}"
                             f"/strength={strength}/S={S},R={R}")
 
@@ -415,6 +450,7 @@ class PlotExistingDialog(QDialog):
                     color = (colors[idx % len(colors)]
                             if plot_full_scale else None),
                     label         = label,
+                    metadata      = meta,
                     reset_ax      = (idx == 0)
                 )
 
@@ -422,8 +458,8 @@ class PlotExistingDialog(QDialog):
             dlg = PlotDialog(self)
             dlg.plot_widget.canvas.figure = fig
             dlg.setWindowTitle(
-                "Energy landscape comparison"
-                + ("" if plot_full_scale else " (time-window)")
+                _el_window_title("Energy landscape comparison"
+                + ("" if plot_full_scale else " (time-window)"))
             )
             dlg.exec_()
         if not full_scale:
@@ -435,13 +471,13 @@ class PlotExistingDialog(QDialog):
                 return
 
             (sig, files), = param_groups.items()
-            merged, _ = load_and_merge_data_with_metadata(files)
+            merged, meta = load_and_merge_data_with_metadata(files)
 
             tw_dlg = TimeWindowInputDialog(self)
             if tw_dlg.exec_() == QDialog.Accepted and tw_dlg.time_window:
                 dlg = EnergyBoundaryDialog(
                     self,
-                    sources=[(merged, None, None)],
+                    sources=[(merged, None, None, meta)],
                     time_window=tw_dlg.time_window,
                     plot_full_scale=False,
                     EXC=True, lim=40,
@@ -453,16 +489,16 @@ class PlotExistingDialog(QDialog):
             colors = plt.rcParams['axes.prop_cycle'].by_key()['color']
             sources = []
             for idx, (sig, files) in enumerate(param_groups.items()):
-                merged, _ = load_and_merge_data_with_metadata(files)
+                merged, meta = load_and_merge_data_with_metadata(files)
                 gEE, gEI, gIE, gII, strength = sig[:5]
                 tail = sig[5:]
                 if tail[0] == 'NTD':
                     label = (f"γEE={gEE},γEI={gEI},γIE={gIE},γII={gII}/strength={strength}")
                 else:
-                    _, S, R = tail
+                    _, S, R, *_ = tail
                     label = (f"γEE={gEE},γEI={gEI},γIE={gIE},γII={gII}/strength={strength}/S={S},R={R}")
                 color = colors[idx % len(colors)]
-                sources.append((merged, label, color))
+                sources.append((merged, label, color, meta))
 
             dlg = EnergyBoundaryDialog(
                 self, sources=sources, time_window=[],
@@ -480,13 +516,13 @@ class PlotExistingDialog(QDialog):
             return
 
         (sig, files), = param_groups.items()
-        merged, _ = load_and_merge_data_with_metadata(files)
+        merged, meta = load_and_merge_data_with_metadata(files)
 
         tw_dlg = TimeWindowInputDialog(self)
         if tw_dlg.exec_() == QDialog.Accepted and tw_dlg.time_window:
             dlg = EnergyBoundaryDialog(
                 self,
-                sources=[(merged, None, None)],
+                sources=[(merged, None, None, meta)],
                 time_window=tw_dlg.time_window,
                 plot_full_scale=False, EXC=True, lim=40,
                 title="Energy landscape (time-window)"
@@ -551,25 +587,18 @@ class PlotExistingDialog(QDialog):
         group_results = []      # list of dicts: {sig, perf[], rt_mean[], rt_std[], label, color}
 
         for idx, (sig, str_map) in enumerate(valid_groups.items()):
-            perf_arr, rt_mean_arr, rt_std_arr = [], [], []
+            perf_arr, rt_mean_arr, rt_std_arr, summaries = [], [], [], []
             for strength in needed_strength:
                 files = str_map[strength]
-                merged, _ = load_and_merge_data_with_metadata(files)
-                # --- compute perf / rt ---
-                ER_cnt = EL_cnt = 0
-                RT_list = []
-                for trial in merged.values():
-                    if trial is None or len(trial) < 3:
-                        continue
-                    ER_flag, EL_flag, ER_RT = trial[0], trial[1], trial[2]
-                    ER_cnt += ER_flag
-                    EL_cnt += EL_flag
-                    if ER_flag and ER_RT is not None:
-                        RT_list.append(ER_RT)
-                total_dec = ER_cnt + EL_cnt
-                perf = ER_cnt / total_dec if total_dec else 0.0
-                rt_mean = float(np.mean(RT_list)) if RT_list else 0.0
-                rt_std  = float(np.std (RT_list)) if RT_list else 0.0
+                merged, meta = load_and_merge_data_with_metadata(files)
+                summary = calculate_behavior_summary(merged, BG_len=meta.get('BG_len', 0),
+                    trial_len=meta.get('trial_len', 2000), strength=strength)
+                summaries.append(summary)
+                perf, rt_mean, rt_std = (summary[key] for key in
+                    ['p_right_given_decision', 'mean_decision_ms', 'std_decision_ms'])
+                perf = np.nan if perf is None else perf
+                rt_mean = np.nan if rt_mean is None else rt_mean
+                rt_std = np.nan if rt_std is None else rt_std
                 perf_arr.append(perf); rt_mean_arr.append(rt_mean); rt_std_arr.append(rt_std)
 
             # ----- label -----
@@ -578,7 +607,7 @@ class PlotExistingDialog(QDialog):
             if tail[0] == 'NTD':
                 label = f"γEE={gEE},γEI={gEI},γIE={gIE},γII={gII}"
             else:
-                _, S, R = tail
+                _, S, R, *_ = tail
                 label = (f"γEE={gEE},γEI={gEI},γIE={gIE},γII={gII}/S={S},R={R}")
 
             group_results.append({
@@ -586,6 +615,7 @@ class PlotExistingDialog(QDialog):
                 'perf'     : perf_arr,
                 'rt_mean'  : rt_mean_arr,
                 'rt_std'   : rt_std_arr,
+                'summaries': summaries,
                 'label'    : label,
                 'color'    : colors[idx % len(colors)]
             })
@@ -598,72 +628,18 @@ class PlotExistingDialog(QDialog):
                 g['perf'],
                 g['rt_mean'],
                 g['rt_std'],
-                title_text=g['label']
+                title_text=g['label'], summaries=g['summaries']
             )
-            dlg.setWindowTitle("Performance / RT")
+            dlg.setWindowTitle(_el_window_title("Performance / RT"))
             dlg.exec_()
             return
 
 
-        x_arr  = np.array(needed_strength, dtype=float)
-        x_safe = np.where(x_arr == 0.0, 1e-3, x_arr)  # 0 -> 0.001
-
-        fig, (ax_perf, ax_rt) = plt.subplots(2, 1, figsize=(7, 8), sharex=True)
-
-        # 1) log x + 從 1 開始顯示
-        for ax in (ax_perf, ax_rt):
-            ax.set_xscale('log', base=10)
-            ax.set_xlim(1.0, 100.0)
-
-        # -------------------------
-        # PERF：每組都畫 sigmoid 平滑曲線 + 原始點(不含0.001那顆)
-        # -------------------------
-        xmax = ax_perf.get_xlim()[1]
-        x_fit = np.logspace(np.log10(1.0), np.log10(xmax), 250)
-
-        for g in group_results:
-            y = np.array(g['perf'], float)
-
-            # fit in log10-space, but can include the 0->0.001 point for shape
-            A, B, alpha, beta = _fit_psychometric_logistic_log10(x_safe, y)
-            y_fit = _psychometric_curve(x_fit, A, B, alpha, beta)
-
-            # 平滑曲線
-            ax_perf.plot(x_fit, y_fit, '-', lw=2, color=g['color'], label=g['label'])
-            # 原始點：只畫 3.2 之後（排除 0->0.001 那顆）
-            ax_perf.plot(x_safe[1:], y[1:], 'o', color=g['color'])
-
-        ax_perf.set_ylabel('Performance')
-        ax_perf.set_ylim(0.45, 1.05)
-        ax_perf.grid(True, ls='--', alpha=.3)
-        ax_perf.legend(frameon=False, fontsize=8, ncol=1)
-
-        # -------------------------
-        # RT：維持你原本畫法
-        # -------------------------
-        for g in group_results:
-            ax_rt.plot(x_safe, g['rt_mean'], '--', color=g['color'])
-            ax_rt.errorbar(
-                x_safe[1:], np.array(g['rt_mean'])[1:],
-                yerr=np.array(g['rt_std'])[1:],
-                fmt='s', capsize=4, color=g['color']
-            )
-
-        ax_rt.set_ylabel('Reaction Time (ms)')
-        ax_rt.set_xlabel('Evidence Strength (%)', labelpad=12)
-        ax_rt.tick_params(axis='x', pad=8)
-        ax_rt.grid(True, ls='--', alpha=.3)
-
-        tick_vals = [1.0, 3.2, 6.4, 12.8, 25.6, 51.2, 100.0]
-        ax_rt.set_xticks(tick_vals)
-        ax_rt.set_xticklabels([f"{t:g}" for t in tick_vals])
-
-        fig.tight_layout(pad=1.2)
-        fig.subplots_adjust(bottom=0.14)
+        fig, _, _ = plot_behavioral_summary_on_figure(needed_strength, group_results)
 
         dlg = PlotDialog(self)
         dlg.plot_widget.canvas.figure = fig
-        dlg.setWindowTitle("Performance / RT comparison")
+        dlg.setWindowTitle(_el_window_title("Performance / RT comparison"))
         dlg.exec_()
 
 ###################################################
@@ -675,7 +651,7 @@ class TopDownDialog(QDialog):
 
     def __init__(self, parent=None):
         super().__init__(parent)
-        self.setWindowTitle("Window1 - Top-Down Parameters")
+        self.setWindowTitle(_el_window_title("Window1 - Top-Down Parameters"))
         self.resize(400, 200)
         self.init_ui()
 
@@ -743,7 +719,7 @@ class ParamDialog(QDialog):
 
     def __init__(self, parent=None):
         super().__init__(parent)
-        self.setWindowTitle("Window2 - Other Parameters")
+        self.setWindowTitle(_el_window_title("Window2 - Other Parameters"))
         self.resize(600, 300)
         self.init_ui()
 
@@ -880,7 +856,7 @@ class ExecDialog(QDialog):
     def __init__(self, parent=None, mode='c'):
         super().__init__(parent)
         self.mode = mode
-        self.setWindowTitle("Window3 - Execution")
+        self.setWindowTitle(_el_window_title("Window3 - Execution"))
         self.resize(800, 600)
 
         self.params = None
@@ -1002,14 +978,6 @@ class ExecDialog(QDialog):
         merged_result_list = {}
         offset = 0
 
-        gEE = self.params.get('gamma_ee', 0.0)
-        gEI = self.params.get('gamma_ei', 0.0)
-        gIE = self.params.get('gamma_ie', 0.0)
-        gII = self.params.get('gamma_ii', 0.0)
-        title_text = (fr'$\gamma_{{EE}}={gEE}, \gamma_{{EI}}={gEI}, '
-                      fr'\gamma_{{IE}}={gIE}, \gamma_{{II}}={gII}, '
-                      fr'strength={strength_val}$')
-
         for i in range(self.num_trial):
             self.label_info.setText(f"Energy: trial {i+1}/{self.num_trial}")
             QApplication.processEvents()
@@ -1027,14 +995,14 @@ class ExecDialog(QDialog):
         self.label_info.setText("Done. Plotting …")
         QApplication.processEvents()
 
-        plotdlg = PlotDialog(self)
-        plotdlg.draw_energy_landscape(
-            result_dict=merged_result_list,
-            time_window=[],
-            plot_full_scale=True,
-            EXC=True,
-            lim=40,
-            title_text=title_text)
+        plot_metadata = dict(self.params, BG_len=self.BG_len,
+            trial_len=self.trial_len, threshold=self.threshold,
+            evidence_strength=strength_val, input_amp=self.input_amp,
+            top_down=self.top_down, S=self.S, R=self.R)
+        plotdlg = EnergyBoundaryDialog(self,
+            sources=[(merged_result_list, None, None, plot_metadata)],
+            time_window=[], plot_full_scale=True, EXC=True, lim=40,
+            title="Energy landscape (full scale)")
         plotdlg.exec_()
 
         if QMessageBox.question(
@@ -1045,7 +1013,7 @@ class ExecDialog(QDialog):
             if tw_dlg.exec_() == QDialog.Accepted and tw_dlg.time_window:
                 dlg_tw = EnergyBoundaryDialog(
                     self,
-                    sources=[(merged_result_list, None, None)],
+                    sources=[(merged_result_list, None, None, plot_metadata)],
                     time_window=tw_dlg.time_window,
                     plot_full_scale=False, EXC=True, lim=40,
                     title="Energy landscape (time-window)"
@@ -1082,6 +1050,7 @@ class ExecDialog(QDialog):
                 "top_down": self.top_down
             }
 
+            metadata.update(protocol_metadata(self.params, 'gui_EL_live'))
             filename_base = f"EE{gamma_ee}_EI{gamma_ei}_IE{gamma_ie}_II{gamma_ii}"
 
             if self.top_down:
@@ -1115,7 +1084,7 @@ class ExecDialog(QDialog):
         self.label_info.setText("Running new trials for performance/RT ...")
         QApplication.processEvents()
 
-        performance_array, rt_mean_array, rt_std_array = [], [], []
+        performance_array, rt_mean_array, rt_std_array, summaries = [], [], [], []
         self.result_dict = {}
 
         total_trials = len(self.evidence_strength_list) * self.num_trial
@@ -1146,10 +1115,14 @@ class ExecDialog(QDialog):
                 time.sleep(0.01)
 
             self.result_dict[f"strength{strength}"] = evidence_strength_result_dict
-            total_dec = ER_count + EL_count
-            performance_array.append(0 if total_dec == 0 else ER_count / total_dec)
-            rt_mean_array.append(float(np.mean(ER_RT_list)) if ER_RT_list else 0.0)
-            rt_std_array.append(float(np.std (ER_RT_list)) if ER_RT_list else 0.0)
+            summary = calculate_behavior_summary(evidence_strength_result_dict,
+                BG_len=self.BG_len, trial_len=self.trial_len, strength=strength)
+            summaries.append(summary)
+            perf, rt_mean, rt_std = (summary[key] for key in
+                ['p_right_given_decision', 'mean_decision_ms', 'std_decision_ms'])
+            performance_array.append(np.nan if perf is None else perf)
+            rt_mean_array.append(np.nan if rt_mean is None else rt_mean)
+            rt_std_array.append(np.nan if rt_std is None else rt_std)
 
         self.label_info.setText("Finished. Plotting summary …")
         QApplication.processEvents()
@@ -1158,9 +1131,9 @@ class ExecDialog(QDialog):
         dlg.draw_perf_rt(
             self.evidence_strength_list, performance_array,
             rt_mean_array, rt_std_array,
-            title_text=self.label_title.text()
+            title_text=self.label_title.text(), summaries=summaries
         )
-        dlg.setWindowTitle("Performance / RT")
+        dlg.setWindowTitle(_el_window_title("Performance / RT"))
         dlg.exec_()
 
         self.label_info.setText("Plot done.")
@@ -1196,6 +1169,7 @@ class ExecDialog(QDialog):
                     "top_down": self.top_down
                 }
 
+                metadata.update(protocol_metadata(self.params, 'gui_EL_live'))
                 filename_base = f"EE{gamma_ee}_EI{gamma_ei}_IE{gamma_ie}_II{gamma_ii}"
 
                 if self.top_down:
@@ -1231,7 +1205,7 @@ class ExecDialog(QDialog):
     def run_single_trial_live(self, str_val: float, trial_idx: int):
         """
         Run BG → Stimulus → Post phases, 
-        compute decision flags/RTs with 30-ms smoothing + overlap rule, 
+        compute decision flags/RTs with 10-ms smoothing + overlap rule,
         return trial_data (or None if no decision).
         """
         self.net.restore('default')
@@ -1244,9 +1218,38 @@ class ExecDialog(QDialog):
 
         ax = self.plot_widget.get_figure().gca()
         ax.clear()
-        ax.set_ylim(0, 100)
-        ax.set_xlabel('Time (ms)')
-        ax.set_ylabel('Firing Rate (Hz)')
+        self.plot_widget.get_figure().set_layout_engine('tight', pad=1.1)
+        self.trial_events = dict(trial_start_ms=float(self.net.t/ms),
+            stimulus_on_ms=None, stimulus_off_ms=None,
+            accepted_decision_ms=None, accepted_crossings_ms={})
+
+        def draw_activity(title, t, rateEL, rateER, show_threshold=False):
+            """Redraw recorded activity/events without changing trial execution."""
+            ax.cla()
+            ax.plot(t, rateEL, 'b-', label='E_L')
+            ax.plot(t, rateER, 'r-', label='E_R')
+            if show_threshold:
+                line = ax.axhline(threshold, color='g', linestyle='--',
+                                  label=f'Decision threshold: {threshold:g} Hz')
+                line.set_gid('decision-threshold')
+            end_ms = float(self.net.t/ms)
+            events = self.trial_events
+            if events['stimulus_on_ms'] is None and end_ms > events['trial_start_ms']:
+                patch = ax.axvspan(events['trial_start_ms'], end_ms,
+                                   color='.6', alpha=.10, zorder=-2)
+                patch.set_gid('phase-background')
+            annotate_trial_events(ax, stimulus_on_ms=events['stimulus_on_ms'],
+                stimulus_off_ms=events['stimulus_off_ms'],
+                accepted_decision_ms=events['accepted_decision_ms'],
+                accepted_crossings_ms=events['accepted_crossings_ms'],
+                end_ms=end_ms, trial_start_ms=events['trial_start_ms'], label_events=True)
+            ax.set(xlabel='Time (ms)', ylabel='Firing Rate (Hz)', ylim=(0,100),
+                   xlim=(events['trial_start_ms'],max(end_ms,events['trial_start_ms']+1.)),
+                   title=title)
+            ax.legend(loc='upper left', fontsize=8, ncol=2)
+            ax.grid(True)
+            self.plot_widget.draw()
+            QApplication.processEvents()
 
         #######################
         # 1. BACKGROUND PHASE
@@ -1266,14 +1269,7 @@ class ExecDialog(QDialog):
                 rateEL = rateEL[:len(t)]
                 rateER = rateER[:len(t)]
 
-            ax.cla()
-            ax.plot(t, rateEL, 'b-', label='E_L')
-            ax.plot(t, rateER, 'r-', label='E_R')
-            ax.set_ylim(0, 100)
-            ax.set_title(f'BG {int(elapsed/ms)}/{self.BG_len} ms')
-            ax.legend(); ax.grid(True)
-            self.plot_widget.draw()
-            QApplication.processEvents()
+            draw_activity(f'BG {int(elapsed/ms)}/{self.BG_len} ms', t, rateEL, rateER)
 
         #######################
         # 2. STIMULUS PHASE
@@ -1283,9 +1279,12 @@ class ExecDialog(QDialog):
         decision_made = False
 
         amp = self.input_amp
-        self.neuron_groups['E_L'].I = amp * (1 - str_val/100)
-        self.neuron_groups['E_R'].I = amp * (1 + str_val/100)
+        input_right, input_left = stimulus_amplitudes(amp, str_val)
+        self.neuron_groups['E_L'].I = input_left
+        self.neuron_groups['E_R'].I = input_right
+        self.trial_events['stimulus_on_ms'] = float(self.net.t/ms)
 
+        accepted = dict(choice=0, time_absolute_ms=None)
         while elapsed < max_dur and not decision_made:
             step = min(chunk, max_dur - elapsed)
             self.net.run(step); elapsed += step
@@ -1298,23 +1297,21 @@ class ExecDialog(QDialog):
             elif len(rateEL) > len(t):
                 rateEL = rateEL[:len(t)]
                 rateER = rateER[:len(t)]
-            ax.cla()
-            ax.plot(t, rateEL, 'b-', label='E_L')
-            ax.plot(t, rateER, 'r-', label='E_R')
-            ax.axhline(y=threshold, color='g', linestyle='--', label='thr')
-            ax.set_ylim(0, 100)
-            ax.set_title(f'Stimulus {int(elapsed/ms)}/{self.trial_len} ms')
-            ax.legend(); ax.grid(True)
-            self.plot_widget.draw()
-            QApplication.processEvents()
+            draw_activity(f'Stimulus {int(elapsed/ms)}/{self.trial_len} ms',
+                          t, rateEL, rateER, show_threshold=True)
 
-            high_EL = np.where(rateEL >= threshold)[0]
-            high_ER = np.where(rateER >= threshold)[0]
-
-            if len(high_EL) >= 200 or len(high_ER) >= 200:
+            accepted = detect_decision(t, rateER, rateEL, threshold, self.BG_len)
+            if accepted['choice']:
                 decision_made = True
+                self.trial_events['accepted_decision_ms'] = float(self.net.t/ms)
+                side = 'E_R' if accepted['choice'] == 1 else 'E_L'
+                self.trial_events['accepted_crossings_ms'] = {
+                    side: float(accepted['time_absolute_ms'])}
                 self.neuron_groups['E_L'].I = 0
                 self.neuron_groups['E_R'].I = 0
+                self.trial_events['stimulus_off_ms'] = float(self.net.t/ms)
+                draw_activity(f'Stimulus {int(elapsed/ms)}/{self.trial_len} ms',
+                              t, rateEL, rateER, show_threshold=True)
 
         #######################
         # 3. POST-DECISION STABILISATION
@@ -1330,50 +1327,21 @@ class ExecDialog(QDialog):
                 rateER = self.monitors['rate_ER'].smooth_rate(width=10*ms)/Hz
                 t      = self.monitors['rate_EL'].t / ms
 
-                ax.cla()
-                ax.plot(t, rateEL, 'b-', label='E_L')
-                ax.plot(t, rateER, 'r-', label='E_R')
-                ax.axhline(y=threshold, color='g', linestyle='--')
-                ax.set_ylim(0, 100)
-                ax.set_title(f'Post-decision {int(passed/ms)}/500 ms')
-                ax.legend(); ax.grid(True)
-                self.plot_widget.draw()
-                QApplication.processEvents()
+                draw_activity(f'Post-decision {int(passed/ms)}/500 ms',
+                              t, rateEL, rateER, show_threshold=True)
 
         #######################
         # 4. DECISION ANALYSIS
         #######################
-        rate30_EL = self.monitors['rate_EL'].smooth_rate(width=30*ms)/Hz
-        rate30_ER = self.monitors['rate_ER'].smooth_rate(width=30*ms)/Hz
-
-        idx_high_EL = np.where(rate30_EL >= threshold)[0]
-        idx_high_ER = np.where(rate30_ER >= threshold)[0]
-        idx_low_EL  = np.where(rate30_EL >= lowthreshold)[0]
-        idx_low_ER  = np.where(rate30_ER >= lowthreshold)[0]
-
-        ER_flag = EL_flag = 0
-        ER_RT = EL_RT = None
-        NO_decision = NO_decision_2 = 0
-
-        if len(idx_high_EL) == 0 and len(idx_high_ER) == 0:
-            NO_decision = 1
-        elif len(idx_high_EL) > 0 and len(idx_high_ER) > 0:
-            NO_decision_2 = 1  
-        elif len(idx_high_EL) > 0:
-            overlap = set(idx_high_EL).intersection(idx_low_ER)
-            if len(idx_low_ER)==0 or len(overlap)/len(idx_high_EL) < 0.3:
-                EL_flag = 1
-                EL_RT   = idx_high_EL[0]/10.0
-            else:
-                NO_decision = 1
-        elif len(idx_high_ER) > 0:
-            overlap = set(idx_high_ER).intersection(idx_low_EL)
-            if len(idx_low_EL)==0 or len(overlap)/len(idx_high_ER) < 0.3:
-                ER_flag = 1
-                ER_RT   = idx_high_ER[0]/10.0
-            else:
-                NO_decision = 1
-            
+        # Freeze the accepted ONLINE call; post-decision samples cannot alter it.
+        rate30_EL = self.monitors['rate_EL'].smooth_rate(width=10*ms)/Hz
+        rate30_ER = self.monitors['rate_ER'].smooth_rate(width=10*ms)/Hz
+        ER_flag = int(accepted['choice'] == 1)
+        EL_flag = int(accepted['choice'] == -1)
+        ER_RT = accepted['time_absolute_ms'] if ER_flag else None
+        EL_RT = accepted['time_absolute_ms'] if EL_flag else None
+        NO_decision = int(not decision_made)
+        NO_decision_2 = 0
 
         #######################
         # 5. merge trial_data（DataGeneration has similar structure）
@@ -1384,8 +1352,8 @@ class ExecDialog(QDialog):
             list(self.monitors['rate_EL'].t/ms),
             list(diff_arr),
             list(rate30_ER), list(rate30_EL),
-            list(self.monitors['rate_IL'].smooth_rate(width=20*ms)/Hz),
-            list(self.monitors['rate_IR'].smooth_rate(width=20*ms)/Hz)
+            list(self.monitors['rate_IL'].smooth_rate(width=30*ms)/Hz),
+            list(self.monitors['rate_IR'].smooth_rate(width=30*ms)/Hz)
         ]
         if NO_decision or NO_decision_2:
             trial_data = None
@@ -1399,7 +1367,7 @@ class MainWindow(QMainWindow):
     """Entry point; chains the three dialogs to run or plot."""
     def __init__(self):
         super().__init__()
-        self.setWindowTitle("MainWindow")
+        self.setWindowTitle(_el_window_title("MainWindow"))
         self.resize(300, 100)
 
         btn_start = QPushButton("Start")
@@ -1446,11 +1414,12 @@ class MainWindow(QMainWindow):
 
 class EnergyBoundaryDialog(QDialog):
     """
-    Show energy landscape with a Boundary (B) control.
-    sources: list of tuples (merged_dict, label, color)
+    Show energy landscapes with explicit estimator settings.
+    sources: list of (merged_dict, label, color, metadata) tuples.
     """
     def __init__(self, parent, sources, time_window, plot_full_scale,
-                 EXC=True, lim=40, title="Energy landscape"):
+                 EXC=True, lim=40, title="Energy landscape", alignment='absolute',
+                 bin_width=.1, min_trials=10, delta_ms=20., stop_at_decision=True):
         super().__init__(parent)
         self.sources = sources
         self.time_window = time_window
@@ -1458,7 +1427,7 @@ class EnergyBoundaryDialog(QDialog):
         self.EXC = EXC
         self.lim = lim
 
-        self.setWindowTitle(title)
+        self.setWindowTitle(_el_window_title(title))
         self.resize(900, 650)
 
         v = QVBoxLayout(self)
@@ -1468,17 +1437,49 @@ class EnergyBoundaryDialog(QDialog):
 
         # controls
         row = QHBoxLayout()
-        row.addWidget(QLabel("Boundary value B (integrate from x = -B):"))
+        row.addWidget(QLabel("State bound B (U(0)=0):"))
         self.spinB = QDoubleSpinBox()
         self.spinB.setDecimals(1)
         self.spinB.setRange(0.0, float(lim))  # B ∈ [0, lim]
-        self.spinB.setValue(0.0)
+        self.spinB.setValue(float(lim))
         row.addWidget(self.spinB)
         self.btn = QPushButton("Regenerate")
         self.btn.clicked.connect(self.redraw)
         row.addWidget(self.btn)
         row.addStretch(1)
         v.addLayout(row)
+
+        settings = QFormLayout()
+        self.alignment_combo = QComboBox()
+        for text, value in [('Absolute', 'absolute'), ('Stimulus', 'stimulus'),
+                            ('Decision', 'decision')]:
+            self.alignment_combo.addItem(text, value)
+        self.alignment_combo.setCurrentIndex(self.alignment_combo.findData(alignment))
+        self.alignment_combo.setToolTip('Window start/end relative to simulation start, stimulus onset, or decision. Full scale starts at stimulus onset.')
+        settings.addRow('Time-window origin:', self.alignment_combo)
+        self.bin_width_spin = QDoubleSpinBox()
+        self.bin_width_spin.setDecimals(2)
+        self.bin_width_spin.setRange(.01, float(lim))
+        self.bin_width_spin.setSingleStep(.1)
+        self.bin_width_spin.setValue(bin_width)
+        settings.addRow('State bin width (Hz):', self.bin_width_spin)
+        self.min_trials_spin = QSpinBox()
+        self.min_trials_spin.setRange(1, 1000000)
+        self.min_trials_spin.setValue(min_trials)
+        settings.addRow('Minimum distinct trials per bin:', self.min_trials_spin)
+        self.lag_spin = QDoubleSpinBox()
+        self.lag_spin.setDecimals(1)
+        self.lag_spin.setRange(.1, 1000.)
+        self.lag_spin.setValue(delta_ms)
+        settings.addRow('Drift lag (ms):', self.lag_spin)
+        self.pre_decision_check = QCheckBox('Pre-decision pairs only')
+        self.pre_decision_check.setChecked(stop_at_decision)
+        self.pre_decision_check.setToolTip('Both samples in each drift pair must precede the recorded decision time.')
+        settings.addRow(self.pre_decision_check)
+        v.addLayout(settings)
+        self.status_label = QLabel()
+        self.status_label.setWordWrap(True)
+        v.addWidget(self.status_label)
 
         self.redraw()
 
@@ -1487,18 +1488,35 @@ class EnergyBoundaryDialog(QDialog):
         B = self.spinB.value()
         fig = self.plot_widget.get_figure()
         fig.clear()
+        # Recompute margins on every canvas draw, including Qt resizes.
+        fig.set_layout_engine('tight', pad=1.1)
         ax = fig.add_subplot(111)
-
-        for idx, (merged, label, color) in enumerate(self.sources):
-            plot_energy_landscapes_on_figure(
-                Result_list=merged, fig=fig, ax=ax,
-                time_window=self.time_window,
-                plot_full_scale=self.plot_full_scale,
-                EXC=self.EXC, lim=self.lim,
-                color=color, label=label, reset_ax=(idx == 0),
-                boundary_value=(None if B <= 0 else float(B))
-            )
-        ax.set_title(self.windowTitle())
+        self.status_label.clear()
+        try:
+            for idx, source in enumerate(self.sources):
+                merged, label, color = source[:3]
+                metadata = source[3] if len(source) > 3 else None
+                plot_energy_landscapes_on_figure(
+                    Result_list=merged, fig=fig, ax=ax,
+                    time_window=self.time_window,
+                    plot_full_scale=self.plot_full_scale,
+                    EXC=self.EXC, lim=self.lim,
+                    color=color, label=label, reset_ax=(idx == 0),
+                    boundary_value=(None if B <= 0 else float(B)), metadata=metadata,
+                    alignment=self.alignment_combo.currentData(),
+                    bin_width=self.bin_width_spin.value(),
+                    min_trials=self.min_trials_spin.value(), delta_ms=self.lag_spin.value(),
+                    stop_at_decision=self.pre_decision_check.isChecked()
+                )
+        except ValueError as exc:
+            ax.clear()
+            self.status_label.setText(str(exc))
+        else:
+            if not ax.lines:
+                self.status_label.setText('No supported landscape for these settings. Check time-window origin and distinct-trial support.')
+        condition = (_energy_condition_title(self.sources[0][3])
+                     if len(self.sources) == 1 and len(self.sources[0]) > 3 else '')
+        ax.set_title(self.windowTitle() + ('\n'+condition if condition else ''), fontsize=10)
         self.plot_widget.draw()
 
 if __name__ == "__main__":

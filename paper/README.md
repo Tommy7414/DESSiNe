@@ -1,61 +1,25 @@
 # DESSiNe manuscript
 
-The software manuscript lives alongside the code so a commit can record matching
-versions of the software, figures, and paper. Edit the files in this directory;
-the original copy in `Downloads/Latex_Template` is retained separately.
-
-## Files
-
-- `main.tex`: default build target, retaining the imported filename.
-- `main_copy_1213.tex`: alternate draft, preserved for comparison. Its filename
-  alone does not establish which draft is the authoritative version.
-- `dessine_refs.bib`: bibliography shared by the drafts.
-- `jors.cls` and `jors_harvard.bst`: supplied journal class and bibliography style.
-  `main.tex` uses the `vancouver` bibliography style from TeX Live/MacTeX.
-- `figures/`: all 11 imported PNG figures, found through `\graphicspath` in both
-  drafts.
-- `jors_template.tex` and `jors_template.pdf`: supplied journal template reference
-  files.
-
-The import changes only the figure search path in the two drafts; it does not
-revise manuscript content or merge the drafts.
+The revised author manuscript is `main.tex`; `main.pdf` is the compiled review copy. The original `jors_template.tex`/PDF and alternate `main_copy_1213.tex` remain separate reference files. The author manuscript was used as the revision base and backed up before integration.
 
 ## Build
 
-Use TeX Live/MacTeX with `latexmk`, pdfLaTeX, and BibTeX. From the repository root:
+With TeX Live/MacTeX, pdfLaTeX, BibTeX and latexmk, run from the repository root:
 
 ```bash
 cd paper
 latexmk -norc -pdf -interaction=nonstopmode -halt-on-error -outdir=build main.tex
 ```
 
-The output is `paper/build/main.pdf` relative to the repository root. Generated
-files are ignored by Git; source figures, including any future PDF figures,
-remain eligible for version control. This command builds `main.tex`; the
-alternate draft is retained independently.
+The generated file is `paper/build/main.pdf`. The supplied class, bibliography and local `vancouver.bst` support the build. The final installed1.2.4 source compiled to26pages with11figures; no undefined references or overfull boxes remained. The earlier moving-caption failure was corrected in this revision. Class/font and bibliography metadata warnings are recorded separately; missing metadata was not invented.
 
-### Import validation
+## Adopted figures and data
 
-On 2026-11-30 with TeX Live 2023, `main.tex` stopped at the `\path` commands in
-the `demo_workflow` caption with `\url used in a moving argument`. The unchanged
-Downloads original reproduced the same error when its parent figure directory
-was added to `TEXINPUTS`. The import preserves these caption commands, so the
-build is not yet successful in that environment.
+- `figures/`: exact eleven PNG assets supplied by the author under Desktop/plot, without raster editing.
+- `figure_data_manifest.json`: exact source cohorts/files/hashes, analysis settings and known historical metadata gaps.
+- `captions.json`: adopted LaTeX captions.
+- `data/`: small scalar tables and saved arrays supporting Figures 7–11; `provenance/` retains the earlier generation records.
+- `../examples/publication_figures.py`: quick replot of supplied estimates, with optional checksum-verified raw-PKL reanalysis.
+- `../docs/figure_audit.md`: adopted versus historical figure scope. Figure 9 uses B40 absolute windows; Figure 10 uses 0.4-Hz bins.
 
-All 18 source files were checked against the original: only the added
-`\graphicspath{{figures/}}` line differs in each draft. All 11 figure references
-in each draft resolve to files in `figures/`.
-
-## Record changes
-
-From the repository root, review and commit manuscript changes:
-
-```bash
-git add paper/
-git diff --cached --stat
-git commit -m "docs: revise manuscript"
-```
-
-When software and manuscript changes belong together, include their specific
-paths in the same commit. Mark submission milestones with Git tags to preserve
-the corresponding software and manuscript version.
+Quality Control and Example Usage are distinct sections. The paper reports partial descriptive agreement and numerical sensitivity; it does not claim whole-network timestep convergence, calibrated BSI behavior, or full quantitative replication of the cited models. See `../docs/reviewer_revision_summary.md`, `../VALIDATION.md` and `../docs/final_verification.json` for the current evidence and remaining limitations.

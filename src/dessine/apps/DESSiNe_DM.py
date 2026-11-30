@@ -5,7 +5,7 @@ import numpy as np
 from brian2 import *
 from PyQt5.QtWidgets import (
     QWidget, QVBoxLayout, QDialog, QFormLayout, QSpinBox, QDoubleSpinBox,
-    QPushButton, QMainWindow, QApplication, QLabel, QCheckBox
+    QPushButton, QMainWindow, QApplication, QLabel, QCheckBox, QScrollArea
 )
 from PyQt5.QtCore import Qt
 from matplotlib.backends.backend_qt5agg import FigureCanvasQTAgg as FigureCanvas
@@ -13,7 +13,9 @@ from matplotlib.figure import Figure
 
 # The function we design
 from dessine.core.network_set import build_network
-from dessine.core.plot_func import plot_data
+from dessine import __version__
+from dessine.core.plot_func import plot_data, annotate_trial_events
+from dessine.core.validation_analysis import stimulus_amplitudes
 
 # ==== MatplotlibWidget ====
 class MatplotlibWidget(QWidget):
@@ -58,8 +60,11 @@ class RunningTrialDialog(QDialog):
         self.params = params
 
         # GUI configuration
-        self.setWindowTitle("Running Trial")
-        self.setMinimumSize(1000, 800)
+        self.setWindowTitle(f"Running Trial - DESSiNe v{__version__}")
+        screen = QApplication.primaryScreen()
+        available = screen.availableGeometry() if screen is not None else None
+        self.setMinimumSize(min(1000, available.width()) if available else 1000,
+                            min(800, available.height()) if available else 800)
 
         # Default parameter values
         self.bg_len_val = 400  # Background phase duration (ms)
@@ -67,6 +72,9 @@ class RunningTrialDialog(QDialog):
         self.sensory_input_val = 0.00156  # Sensory input strength
         self.evidence_strength_val = 0.0  # Input evidence_strength level
         self.threshold_val = 60  # Decision threshold (Hz)
+        self.trial_events = {}
+        self._trial_running = False
+        self._trial_needs_reset = False
 
         # Create form layout for input fields
         form_layout = QFormLayout()
@@ -106,24 +114,74 @@ class RunningTrialDialog(QDialog):
         self.reset_button.clicked.connect(self.reset_network)
         
         self.plot_widget = MatplotlibWidget(self)
+        # Keep the nine-panel canvas readable, while allowing its footer and
+        # every panel to be reached on displays shorter than form + canvas.
+        self.plot_scroll = QScrollArea(self)
+        self.plot_scroll.setWidgetResizable(True)
+        self.plot_scroll.setWidget(self.plot_widget)
 
         layout_v = QVBoxLayout()
         layout_v.addLayout(form_layout)
         layout_v.addWidget(self.run_button)
         layout_v.addWidget(self.reset_button)
-        layout_v.addWidget(self.plot_widget)
+        layout_v.addWidget(self.plot_scroll)
         self.setLayout(layout_v)
 
     def reset_network(self):
         """
         Restore the network to its default stored state and clear the plot.
         """
+        if self._trial_running:
+            return
         self.net.restore('default')
+        self.trial_events = {}
         self.plot_widget.canvas.figure.clear()
         self.plot_widget.canvas.draw()
+        self._trial_needs_reset = False
+        self.run_button.setEnabled(True)
+        self.run_button.setToolTip('')
         print("Network is restored to default.")
 
+    def _draw_live_rates(self, ax, times, rate_EL, rate_ER, title, threshold=None):
+        """Restore units and recorded events after each live axes clear."""
+        ax.cla()
+        ax.plot(times, rate_EL, 'b-', label='E_L')
+        ax.plot(times, rate_ER, 'r-', label='E_R')
+        if threshold is not None:
+            ax.axhline(threshold, color='g', linestyle='--', label='Threshold')
+        ax.set_ylim(0, max(100., float(threshold or 0.)*1.1))
+        ax.set_xlabel('Time from simulation start (ms)')
+        ax.set_ylabel('Population firing rate (Hz)')
+        annotate_trial_events(ax, stimulus_on_ms=self.trial_events['stimulus_on_ms'],
+            stimulus_off_ms=self.trial_events['stimulus_off_ms'],
+            accepted_decision_ms=self.trial_events['accepted_decision_ms'],
+            accepted_crossings_ms=self.trial_events['accepted_crossings_ms'],
+            end_ms=float(times[-1]) if len(times) else None,
+            trial_start_ms=self.trial_events['trial_start_ms'], label_events=True)
+        ax.legend(loc='upper left', fontsize=8, ncol=2)
+        ax.set_title(title)
+        ax.grid(True)
+        self.plot_widget.canvas.figure.tight_layout(pad=1.3)
+        self.plot_widget.canvas.draw()
+        QApplication.processEvents()
+
     def run_trial(self):
+        """Run once, then require the existing explicit Reset Network action."""
+        if self._trial_running or self._trial_needs_reset:
+            return
+        self._trial_running = True
+        self._trial_needs_reset = True
+        self.run_button.setEnabled(False)
+        self.reset_button.setEnabled(False)
+        try:
+            return self._run_trial_body()
+        finally:
+            self._trial_running = False
+            self.run_button.setEnabled(False)
+            self.run_button.setToolTip('Click Reset Network before starting another trial.')
+            self.reset_button.setEnabled(True)
+
+    def _run_trial_body(self):
         """
         Run the network simulation for the specified background and stimulus phases.
         """
@@ -135,6 +193,9 @@ class RunningTrialDialog(QDialog):
         threshold = self.threshold_input.value()
         lowthreshold = threshold / 2
         chunk = 10 * ms
+        self.trial_events = dict(trial_start_ms=float(self.net.t/ms),
+            stimulus_on_ms=None, stimulus_off_ms=None,
+            accepted_decision_ms=None, accepted_crossings_ms={})
 
         # Reset network states
         self.neuron_groups['E_L'].I = 0
@@ -169,22 +230,19 @@ class RunningTrialDialog(QDialog):
                 rate_EL = rate_EL[:len(times)]
                 rate_ER = rate_ER[:len(times)]
 
-            ax.cla()
-            ax.plot(times, rate_EL, 'b-', label='E_L')
-            ax.plot(times, rate_ER, 'r-', label='E_R')
-            ax.set_ylim(0, 100)
-            ax.legend()
-            ax.set_title(f"Background running... {int(time_elapsed/ms)} / {int(BG_len_val/ms)} ms")
-            ax.grid(True)
-            self.plot_widget.canvas.draw()
-            QApplication.processEvents()
+            self._draw_live_rates(ax, times, rate_EL, rate_ER,
+                f"Background running... {int(time_elapsed/ms)} / {int(BG_len_val/ms)} ms")
 
         # Stimulus phase
         time_elapsed = 0 * ms
         decision_made = False
+        stimulus_on_ms = float(self.net.t / ms)
+        stimulus_off_ms = None
+        self.trial_events['stimulus_on_ms'] = stimulus_on_ms
         
-        self.neuron_groups['E_L'].I = sensory_input_val * (1 - evidence_strength_val)
-        self.neuron_groups['E_R'].I = sensory_input_val * (1 + evidence_strength_val)
+        input_right, input_left = stimulus_amplitudes(sensory_input_val, evidence_strength_val)
+        self.neuron_groups['E_L'].I = input_left
+        self.neuron_groups['E_R'].I = input_right
 
         while time_elapsed < max_duration_val and not decision_made:
             remaining = max_duration_val - time_elapsed
@@ -203,16 +261,8 @@ class RunningTrialDialog(QDialog):
                 rate_EL = rate_EL[:len(times)]
                 rate_ER = rate_ER[:len(times)]
 
-            ax.cla()
-            ax.plot(times, rate_EL, 'b-', label='E_L')
-            ax.plot(times, rate_ER, 'r-', label='E_R')
-            ax.axhline(y=threshold, color='g', linestyle='--', label='Threshold')
-            ax.set_ylim(0, 100)
-            ax.legend()
-            ax.set_title(f"Stimulus running... {int(time_elapsed/ms)} / {int(max_duration_val/ms)} ms")
-            ax.grid(True)
-            self.plot_widget.canvas.draw()
-            QApplication.processEvents()
+            self._draw_live_rates(ax, times, rate_EL, rate_ER,
+                f"Stimulus running... {int(time_elapsed/ms)} / {int(max_duration_val/ms)} ms", threshold)
 
             # Check thresholds
             indices_high_EL = (rate_EL >= threshold).nonzero()[0]
@@ -220,6 +270,15 @@ class RunningTrialDialog(QDialog):
 
             if len(indices_high_EL) >= 200 or len(indices_high_ER) >= 200: # after decision, run for 20 ms to make sure the desicion is stable
                 decision_made = True
+                stimulus_off_ms = float(self.net.t / ms)
+                self.trial_events['accepted_decision_ms'] = stimulus_off_ms
+                self.trial_events['stimulus_off_ms'] = stimulus_off_ms
+                # Annotation-only capture of the existing stopping prefix. Do
+                # not replace it with the later 30-ms-smoothed DM readout.
+                if len(indices_high_EL) >= 200:
+                    self.trial_events['accepted_crossings_ms']['E_L'] = float(times[indices_high_EL[0]])
+                if len(indices_high_ER) >= 200:
+                    self.trial_events['accepted_crossings_ms']['E_R'] = float(times[indices_high_ER[0]])
                 print(f"Threshold reached at t (after sensory)= {time_elapsed/ms} ms")
                 self.neuron_groups['E_L'].I = 0
                 self.neuron_groups['E_R'].I = 0
@@ -242,16 +301,8 @@ class RunningTrialDialog(QDialog):
                         rate_EL = rate_EL[:len(times)]
                         rate_ER = rate_ER[:len(times)]
 
-                    ax.cla()
-                    ax.plot(times, rate_EL, 'b-', label='E_L')
-                    ax.plot(times, rate_ER, 'r-', label='E_R')
-                    ax.axhline(y=threshold, color='g', linestyle='--', label='Threshold')
-                    ax.set_ylim(0, 100)
-                    ax.legend()
-                    ax.set_title(f"Post-decision phase... {int(post_time/ms)} / 500 ms")
-                    ax.grid(True)
-                    self.plot_widget.canvas.draw()
-                    QApplication.processEvents()
+                    self._draw_live_rates(ax, times, rate_EL, rate_ER,
+                        f"Post-decision recording... {int(post_time/ms)} / 500 ms", threshold)
 
         if not decision_made:
             print(f"No decision by the end of max_duration = {max_duration_val}")
@@ -331,7 +382,13 @@ class RunningTrialDialog(QDialog):
             NO_decision=NO_decision,
             NO_decision_2_firing=NO_decision_2_firing,
             EL_RT=EL_RT,
-            ER_RT=ER_RT
+            ER_RT=ER_RT,
+            background_ms=stimulus_on_ms,
+            stimulus_off_ms=stimulus_off_ms,
+            accepted_decision_ms=self.trial_events['accepted_decision_ms'],
+            accepted_crossings_ms=self.trial_events['accepted_crossings_ms'],
+            decision_threshold_hz=threshold,
+            trial_start_ms=self.trial_events['trial_start_ms']
         )
 
 # ==== MainWindow ====
@@ -341,7 +398,7 @@ class MainWindow(QMainWindow):
     """
     def __init__(self):
         super().__init__()
-        self.setWindowTitle("Parameter Setting")
+        self.setWindowTitle(f"Parameter Setting - DESSiNe v{__version__}")
 
         # default parameters
         self.n_E_val = 60

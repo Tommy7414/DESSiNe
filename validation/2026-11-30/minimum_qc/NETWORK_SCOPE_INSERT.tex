@@ -1,0 +1,20 @@
+% Insert after the nominal BSI S/R definitions, and use "adapted mechanisms"
+% rather than asserting numerical identity with the published models.
+The parameters $S$ and $R$ are nominal implementation controls calculated
+using fixed reference rates. They are not calibrated physiological input
+strengths or excitation/inhibition current ratios: in the implemented control
+synapses, conductance enters both the presynaptic state increment and the
+postsynaptic current expression. Current balance also depends on receptor
+kinetics, voltage and the realized control-population activity. The control
+projections are feedforward, consistent with the type of arrangement considered
+in the published feedforward BSI work, but they do not implement the published
+feedback pathway. Behavioral equivalence of the present BSI implementation
+has not been established.
+
+The implemented neuronal state uses a dimensionless voltage representation.
+Its NMDA expression is not algebraically identical to the equation displayed
+in the cited Wang and Lo papers, and physical-unit equivalence is not claimed.
+The supplementary source audit distinguishes raw-value scaling from the
+placement of the magnesium-block constant. This implementation is therefore
+presented as an adapted configurable decision network, rather than a
+quantitatively validated reproduction of those complete models.

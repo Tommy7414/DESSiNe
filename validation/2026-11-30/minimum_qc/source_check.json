@@ -1,0 +1,10 @@
+{
+  "previous_test_exit": 0,
+  "previous_test_source_unchanged": true,
+  "previous_tests_match_current_source": true,
+  "primary_source_hashes": {
+    "src/dessine/core/network_set.py": "ec895ae7d093682751f8116efb89db329d3086ec354d3181cc32c1ff65f1efee",
+    "src/dessine/core/validation_analysis.py": "afb9c7e2cf33d0ccb1fa91decc393d3bc72db5bcc5b0afd092383b4cae790c81",
+    "src/dessine/validation/simulation.py": "06dc3804a37a15b9a1facb7b636d73d8cf8ecf76870d1b9236e82b1727145ff5"
+  }
+}

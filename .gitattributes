@@ -1,1 +1,8 @@
 data/*.pkl filter=lfs diff=lfs merge=lfs -text
+
+# Preserve checksum-bound generated CSV bytes and exact historical patch syntax.
+*.csv -text whitespace=cr-at-eol
+*.patch -whitespace
+
+# Generated/captured evidence preserves its original formatting and hashes.
+validation/** -whitespace

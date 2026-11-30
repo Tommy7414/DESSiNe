@@ -1,0 +1,211 @@
+{
+  "source_manifest_sha256": "df78f4f7c75b2abce11b3dd8770f428e307244c53febade487c9f48b64c53cdd",
+  "source_data_sha256": {
+    "window_750_950.csv": "9c976419576781c038eb86b163889ad9bb58007d21898c51a1da90440c50c3c0",
+    "behavior.csv": "70cc7b3e950e371fbf23e9ed0baec9f65c2a27328f98dc9cd7aa256ac374c4bb",
+    "window_650_850.csv": "ffe865f56fdc28901b810c9ff4b45d75a31284575442d607239fb67b1902980c",
+    "window_850_1050.npz": "80920b29c60920512298345f1727d46d4c04469edd4f58baa70cf3321b7b62e2",
+    "landscape_gamma1.25.csv": "f86cf1bbc0cefc0054a8431fdfeeb8dc396f8c1327dac9a9e442ba61c8ef0445",
+    "window_900_1100.csv": "2dcfb98e034638cd8a27e358b60b66c3e931db72f370ffa7dfb1a497565fddce",
+    "landscape_gamma0.0.csv": "a0ff3cdacc9c59d067f4f244ed41e958c826c77f686e0f47f434aadcbc58d989",
+    "window_800_1000.npz": "e86bf85bf5a4443510e844552658e3097074441655c2d7ab040221f0d024e5a0",
+    "decisions.csv": "bc9025590db5a38f3c6e966701e334fe8c2ce3713ff50fd5a0745f91697b9e77",
+    "window_700_900.csv": "2e876b3f0f180a968550d1bbcaa872568a47d50ededa3cca44bedabb73891702",
+    "landscape_gamma0.5.csv": "33b3eeb0eeda2668ba8e25aa87f8f95d781074dcda2b336db979c261f8f78baa",
+    "landscape_gamma0.0.npz": "9afc73332e92343effcbacd0a865d9447db1e1e921c5f01d9eb14b083741b0a8",
+    "window_900_1100.npz": "f1f42b7688696535e751b8d416005f63248f21a43c9577499d6313ea4098b90e",
+    "landscape_gamma0.5.npz": "5affbe90dba9e8909c71ef4b122c7ff0f73aa37f81b581e54d53a2375a31563e",
+    "window_700_900.npz": "2b7ac6fe03ab9bcbf85ff68e6f961e8a1576b862894d70557d5111bfbcd4bffa",
+    "window_800_1000.csv": "6435458537ccbc0aca47f7807d7c647c364e93322eb25febcdf8a2281a506809",
+    "window_650_850.npz": "f348b0b1a975b8bdc1c9376618204ee707bce4c27e237d8e19ea507ca28401e6",
+    "window_750_950.npz": "0250b20fac6d93d2af41165b0b23f249ce310ac208cb31a9d5f59d85cb89b896",
+    "landscape_gamma1.25.npz": "8308c4e52fead09dfc624591fdf56132ce784a4c7cb9938f2050e8fdcd414c9d",
+    "window_850_1050.csv": "6e84a982cb6ec529a06a8c1d65f7b52b6f858493099793cd4741d00f0ae222d7"
+  },
+  "fig3": {
+    "bound_hz": 15,
+    "zero_reference": "U(0)=0",
+    "data_changed": false,
+    "alignment": "absolute",
+    "stop_at_decision": true
+  },
+  "fig4": {
+    "bin_width_before": 0.1,
+    "bin_width_after": 0.4,
+    "posthoc_curve_smoothing": false,
+    "additional_trials": 0,
+    "cohorts": [
+      {
+        "gamma_ei": 0.0,
+        "gamma_ie": 0.0,
+        "requested": 550,
+        "recorded": 520,
+        "bin_width_hz": 0.4,
+        "nrmse_against_bin0p1_in_displayed_domain": 0.003193630007938474,
+        "central_drift_slopes": {
+          "2": -0.008214929894408626,
+          "5": -0.006782385157611765
+        },
+        "cache_files": [
+          "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-29/cache/17eff90d3e36_6f58603e6ed6.npz",
+          "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-29/cache/17eff90d3e36_08f8daa1c550.npz",
+          "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-29/cache/17eff90d3e36_c7490b2eb353.npz",
+          "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-29/cache/17eff90d3e36_7c44f8d0b643.npz",
+          "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-29/cache/17eff90d3e36_2352c245f30b.npz",
+          "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-29/cache/17eff90d3e36_630ebd287bbb.npz",
+          "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-29/cache/17eff90d3e36_3059c3361ed5.npz",
+          "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-29/cache/afeb82f0989a_4add1898e77d.npz",
+          "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-29/cache/afeb82f0989a_3f8b3c6ff721.npz"
+        ]
+      },
+      {
+        "gamma_ei": 0.5,
+        "gamma_ie": 0.5,
+        "requested": 200,
+        "recorded": 199,
+        "bin_width_hz": 0.4,
+        "nrmse_against_bin0p1_in_displayed_domain": 0.0009319909160346221,
+        "central_drift_slopes": {
+          "2": -0.016965252304580018,
+          "5": -0.008609160620796119
+        },
+        "cache_files": [
+          "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-29/cache/1a613270e1b9_a273f1e86a76.npz",
+          "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-29/cache/1a613270e1b9_67aa01a77d2d.npz"
+        ]
+      },
+      {
+        "gamma_ei": 1.25,
+        "gamma_ie": 1.25,
+        "requested": 700,
+        "recorded": 422,
+        "bin_width_hz": 0.4,
+        "nrmse_against_bin0p1_in_displayed_domain": 0.0007879859338254444,
+        "central_drift_slopes": {
+          "2": 0.0004936169869279282,
+          "5": 0.0010031110627963156
+        },
+        "cache_files": [
+          "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-29/cache/8797c4a7d9f2_fde67d76caf9.npz",
+          "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-29/cache/8797c4a7d9f2_8dd34a7cf57d.npz",
+          "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-29/cache/8797c4a7d9f2_6f5b8d5469e9.npz",
+          "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-29/cache/8797c4a7d9f2_db180e2a9d53.npz",
+          "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-29/cache/8797c4a7d9f2_2be3f950b65b.npz",
+          "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-29/cache/8797c4a7d9f2_469881f35ae7.npz",
+          "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-29/cache/8797c4a7d9f2_b6c2b23f980c.npz",
+          "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-29/cache/8797c4a7d9f2_3ddec2971f47.npz",
+          "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-29/cache/8797c4a7d9f2_90adcfecd697.npz"
+        ]
+      }
+    ]
+  },
+  "fig5": {
+    "data_changed": false,
+    "x_limits": [
+      0,
+      60
+    ],
+    "x_scale": "linear 0..3.2, log above 3.2",
+    "tables": 0,
+    "footer_notes": 0,
+    "plotted_values": [
+      {
+        "gamma": 0.0,
+        "evidence": [
+          0.0,
+          3.2,
+          6.4,
+          12.8,
+          25.6,
+          51.2
+        ],
+        "p_right": [
+          0.47692307692307695,
+          0.7368421052631579,
+          0.9217687074829932,
+          0.9966666666666667,
+          1.0,
+          1.0
+        ],
+        "mean_rt": [
+          592.2226923076923,
+          576.6325187969925,
+          531.2129251700682,
+          470.16233333333327,
+          367.89,
+          270.2246666666666
+        ],
+        "sd": [
+          88.53957146851572,
+          95.0375270896176,
+          91.2295797836305,
+          74.09179091655311,
+          44.225070190258975,
+          29.90452682937633
+        ]
+      },
+      {
+        "gamma": 1.25,
+        "evidence": [
+          0.0,
+          3.2,
+          6.4,
+          12.8,
+          25.6,
+          51.2
+        ],
+        "p_right": [
+          0.5023696682464455,
+          0.8451443569553806,
+          0.95625,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean_rt": [
+          1501.2322274881515,
+          1452.1341207349085,
+          1346.2599999999998,
+          1089.223711340206,
+          766.9040000000001,
+          495.37199999999996
+        ],
+        "sd": [
+          283.20421291459246,
+          280.64823283659854,
+          291.05675653555954,
+          265.9735161504665,
+          133.9435615623237,
+          62.86492516499165
+        ]
+      }
+    ]
+  },
+  "application_sources_changed": false,
+  "latex_files_changed": false,
+  "script_sha256": "3e4462590b6afc2ffb08b9744732beb3df4d950a93f6bec1faaf29681e8b189b",
+  "output_sha256": {
+    "Fig4_binwidth_comparison.pdf": "4674d5c8e2d6f19d9875149a5cc6c1744d4f68940bfeed0193ff0355e2f86661",
+    "Fig4_binwidth_comparison.png": "e081d9d80ea7539147d20546c9043330807d44f46288b906d2edffa463a78a34",
+    "Fig3_current_API_absolute.png": "6855c1489641fa5f1586f35b3b88972964dca9534394a05628ad44a52fc6be6a",
+    "Fig3_B40.pdf": "bdfdeb798e42809484652ee1670bac05b294fdab82807e2913c5c97ca190d862",
+    "Fig3_B40.png": "951814116cca729ec432cfecba03d84fef318320c20cc3466fade2435e398df7",
+    "Fig5_DESSiNe_EL.png": "1b3af9c5f44dfc516dcc137feb4acfd7e60399e86991c86dfffff3070b5036b9",
+    "Fig5_DESSiNe_EL.pdf": "09ab37835938a9daede66c60fa2f781c3fdbc758aaa8437295238774664eb97d",
+    "Fig4_DESSiNe_EL.pdf": "76e1829e2172e99ebf4c38401522284f510c4c11bcbebf174153e23c04f43c1c",
+    "Fig3_DESSiNe_EL.png": "29797b4d7d0372479343fc9de7f43072cc0cda138b0b782bd186a318a05071e6",
+    "Fig3_DESSiNe_EL.pdf": "bea4c37d57aa032c2332fa7d2ad75712d07119bff295eb8e9858dc8f66e1252d",
+    "Fig4_DESSiNe_EL.png": "88a1c3cc3e0d4eff73bfe9d92707d21921ac652f2995386dd99e3b2942d16202"
+  },
+  "data_sha256": {
+    "window_B40_850_1050.npz": "e9613235a11fd969ee451fce6da70a96b70de63fec27b87f8b34dd6b5a4c4e67",
+    "landscape_bin0.4_gamma0.5.npz": "514ecee4486b4ae95a97a749ba227320b3130b76f703c52f823c87d041913242",
+    "window_B40_800_1000.npz": "c6e479f48ae7fd3f0b5e12fa2ac96cd6b5f949d04e03010a59ce96f4155ee3bb",
+    "landscape_bin0.4_gamma0.0.npz": "5b990901863e57bd7f9d8b7078bcf9680b5ae2322f58d282f3fa9a262e5e2467",
+    "window_B40_900_1100.npz": "3e65293e0f834f384393e7a22e233b3f01ff6a00058e50671ae05d65c8aae762",
+    "window_B40_700_900.npz": "ab283fef0628631384e200f39ed2cbf03abe40358dd4f3f3885b2d19c06c12de",
+    "window_B40_750_950.npz": "830f6c7792a1f3a4a63771744ef5225d1879d1c9d6ca2bac366529c77a0007e2",
+    "window_B40_650_850.npz": "fb33ced91e76873ec26389bc0d71d1d156ff0ba2e89b6914a6547d84a236ee5f",
+    "landscape_bin0.4_gamma1.25.npz": "36e80da3e876158e96d0d988e5c9cf8fe98d774d1613e318184eea3dd4fbbd04"
+  }
+}

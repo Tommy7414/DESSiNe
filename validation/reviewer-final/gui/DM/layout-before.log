@@ -1,0 +1,29 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+________ test_running_dialog_keeps_entire_canvas_inside_visible_window _________
+
+app = <PyQt5.QtWidgets.QApplication object at 0x110ad12d0>
+
+    def test_running_dialog_keeps_entire_canvas_inside_visible_window(app):
+        # A valid Matplotlib bbox is insufficient if the form pushes the canvas
+        # beyond its parent dialog: the event legend then disappears on screen.
+        from PyQt5.QtCore import QPoint
+        dialog = dialog_for(RecordedNetwork(end_ms=550.))
+        try:
+            dialog.show()
+            app.processEvents()
+            canvas = dialog.plot_widget.canvas
+            bottom = canvas.mapTo(dialog, QPoint(0, canvas.height()))
+>           assert bottom.y() <= dialog.height()
+E           assert 859 <= 800
+E            +  where 859 = <built-in method y of QPoint object at 0x12341e2d0>()
+E            +    where <built-in method y of QPoint object at 0x12341e2d0> = PyQt5.QtCore.QPoint(20, 859).y
+E            +  and   800 = <built-in method height of RunningTrialDialog object at 0x110ad15a0>()
+E            +    where <built-in method height of RunningTrialDialog object at 0x110ad15a0> = <dessine.apps.DESSiNe_DM.RunningTrialDialog object at 0x110ad15a0>.height
+
+tests/test_dm_annotations.py:200: AssertionError
+----------------------------- Captured stderr call -----------------------------
+2026-11-30 23:38:38.388 Python[19512:3876525] XType: Using static font registry.
+=========================== short test summary info ============================
+FAILED tests/test_dm_annotations.py::test_running_dialog_keeps_entire_canvas_inside_visible_window
+1 failed, 5 deselected in 1.37s

@@ -1,0 +1,25 @@
+{
+  "status": "pass",
+  "simulation_rerun": false,
+  "input_monitor_sha256": "60162ba96b9d9a28387cf7b0ab93264e1cde0f0d034064053742074952a9e9f0",
+  "source_manifest_sha256": "b0774dc613adae03f945ecafd9fea14966681ee99e4a2857591522f919cee80e",
+  "render_script_sha256": "f96ce7d1ab2a3b465c54a43e72cdb0fe803717c155b3941997977e191bf99e8c",
+  "plot_source_sha256": "7bda0bdeca532718973606211f1171ddc17d3cd77a6a0033c23e615cd88e8f9f",
+  "rate_curves_equal_saved_arrays": true,
+  "figure_inches": [
+    13,
+    10.5
+  ],
+  "text_sizes_pt": {
+    "axis_label": 18,
+    "tick": 16,
+    "legend": 16,
+    "title": 20,
+    "phase_note": 16
+  },
+  "note": "Publication styling only. Short axis labels use the shared simulation-start time origin. Original export and all monitor arrays remain unchanged.",
+  "files": {
+    "figure7_publication.png": "49ec9b8580c0bf7b799eb38923915d7e3a0f7b2fe2d759779a7235f9aed3e0a2",
+    "figure7_publication.pdf": "6ece4993d73cd4e89272b6df12110476d4a4ee43fbac9ec5fa63606434d834a1"
+  }
+}

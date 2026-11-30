@@ -1,0 +1,20 @@
+{
+  "recorded_source_experiment_sha256": "d6f8ee84d18c7366e27244c9d95c04cd05388a7f15acdf4b08e725a1047c74d1",
+  "trials": 360,
+  "cohort": "held-out mapped-selective vs unselective; distinct from ARCH manuscript landscape cohorts",
+  "seeds_and_parameters": "confirmation_trials.csv",
+  "runtime_identity": {
+    "core/network_set.py": "ec895ae7d093682751f8116efb89db329d3086ec354d3181cc32c1ff65f1efee",
+    "core/validation_analysis.py": "afb9c7e2cf33d0ccb1fa91decc393d3bc72db5bcc5b0afd092383b4cae790c81",
+    "validation/simulation.py": "06dc3804a37a15b9a1facb7b636d73d8cf8ecf76870d1b9236e82b1727145ff5"
+  },
+  "full_raw_trajectories_included": false,
+  "scope": "Recorded trial scalars support behavioral recomputation. Raw360 trajectories are not redistributed here; their digests identify the preserved local archive. This is not new simulation or full landscape reanalysis.",
+  "files_sha256": {
+    "behavior_summary.csv": "b3e9e0465e1028957efc984478e950a64ab0605217ccb6385420296bd975f054",
+    "analysis.json": "990c23b81a45e67d8d2be235dc9cfbba8b9ab0634b6790339d3f12383fd55993",
+    "confirmation_trials.csv": "ebb60863c0e30a1b5d2e5be351a929c34c31ed5ad25973ea51372ee8b5a3b28d",
+    "timestep_trials.csv": "568fb23b45f10d1118d061a552aeea7a227fb99300bbb342cce146b3c35b2d74"
+  },
+  "fine_timestep_trial_scalars": 82
+}

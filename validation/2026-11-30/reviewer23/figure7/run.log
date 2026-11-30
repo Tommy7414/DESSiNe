@@ -1,0 +1,72 @@
+2026-11-30 04:08:01.376 Python[75270:2836470] XType: Using static font registry.
+{"params": {"n_E": 60, "n_I": 50, "n_NSE": 280, "gamma_ee": 1.2, "gamma_ei": 0.0, "gamma_ie": 0.0, "gamma_ii": 0.0, "S": 0.3, "R": 1.0, "top_down": false, "n_Ctr": 250}, "settings": {"BG_len_ms": 400, "max_stimulus_ms": 1000, "input_amp_model_units": 0.00156, "evidence_strength_percent": 51.2, "threshold_hz": 60, "dt_ms": 0.1}, "seed": 20261130}
+Threshold reached at t (after sensory)= 290.00000000000006 ms
+high EL: 0
+low EL: 0
+high ER: 3909
+low ER: 6927
+ER firing 676.3
+{
+  "kind": "new illustrative replacement, not recovered Figure 7 data",
+  "author_research_condition": false,
+  "n_trials": 1,
+  "seed": 20261130,
+  "params": {
+    "n_E": 60,
+    "n_I": 50,
+    "n_NSE": 280,
+    "gamma_ee": 1.2,
+    "gamma_ei": 0.0,
+    "gamma_ie": 0.0,
+    "gamma_ii": 0.0,
+    "S": 0.3,
+    "R": 1.0,
+    "top_down": false,
+    "n_Ctr": 250
+  },
+  "settings": {
+    "BG_len_ms": 400,
+    "max_stimulus_ms": 1000,
+    "input_amp_model_units": 0.00156,
+    "evidence_strength_percent": 51.2,
+    "threshold_hz": 60,
+    "dt_ms": 0.1
+  },
+  "events": {
+    "background_ms": 400.0,
+    "stimulus_off_ms": 690.0000000000002,
+    "EL_firing": false,
+    "ER_firing": true,
+    "NO_decision": false,
+    "NO_decision_2_firing": false,
+    "EL_RT": null,
+    "ER_RT": 676.3
+  },
+  "protocol": "existing DM run_trial: 10-ms chunks, >=200 above-threshold samples, 500-ms input-off continuation when triggered",
+  "classifier_note": "Final displayed call uses existing 30-ms smoothing and legacy index/10 crossing; no batch RT equivalence is claimed.",
+  "plotted_gaussian_sigma_ms": 10.0,
+  "membrane_unit": "dimensionless model units",
+  "completed_simulation_ms": 1190.0000000000005,
+  "last_recorded_ms": 1189.8999999999999,
+  "source_sha256": {
+    "src/dessine/core/network_set.py": "ec895ae7d093682751f8116efb89db329d3086ec354d3181cc32c1ff65f1efee",
+    "src/dessine/apps/DESSiNe_DM.py": "86d29970f46c343f2aa9929cca82aaf277191df6cac5e6029eabb84d53bd701a",
+    "src/dessine/core/plot_func.py": "7bda0bdeca532718973606211f1171ddc17d3cd77a6a0033c23e615cd88e8f9f"
+  },
+  "script_sha256": "9115d1d1842c66fc6c664218c5b1ea18b206b987b28f76d1782d32a9f06de4c6",
+  "python": "3.11.13",
+  "packages": {
+    "Brian2": "2.9.0",
+    "numpy": "2.3.1",
+    "matplotlib": "3.10.5",
+    "PyQt5": "5.15.11"
+  },
+  "started_unix": 1795982881.337013,
+  "finished_unix": 1795983105.085089,
+  "files": {
+    "figure7_monitors.npz": "60162ba96b9d9a28387cf7b0ab93264e1cde0f0d034064053742074952a9e9f0",
+    "figure7_replacement.pdf": "0f1ad8f02777c35cbd88b8ed14f12528e03e36dd423cdc751de2926f1206cd78",
+    "figure7_replacement.png": "a9a3aeaaca12218a23e9de64cd11c4b32d98ee511c0ed24f7dba290071a238a6"
+  },
+  "note": "Existing DM monitors exported solely as the numerical record of this new demonstration. Historical figure mapping stays awaiting_author. This is not schema-v2 PKL or a new simulation runner."
+}

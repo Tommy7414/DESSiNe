@@ -1,60 +1,47 @@
 # -*- mode: python ; coding: utf-8 -*-
+# Run from any directory with PyInstaller 6.17.0; paths follow this spec.
+from pathlib import Path
+import tomllib
 from PyInstaller.utils.hooks import collect_all
 
-datas = []
+root = Path(SPECPATH).parent
+version = tomllib.loads((root / "pyproject.toml").read_text())["project"]["version"]
+name = "DESSiNe_ELApp"
+datas = [(str(root / "src/dessine/assets"), "dessine/assets")]
 binaries = []
 hiddenimports = []
-tmp_ret = collect_all('brian2')
-datas += tmp_ret[0]; binaries += tmp_ret[1]; hiddenimports += tmp_ret[2]
-tmp_ret = collect_all('Cython')
-datas += tmp_ret[0]; binaries += tmp_ret[1]; hiddenimports += tmp_ret[2]
-
+# Brian2 loads code-generation templates at runtime; retain its Cython support.
+for package in ("brian2", "Cython"):
+    package_datas, package_binaries, package_imports = collect_all(package)
+    datas += package_datas
+    binaries += package_binaries
+    hiddenimports += package_imports
 
 a = Analysis(
-    ['DESSiNe_EL.py'],
-    pathex=[],
+    [str(root / "src/dessine/apps/DESSiNe_EL.py")],
+    pathex=[str(root / "src")],
     binaries=binaries,
     datas=datas,
     hiddenimports=hiddenimports,
-    hookspath=[],
-    hooksconfig={},
-    runtime_hooks=[],
-    excludes=['tkinter'],
-    noarchive=False,
-    optimize=0,
+    hookspath=[], hooksconfig={}, runtime_hooks=[],
+    excludes=["tkinter"], noarchive=False, optimize=0,
 )
 pyz = PYZ(a.pure)
-
 exe = EXE(
-    pyz,
-    a.scripts,
-    [],
-    exclude_binaries=True,
-    name='DESSiNe_ELApp',
-    debug=False,
-    bootloader_ignore_signals=False,
-    strip=True,
-    upx=True,
-    console=False,
-    disable_windowed_traceback=False,
-    argv_emulation=False,
-    target_arch=None,
-    codesign_identity=None,
-    entitlements_file=None,
-    icon=['DESSiNe_EL.png'],
+    pyz, a.scripts, [], exclude_binaries=True, name=name,
+    debug=False, bootloader_ignore_signals=False,
+    strip=False, upx=False, console=False,
+    disable_windowed_traceback=False, argv_emulation=False,
+    target_arch=None, codesign_identity=None, entitlements_file=None,
+    icon=str(root / "src/dessine/assets/icons/dessine_el.icns"),
 )
 coll = COLLECT(
-    exe,
-    a.binaries,
-    a.datas,
-    strip=True,
-    upx=True,
-    upx_exclude=[],
-    name='DESSiNe_ELApp',
+    exe, a.binaries, a.datas, strip=False, upx=False, upx_exclude=[], name=name,
 )
 app = BUNDLE(
-    coll,
-    name='DESSiNe_ELApp.app',
-    icon='DESSiNe_EL.png',
-    bundle_identifier=None,
+    coll, name=name + ".app",
+    icon=str(root / "src/dessine/assets/icons/dessine_el.icns"),
+    bundle_identifier="org.dessine.el",
+    info_plist={"NSHighResolutionCapable": True, "CFBundleShortVersionString": version,
+                "CFBundleVersion": version, "CFBundleDisplayName": "DESSiNe EL " + version},
 )

@@ -1,0 +1,216 @@
+{
+  "status": "pass",
+  "checked_utc": "2026-11-30T16:04:56.718208+00:00",
+  "pymupdf_version": "1.27.2.3",
+  "pages": 26,
+  "compiler_exit_codes": [
+    0
+  ],
+  "pdf_sha256": "cb4f6572d6bfd920a7206d650906c7e6a08d9dca663b7c248d388efaaa8d9456",
+  "prior_canonical_pdf_sha256": "dd69bf109f04159986bdff5c6689b3fabd0029f1ab4e8611071e84027b44d125",
+  "compile_record_sha256": "cc632a7202bdb4996c8207c4f1c0b8eb157b7ae81d5f6bc5078e3a8909a708d5",
+  "no_overfull_boxes": true,
+  "no_undefined_references": true,
+  "no_fatal_errors": true,
+  "raster_scale": 1.4,
+  "changed_pages": [
+    10,
+    11,
+    12,
+    13,
+    21,
+    22,
+    24
+  ],
+  "unchanged_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    23,
+    25,
+    26
+  ],
+  "all_other_pages_raster_identical": true,
+  "page_comparisons": [
+    {
+      "page": 1,
+      "text_matches": true,
+      "raster_matches": true
+    },
+    {
+      "page": 2,
+      "text_matches": true,
+      "raster_matches": true
+    },
+    {
+      "page": 3,
+      "text_matches": true,
+      "raster_matches": true
+    },
+    {
+      "page": 4,
+      "text_matches": true,
+      "raster_matches": true
+    },
+    {
+      "page": 5,
+      "text_matches": true,
+      "raster_matches": true
+    },
+    {
+      "page": 6,
+      "text_matches": true,
+      "raster_matches": true
+    },
+    {
+      "page": 7,
+      "text_matches": true,
+      "raster_matches": true
+    },
+    {
+      "page": 8,
+      "text_matches": true,
+      "raster_matches": true
+    },
+    {
+      "page": 9,
+      "text_matches": true,
+      "raster_matches": true
+    },
+    {
+      "page": 10,
+      "text_matches": false,
+      "raster_matches": false
+    },
+    {
+      "page": 11,
+      "text_matches": false,
+      "raster_matches": false
+    },
+    {
+      "page": 12,
+      "text_matches": false,
+      "raster_matches": false
+    },
+    {
+      "page": 13,
+      "text_matches": false,
+      "raster_matches": false
+    },
+    {
+      "page": 14,
+      "text_matches": true,
+      "raster_matches": true
+    },
+    {
+      "page": 15,
+      "text_matches": true,
+      "raster_matches": true
+    },
+    {
+      "page": 16,
+      "text_matches": true,
+      "raster_matches": true
+    },
+    {
+      "page": 17,
+      "text_matches": true,
+      "raster_matches": true
+    },
+    {
+      "page": 18,
+      "text_matches": true,
+      "raster_matches": true
+    },
+    {
+      "page": 19,
+      "text_matches": true,
+      "raster_matches": true
+    },
+    {
+      "page": 20,
+      "text_matches": true,
+      "raster_matches": true
+    },
+    {
+      "page": 21,
+      "text_matches": false,
+      "raster_matches": false
+    },
+    {
+      "page": 22,
+      "text_matches": false,
+      "raster_matches": false
+    },
+    {
+      "page": 23,
+      "text_matches": true,
+      "raster_matches": true
+    },
+    {
+      "page": 24,
+      "text_matches": false,
+      "raster_matches": false
+    },
+    {
+      "page": 25,
+      "text_matches": true,
+      "raster_matches": true
+    },
+    {
+      "page": 26,
+      "text_matches": true,
+      "raster_matches": true
+    }
+  ],
+  "render_sha256": {
+    "qa-page-10.png": "66641ddce26cc579f71504a2f7a2d42a13c14fbe6f43e9a60f15bc9548e5f90c",
+    "qa-page-11.png": "fcd649539260052cf52a7faf1385a21e346c76635d5fced2f759e6191dc158b6",
+    "qa-page-12.png": "bd52e4a2232f81c89f0dd519cbf697b9037aad431cafef40c55e9011718dd44b",
+    "qa-page-13.png": "12aa78a34472e24a6e1c9a4e68052c2158f3d6d1eb246ee1bb5fe84a1bc2149c",
+    "qa-page-21.png": "5910d6b39f64f8ef511e3de6a4f8a4dcd0cf3ee40b44d0895771363fba70e16d",
+    "qa-page-22.png": "8e2fb2dd8463d1a0a8e4137999c60d1f11eaae656eade0d928be4784c05d82ae",
+    "qa-page-24.png": "add8eb2b4ad7771adc0d9599f17ef1f5d20945f23e3fc3ed81d5eb1f64e94c5d",
+    "qa-changed-pages.jpg": "b5d44f98fa80a739cb51b801e53c03179bf67326801e30e85da40a5e64abe570"
+  },
+  "remaining_warnings": [
+    "Original jors/josr class-name mismatch",
+    "Original font command-change warnings",
+    "Original Shinn2018 BibTeX editor/publisher metadata warnings"
+  ],
+  "visual_review": {
+    "pages_inspected": [
+      10,
+      11,
+      12,
+      13,
+      21,
+      22,
+      24
+    ],
+    "clipping": false,
+    "overlap": false,
+    "unreadable_or_missing_glyphs": false,
+    "notes": "All seven changed pages inspected individually at final geometry, including Linux installation/availability wording, source tag and funding. Reflowed GUI figure pages preserve readable captions and complete images. Remaining 19 pages are raster-identical to the preceding canonical PDF."
+  },
+  "content_checks": {
+    "interactive_linux_separated_from_offscreen_headless_ci": true,
+    "source_tag_reviewer_v1_2_4_present": true,
+    "version_1_2_4_present": true,
+    "first_known_grant_internal_spaces_removed": true
+  },
+  "source_or_paper_copy_modified": false
+}

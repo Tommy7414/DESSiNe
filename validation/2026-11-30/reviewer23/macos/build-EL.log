@@ -1,0 +1,245 @@
+70 INFO: PyInstaller: 6.15.0, contrib hooks: 2025.8
+70 INFO: Python: 3.11.13
+79 INFO: Platform: macOS-14.4.1-arm64-arm-64bit
+80 INFO: Python environment: /private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv
+83 INFO: Removing temporary files and cleaning cache in /tmp/dessine-reviewer23-pyinstaller-cache/pyinstaller
+2108 INFO: Module search paths (PYTHONPATH):
+['/opt/homebrew/Cellar/python@3.11/3.11.13/Frameworks/Python.framework/Versions/3.11/lib/python311.zip',
+ '/opt/homebrew/Cellar/python@3.11/3.11.13/Frameworks/Python.framework/Versions/3.11/lib/python3.11',
+ '/opt/homebrew/Cellar/python@3.11/3.11.13/Frameworks/Python.framework/Versions/3.11/lib/python3.11/lib-dynload',
+ '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages',
+ '/Users/Jer_ry/Desktop/DESSiNe test for Codex/src',
+ '/Users/Jer_ry/Desktop/DESSiNe test for Codex/src']
+2280 INFO: Appending 'datas' from .spec
+2290 INFO: checking Analysis
+2291 INFO: Building Analysis because Analysis-00.toc is non existent
+2291 INFO: Running Analysis Analysis-00.toc
+2291 INFO: Target bytecode optimization level: 0
+2291 INFO: Initializing module dependency graph...
+2292 INFO: Initializing module graph hook caches...
+2303 INFO: Analyzing modules for base_library.zip ...
+2787 INFO: Processing standard module hook 'hook-heapq.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+2873 INFO: Processing standard module hook 'hook-encodings.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+4063 INFO: Processing standard module hook 'hook-pickle.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+5106 INFO: Caching module dependency graph...
+5134 INFO: Looking for Python shared library...
+5137 INFO: Using Python shared library: /opt/homebrew/Cellar/python@3.11/3.11.13/Frameworks/Python.framework/Versions/3.11/Python
+5137 INFO: Analyzing /Users/Jer_ry/Desktop/DESSiNe test for Codex/src/dessine/apps/DESSiNe_EL.py
+5180 INFO: Processing standard module hook 'hook-numpy.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+5514 INFO: Processing standard module hook 'hook-difflib.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+5664 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+5772 INFO: Processing standard module hook 'hook-xml.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+5950 INFO: Processing standard module hook 'hook-_ctypes.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+6503 INFO: Processing standard module hook 'hook-sysconfig.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+6514 INFO: Processing standard module hook 'hook-_osx_support.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+6582 INFO: Processing standard module hook 'hook-platform.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+7428 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks/pre_safe_import_module'
+7429 INFO: SetuptoolsInfo: initializing cached setuptools info...
+10079 INFO: Setuptools: 'typing_extensions' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.typing_extensions'!
+10084 INFO: Processing standard module hook 'hook-setuptools.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+10103 INFO: Processing pre-safe-import-module hook 'hook-distutils.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks/pre_safe_import_module'
+10103 INFO: Processing pre-find-module-path hook 'hook-distutils.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks/pre_find_module_path'
+10255 INFO: Processing standard module hook 'hook-distutils.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+10271 INFO: Processing standard module hook 'hook-distutils.util.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+10305 INFO: Processing pre-safe-import-module hook 'hook-packaging.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks/pre_safe_import_module'
+10571 INFO: Processing pre-safe-import-module hook 'hook-more_itertools.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks/pre_safe_import_module'
+10745 INFO: Processing pre-safe-import-module hook 'hook-jaraco.functools.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks/pre_safe_import_module'
+10745 INFO: Setuptools: 'jaraco.functools' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.jaraco.functools'!
+10752 INFO: Processing pre-safe-import-module hook 'hook-jaraco.text.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks/pre_safe_import_module'
+10752 INFO: Setuptools: 'jaraco.text' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.jaraco.text'!
+10758 INFO: Processing standard module hook 'hook-setuptools._vendor.jaraco.text.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+10759 INFO: Processing pre-safe-import-module hook 'hook-importlib_resources.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks/pre_safe_import_module'
+10760 INFO: Processing pre-safe-import-module hook 'hook-jaraco.context.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks/pre_safe_import_module'
+10760 INFO: Setuptools: 'jaraco.context' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.jaraco.context'!
+10765 INFO: Processing pre-safe-import-module hook 'hook-importlib_metadata.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks/pre_safe_import_module'
+10766 INFO: Setuptools: 'importlib_metadata' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.importlib_metadata'!
+10781 INFO: Processing standard module hook 'hook-setuptools._vendor.importlib_metadata.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+10782 INFO: Processing pre-safe-import-module hook 'hook-zipp.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks/pre_safe_import_module'
+10782 INFO: Setuptools: 'zipp' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.zipp'!
+10983 INFO: Processing pre-safe-import-module hook 'hook-tomli.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks/pre_safe_import_module'
+10983 INFO: Setuptools: 'tomli' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.tomli'!
+11329 INFO: Processing pre-safe-import-module hook 'hook-wheel.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks/pre_safe_import_module'
+11330 INFO: Setuptools: 'wheel' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.wheel'!
+12346 INFO: Processing standard module hook 'hook-PyQt5.QtCore.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+12547 INFO: Processing standard module hook 'hook-PyQt5.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+13120 INFO: Processing standard module hook 'hook-PyQt5.QtWidgets.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+13766 INFO: Processing standard module hook 'hook-PyQt5.QtGui.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+13922 INFO: Processing standard module hook 'hook-matplotlib.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+14212 INFO: Processing pre-safe-import-module hook 'hook-gi.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks/pre_safe_import_module'
+14355 INFO: Processing standard module hook 'hook-matplotlib.backend_bases.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+14476 INFO: Processing standard module hook 'hook-PIL.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+14540 INFO: Processing standard module hook 'hook-PIL.Image.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+14725 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+14898 INFO: Processing standard module hook 'hook-PIL.ImageFilter.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+15425 INFO: Processing standard module hook 'hook-jinja2.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+15857 INFO: Processing standard module hook 'hook-matplotlib.backends.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+15970 INFO: Processing standard module hook 'hook-matplotlib.pyplot.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+16906 INFO: Processing standard module hook 'hook-dateutil.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+16915 INFO: Processing standard module hook 'hook-zoneinfo.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+18067 INFO: Processing standard module hook 'hook-matplotlib.backends.backend_qtagg.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+18070 INFO: Processing standard module hook 'hook-matplotlib.backends.qt_compat.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+18071 INFO: hook-matplotlib.backends.qt_compat: selected 'PyQt5' as Qt bindings because hook for 'PyQt5' has been run before.
+27404 INFO: Processing standard module hook 'hook-scipy.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+28219 INFO: Processing standard module hook 'hook-pkg_resources.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+28333 INFO: Processing pre-safe-import-module hook 'hook-platformdirs.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks/pre_safe_import_module'
+28334 INFO: Setuptools: 'platformdirs' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.platformdirs'!
+31033 INFO: Processing standard module hook 'hook-scipy.linalg.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+31291 INFO: Processing standard module hook 'hook-scipy.special._ufuncs.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+31410 INFO: Processing standard module hook 'hook-scipy.special._ellip_harm_2.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+33321 INFO: Processing standard module hook 'hook-scipy.spatial._ckdtree.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+33555 INFO: Processing standard module hook 'hook-scipy.spatial.transform.rotation.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+34563 INFO: Processing standard module hook 'hook-scipy.stats._stats.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+34878 INFO: Processing standard module hook 'hook-scipy.sparse.csgraph.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+36954 INFO: Processing standard module hook 'hook-xml.dom.domreg.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+39097 INFO: Processing standard module hook 'hook-pandas.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+40237 INFO: Processing standard module hook 'hook-pytz.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+42740 INFO: Processing standard module hook 'hook-pandas.io.formats.style.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+44445 INFO: Processing standard module hook 'hook-pandas.plotting.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+45660 INFO: Processing standard module hook 'hook-sqlite3.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+45830 INFO: Processing standard module hook 'hook-pandas.io.clipboard.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+46612 INFO: Analyzing hidden import 'brian2.codegen.get_cpu_flags'
+46613 INFO: Analyzing hidden import 'brian2.conftest'
+46617 INFO: Analyzing hidden import 'brian2.hears'
+46622 INFO: Analyzing hidden import 'brian2.parsing.dependencies'
+46625 INFO: Analyzing hidden import 'brian2.parsing.functions'
+46630 INFO: Analyzing hidden import 'brian2.random'
+46631 INFO: Analyzing hidden import 'brian2.sphinxext'
+46631 INFO: Analyzing hidden import 'brian2.sphinxext.briandoc'
+46660 INFO: Analyzing hidden import 'brian2.sphinxext.examplefinder'
+46671 INFO: Analyzing hidden import 'brian2.sphinxext.generate_reference'
+46678 INFO: Analyzing hidden import 'brian2.tests.features'
+46715 INFO: Analyzing hidden import 'brian2.tests.test_GSL'
+46734 INFO: Analyzing hidden import 'brian2.tests.test_base'
+46739 INFO: Analyzing hidden import 'brian2.tests.test_clocks'
+46741 INFO: Analyzing hidden import 'brian2.tests.test_codegen'
+46765 INFO: Analyzing hidden import 'brian2.tests.test_codestrings'
+46769 INFO: Analyzing hidden import 'brian2.tests.test_complex_examples'
+46770 INFO: Analyzing hidden import 'brian2.tests.test_cpp_standalone'
+46802 INFO: Analyzing hidden import 'brian2.tests.test_devices'
+46806 INFO: Analyzing hidden import 'brian2.tests.test_equations'
+46826 INFO: Analyzing hidden import 'brian2.tests.test_functions'
+46854 INFO: Analyzing hidden import 'brian2.tests.test_logger'
+46860 INFO: Analyzing hidden import 'brian2.tests.test_memory'
+46866 INFO: Analyzing hidden import 'brian2.tests.test_monitor'
+46891 INFO: Analyzing hidden import 'brian2.tests.test_morphology'
+47031 INFO: Analyzing hidden import 'brian2.tests.test_namespaces'
+47041 INFO: Analyzing hidden import 'brian2.tests.test_network'
+47132 INFO: Analyzing hidden import 'brian2.tests.test_neurongroup'
+47427 INFO: Analyzing hidden import 'brian2.tests.test_numpy_codegen'
+47432 INFO: Analyzing hidden import 'brian2.tests.test_parsing'
+47615 INFO: Analyzing hidden import 'brian2.tests.test_poissongroup'
+47638 INFO: Analyzing hidden import 'brian2.tests.test_poissoninput'
+47648 INFO: Analyzing hidden import 'brian2.tests.test_preferences'
+47663 INFO: Analyzing hidden import 'brian2.tests.test_refractory'
+47679 INFO: Analyzing hidden import 'brian2.tests.test_spatialneuron'
+47768 INFO: Analyzing hidden import 'brian2.tests.test_spikegenerator'
+47830 INFO: Analyzing hidden import 'brian2.tests.test_spikequeue'
+47835 INFO: Analyzing hidden import 'brian2.tests.test_stateupdaters'
+48015 INFO: Analyzing hidden import 'brian2.tests.test_subgroup'
+48056 INFO: Analyzing hidden import 'brian2.tests.test_synapses'
+48177 INFO: Analyzing hidden import 'brian2.tests.test_templates'
+48177 INFO: Analyzing hidden import 'brian2.tests.test_templates.fake_package_1'
+48178 INFO: Analyzing hidden import 'brian2.tests.test_templates.fake_package_2'
+48178 INFO: Analyzing hidden import 'brian2.tests.test_templates.test_templates'
+48180 INFO: Analyzing hidden import 'brian2.tests.test_thresholder'
+48182 INFO: Analyzing hidden import 'brian2.tests.test_timedarray'
+48188 INFO: Analyzing hidden import 'brian2.tests.test_units'
+48241 INFO: Analyzing hidden import 'brian2.tests.test_utils'
+48242 INFO: Analyzing hidden import 'brian2.tests.test_variables'
+48244 INFO: Analyzing hidden import 'Cython.Build.BuildExecutable'
+48250 INFO: Analyzing hidden import 'Cython.Build.Cythonize'
+48259 INFO: Analyzing hidden import 'Cython.Build.Tests'
+48260 INFO: Analyzing hidden import 'Cython.Build.Tests.TestCyCache'
+48267 INFO: Analyzing hidden import 'Cython.Build.Tests.TestCythonizeArgsParser'
+48286 INFO: Analyzing hidden import 'Cython.Build.Tests.TestDependencies'
+48292 INFO: Analyzing hidden import 'Cython.Build.Tests.TestInline'
+48297 INFO: Analyzing hidden import 'Cython.Build.Tests.TestIpythonMagic'
+48304 INFO: Analyzing hidden import 'Cython.Build.Tests.TestRecythonize'
+48310 INFO: Analyzing hidden import 'Cython.Build.Tests.TestStripLiterals'
+48371 INFO: Analyzing hidden import 'Cython.Compiler.Tests.TestBuffer'
+48375 INFO: Analyzing hidden import 'Cython.Compiler.Tests.TestBuiltin'
+48378 INFO: Analyzing hidden import 'Cython.Compiler.Tests.TestCmdLine'
+48453 INFO: Analyzing hidden import 'Cython.Compiler.Tests.TestCode'
+48456 INFO: Analyzing hidden import 'Cython.Compiler.Tests.TestFlowControl'
+48459 INFO: Analyzing hidden import 'Cython.Compiler.Tests.TestGrammar'
+48462 INFO: Analyzing hidden import 'Cython.Compiler.Tests.TestMemView'
+48465 INFO: Analyzing hidden import 'Cython.Compiler.Tests.TestParseTreeTransforms'
+48489 INFO: Analyzing hidden import 'Cython.Compiler.Tests.TestScanning'
+48494 INFO: Analyzing hidden import 'Cython.Compiler.Tests.TestSignatureMatching'
+48498 INFO: Analyzing hidden import 'Cython.Compiler.Tests.TestStringEncoding'
+48500 INFO: Analyzing hidden import 'Cython.Compiler.Tests.TestTreeFragment'
+48503 INFO: Analyzing hidden import 'Cython.Compiler.Tests.TestTreePath'
+48507 INFO: Analyzing hidden import 'Cython.Compiler.Tests.TestTypes'
+48509 INFO: Analyzing hidden import 'Cython.Compiler.Tests.TestUtilityLoad'
+48513 INFO: Analyzing hidden import 'Cython.Compiler.Tests.TestVisitor'
+48515 INFO: Analyzing hidden import 'Cython.Coverage'
+48525 INFO: Analyzing hidden import 'Cython.Debugger.Tests.test_libcython_in_gdb'
+48636 INFO: Analyzing hidden import 'Cython.Runtime'
+48637 INFO: Analyzing hidden import 'Cython.Runtime.refnanny'
+48637 INFO: Analyzing hidden import 'Cython.Tests'
+48638 INFO: Analyzing hidden import 'Cython.Tests.TestCodeWriter'
+48641 INFO: Analyzing hidden import 'Cython.Tests.TestCythonUtils'
+48647 INFO: Analyzing hidden import 'Cython.Tests.TestJediTyper'
+48652 INFO: Analyzing hidden import 'Cython.Tests.TestShadow'
+48656 INFO: Analyzing hidden import 'Cython.Tests.TestStringIOTree'
+48657 INFO: Analyzing hidden import 'Cython.Tests.TestTestUtils'
+48660 INFO: Analyzing hidden import 'Cython.Tests.xmlrunner'
+48670 INFO: Analyzing hidden import 'Cython.Utility'
+48671 INFO: Processing module hooks (post-graph stage)...
+48824 WARNING: Hidden import "scipy.special._cdflib" not found!
+49642 INFO: Processing standard module hook 'hook-PIL.SpiderImagePlugin.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+49679 INFO: Processing standard module hook 'hook-matplotlib.backends.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+49680 INFO: Matplotlib backend selection method: automatic discovery of used backends
+49733 INFO: Discovered Matplotlib backend(s) via `matplotlib.use()` call in module 'sympy.testing.runtests': ['Agg', 'Agg']
+49787 INFO: The following Matplotlib backends were discovered by scanning for `matplotlib.use()` calls: ['Agg']. If your backend of choice is not in this list, either add a `matplotlib.use()` call to your code, or configure the backend collection via hook options (see: https://pyinstaller.org/en/stable/hooks-config.html#matplotlib-hooks).
+49787 INFO: Selected matplotlib backends: ['Agg']
+49834 INFO: Performing binary vs. data reclassification (1514 entries)
+50076 INFO: Looking for ctypes DLLs
+50108 WARNING: Library user32 required via ctypes not found
+50290 WARNING: Library msvcrt required via ctypes not found
+50328 INFO: Analyzing run-time hooks ...
+50343 INFO: Including run-time hook 'pyi_rth_inspect.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks/rthooks'
+50346 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks/rthooks'
+50348 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks/rthooks'
+50349 INFO: Including run-time hook 'pyi_rth_pkgres.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks/rthooks'
+50353 INFO: Including run-time hook 'pyi_rth_setuptools.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks/rthooks'
+50354 INFO: Including run-time hook 'pyi_rth_mplconfig.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks/rthooks'
+50355 INFO: Processing pre-find-module-path hook 'hook-_pyi_rth_utils.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks/pre_find_module_path'
+50356 INFO: Processing standard module hook 'hook-_pyi_rth_utils.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks'
+50358 INFO: Including run-time hook 'pyi_rth_pyqt5.py' from '/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/hooks/rthooks'
+50434 INFO: Creating base_library.zip...
+50471 INFO: Looking for dynamic libraries
+51417 INFO: Warnings written to /tmp/dessine-reviewer23-pyinstaller/EL/DESSiNe_ELApp/warn-DESSiNe_ELApp.txt
+51557 INFO: Graph cross-reference written to /tmp/dessine-reviewer23-pyinstaller/EL/DESSiNe_ELApp/xref-DESSiNe_ELApp.html
+51868 INFO: checking PYZ
+51868 INFO: Building PYZ because PYZ-00.toc is non existent
+51868 INFO: Building PYZ (ZlibArchive) /tmp/dessine-reviewer23-pyinstaller/EL/DESSiNe_ELApp/PYZ-00.pyz
+55775 INFO: Building PYZ (ZlibArchive) /tmp/dessine-reviewer23-pyinstaller/EL/DESSiNe_ELApp/PYZ-00.pyz completed successfully.
+55818 INFO: EXE target arch: arm64
+55819 INFO: Code signing identity: None
+55821 INFO: checking PKG
+55821 INFO: Building PKG because PKG-00.toc is non existent
+55821 INFO: Building PKG (CArchive) DESSiNe_ELApp.pkg
+55884 INFO: Building PKG (CArchive) DESSiNe_ELApp.pkg completed successfully.
+55884 INFO: Bootloader /private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages/PyInstaller/bootloader/Darwin-64bit/runw
+55884 INFO: checking EXE
+55884 INFO: Building EXE because EXE-00.toc is non existent
+55884 INFO: Building EXE from EXE-00.toc
+55884 INFO: Copying bootloader EXE to /tmp/dessine-reviewer23-pyinstaller/EL/DESSiNe_ELApp/DESSiNe_ELApp
+55887 INFO: Converting EXE to target arch (arm64)
+55925 INFO: Removing signature(s) from EXE
+55960 INFO: Modifying Mach-O image UUID(s) in EXE
+55985 INFO: Appending PKG archive to EXE
+56006 INFO: Fixing EXE headers for code signing
+56011 INFO: Re-signing the EXE
+56086 INFO: Building EXE from EXE-00.toc completed successfully.
+56099 INFO: checking COLLECT
+56099 INFO: Building COLLECT because COLLECT-00.toc is non existent
+56099 INFO: Building COLLECT COLLECT-00.toc
+68870 INFO: Building COLLECT COLLECT-00.toc completed successfully.
+68945 INFO: checking BUNDLE
+68946 INFO: Building BUNDLE because BUNDLE-00.toc is non existent
+68946 INFO: Building BUNDLE BUNDLE-00.toc
+75824 INFO: Signing the BUNDLE...
+77052 INFO: Building BUNDLE BUNDLE-00.toc completed successfully.
+77090 INFO: Build complete! The results are available in: /Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/reviewer23/macos/local-build/dist

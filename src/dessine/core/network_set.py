@@ -1236,7 +1236,7 @@ def create_synapses(params, neuron_groups):
         synapses['poisson_input_ctr4'] = poisson_input_ctr4
     return synapses
 
-def init_monitors(neuron_groups, params):
+def init_monitors(neuron_groups, params, record_state=True, record_spikes=True):
     """
     Create and return a dictionary of Brian2 Monitors for recording the simulation.
     - Here we record the membrane potential (v) and spikes of all neuron groups.
@@ -1270,9 +1270,13 @@ def init_monitors(neuron_groups, params):
         monitors['rate_Ctr2'] = PopulationRateMonitor(neuron_groups['Ctr2'])
         monitors['rate_Ctr3'] = PopulationRateMonitor(neuron_groups['Ctr3'])
         monitors['rate_Ctr4'] = PopulationRateMonitor(neuron_groups['Ctr4'])
+    if not record_state:
+        monitors = {key: value for key, value in monitors.items() if not key.startswith('MP_')}
+    if not record_spikes:
+        monitors = {key: value for key, value in monitors.items() if not key.startswith('spike_')}
     return monitors
 
-def build_network(params):
+def build_network(params, record_state=True, record_spikes=True):
     """
     Create and return a Brian2 Network object that represents the entire network.
     """
@@ -1289,7 +1293,7 @@ def build_network(params):
     synapses = create_synapses(params, neuron_groups)
 
     # 4) create monitors
-    monitors = init_monitors(neuron_groups, params)
+    monitors = init_monitors(neuron_groups, params, record_state, record_spikes)
 
     # 5) create network
     net = Network()

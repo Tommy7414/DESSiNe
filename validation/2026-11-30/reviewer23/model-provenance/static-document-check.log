@@ -1,0 +1,9 @@
+docs/model_provenance.md: local links and Python snippets valid
+docs/scientific_rationale_draft.md: local links and Python snippets valid
+validation/2026-11-30/reviewer23/model-provenance/README.md: local links and Python snippets valid
+Evidence scripts: Python syntax valid
+Source hashes agree: AST audit, arithmetic audit, current network_set.py
+All 17 effective coefficient defaults and 2 control reference literals checked
+Publisher body/Table 1 ExcBg discrepancy independently checked: 1100 / 1120
+Wang Table 1 E recurrence/cross and inhibitory nS values checked
+Liu v2 date and publisher XML HTTP 403 confirmed against official API

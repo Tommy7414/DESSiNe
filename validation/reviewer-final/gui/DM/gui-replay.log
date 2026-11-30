@@ -1,0 +1,80 @@
+2026-11-30 23:35:58.628 Python[18700:3871774] XType: Using static font registry.
+Threshold reached at t (after sensory)= 30.0 ms
+high EL: 0
+low EL: 0
+high ER: 5250
+low ER: 5250
+ER firing 25.0
+Threshold reached at t (after sensory)= 40.0 ms
+high EL: 0
+low EL: 0
+high ER: 0
+low ER: 772
+No decision.
+{
+  "status": "pass",
+  "python": "/opt/homebrew/opt/python@3.11/bin/python3.11",
+  "seed": 20261130,
+  "params": {
+    "n_E": 4,
+    "n_I": 3,
+    "n_NSE": 8,
+    "gamma_ei": 0.0,
+    "gamma_ie": 0.0,
+    "gamma_ee": 1.2,
+    "gamma_ii": 0.0,
+    "top_down": false,
+    "n_Ctr": 125,
+    "S": 0,
+    "R": 0
+  },
+  "settings": {
+    "background_ms": 40,
+    "maximum_stimulus_ms": 200,
+    "input_amplitude_model_units": 0.006,
+    "evidence_percent": 51.2,
+    "threshold_hz": 60,
+    "dt_ms": 0.1
+  },
+  "deterministic_events": {
+    "trial_start_ms": 0.0,
+    "stimulus_on_ms": 20.0,
+    "stimulus_off_ms": 50.0,
+    "accepted_decision_ms": 50.0,
+    "accepted_crossings_ms": {
+      "E_R": 30.0
+    }
+  },
+  "actual_events": {
+    "trial_start_ms": 0.0,
+    "stimulus_on_ms": 40.0,
+    "stimulus_off_ms": 80.0,
+    "accepted_decision_ms": 80.0,
+    "accepted_crossings_ms": {
+      "E_R": 46.7
+    }
+  },
+  "actual_completed_ms": 580.0000000000001,
+  "actual_wall_seconds": 41.64454388618469,
+  "actual_phases_captured": [
+    "background",
+    "post-decision",
+    "stimulus"
+  ],
+  "source_sha256_before": {
+    "src/dessine/apps/DESSiNe_DM.py": "9be152bb05e4b659eb901a3eaa459c9cd4471b49b3d13f05ee73912364037fd8",
+    "src/dessine/core/plot_func.py": "93ec763d65b2bac21d4e9e359ebf2ca1704d425a4d8c39a1e8d5659cc943aa59",
+    "src/dessine/core/network_set.py": "ec895ae7d093682751f8116efb89db329d3086ec354d3181cc32c1ff65f1efee",
+    "src/dessine/__init__.py": "4019495e063b1f4f0c4d286801c4862f419feead9cb43e1d49e20c891025ab52"
+  },
+  "source_sha256_after": {
+    "src/dessine/apps/DESSiNe_DM.py": "9be152bb05e4b659eb901a3eaa459c9cd4471b49b3d13f05ee73912364037fd8",
+    "src/dessine/core/plot_func.py": "93ec763d65b2bac21d4e9e359ebf2ca1704d425a4d8c39a1e8d5659cc943aa59",
+    "src/dessine/core/network_set.py": "ec895ae7d093682751f8116efb89db329d3086ec354d3181cc32c1ff65f1efee",
+    "src/dessine/__init__.py": "4019495e063b1f4f0c4d286801c4862f419feead9cb43e1d49e20c891025ab52"
+  },
+  "sources_unchanged": true,
+  "model_equations_changed": false,
+  "decision_algorithm_changed": false,
+  "scope": "Offscreen actual Qt GUI plus one bounded real Brian2 trial; illustrative tiny network, not a scientific benchmark or packaged/native-app verification."
+}

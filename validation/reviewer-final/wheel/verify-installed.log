@@ -1,0 +1,859 @@
+2026-11-30 23:55:38.478 system_profiler[25075:3906569] XType: Using static font registry.
+Matplotlib is building the font cache; this may take a moment.
+{
+  "python_version": "3.11.13",
+  "python_executable": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/bin/python",
+  "sys_prefix": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv",
+  "sys_base_prefix": "/opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11",
+  "isolated_mode": true,
+  "cwd": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/outside-checkout",
+  "sys_path": [
+    "/opt/homebrew/Cellar/python@3.11/3.11.13/Frameworks/Python.framework/Versions/3.11/lib/python311.zip",
+    "/opt/homebrew/Cellar/python@3.11/3.11.13/Frameworks/Python.framework/Versions/3.11/lib/python3.11",
+    "/opt/homebrew/Cellar/python@3.11/3.11.13/Frameworks/Python.framework/Versions/3.11/lib/python3.11/lib-dynload",
+    "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages",
+    "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/setuptools/_vendor"
+  ],
+  "user_site_enabled": false,
+  "platform": "macOS-14.4.1-arm64-arm-64bit",
+  "required_imports": {
+    "PyQt5": {
+      "status": "pass",
+      "file": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/PyQt5/__init__.py",
+      "inside_clean_venv": true,
+      "inside_venv_site_packages": true,
+      "sha256": "a09c3e9ab510b6b52d97ace7e235f3da094d46482f6fe85e0e737186137fb3b1"
+    },
+    "PyQt5.QtCore": {
+      "status": "pass",
+      "file": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/PyQt5/QtCore.abi3.so",
+      "inside_clean_venv": true,
+      "inside_venv_site_packages": true,
+      "sha256": "d9e1adec893e19701d073128a8be61183a12871cea268c5fee71bf776f25968a"
+    },
+    "PyQt5.QtWidgets": {
+      "status": "pass",
+      "file": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/PyQt5/QtWidgets.abi3.so",
+      "inside_clean_venv": true,
+      "inside_venv_site_packages": true,
+      "sha256": "62e3ff756b325760ae00b315ab7f0d8bd733ea0475b0bd42d100bd1a8b384982"
+    },
+    "brian2": {
+      "status": "pass",
+      "file": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/brian2/__init__.py",
+      "inside_clean_venv": true,
+      "inside_venv_site_packages": true,
+      "sha256": "0f659d0df94f49f31147ab2915c35280037fb4764f5502fbb0e45c97f7ea31a4"
+    },
+    "dessine": {
+      "status": "pass",
+      "file": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/__init__.py",
+      "inside_clean_venv": true,
+      "inside_venv_site_packages": true,
+      "sha256": "4019495e063b1f4f0c4d286801c4862f419feead9cb43e1d49e20c891025ab52"
+    },
+    "dessine.apps": {
+      "status": "pass",
+      "file": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/apps/__init__.py",
+      "inside_clean_venv": true,
+      "inside_venv_site_packages": true,
+      "sha256": "f087e5702a1cdb18f27c56bff061f531aecde20ca2d6452231e4846d6c10b3ea"
+    },
+    "dessine.apps.DESSiNe_DM": {
+      "status": "pass",
+      "file": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/apps/DESSiNe_DM.py",
+      "inside_clean_venv": true,
+      "inside_venv_site_packages": true,
+      "sha256": "d687599268502b127bac84df20f71746255197fe1ef5f82d008bec94e0af1fe0"
+    },
+    "dessine.apps.DESSiNe_EL": {
+      "status": "pass",
+      "file": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/apps/DESSiNe_EL.py",
+      "inside_clean_venv": true,
+      "inside_venv_site_packages": true,
+      "sha256": "537159c16a59815dd79de2d47ae57c74a063909bfecfbe7969547fa79cdaf305"
+    },
+    "dessine.core": {
+      "status": "pass",
+      "file": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/core/__init__.py",
+      "inside_clean_venv": true,
+      "inside_venv_site_packages": true,
+      "sha256": "6e453882704d0fceab683fa4905ca2a9955723c27dab54de85f680dd04b7475a"
+    },
+    "dessine.core.data_generator": {
+      "status": "pass",
+      "file": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/core/data_generator.py",
+      "inside_clean_venv": true,
+      "inside_venv_site_packages": true,
+      "sha256": "867a7465404f0e3a72f94a5df0a4aef607c995154820d79b27d508e5d25da781"
+    },
+    "dessine.core.functions": {
+      "status": "pass",
+      "file": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/core/functions.py",
+      "inside_clean_venv": true,
+      "inside_venv_site_packages": true,
+      "sha256": "e82b68f6a5d76992489eb6a9f9200af29eb0acffb69a72ac15ca80996de57ab4"
+    },
+    "dessine.core.network_set": {
+      "status": "pass",
+      "file": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/core/network_set.py",
+      "inside_clean_venv": true,
+      "inside_venv_site_packages": true,
+      "sha256": "ec895ae7d093682751f8116efb89db329d3086ec354d3181cc32c1ff65f1efee"
+    },
+    "dessine.core.plot_func": {
+      "status": "pass",
+      "file": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/core/plot_func.py",
+      "inside_clean_venv": true,
+      "inside_venv_site_packages": true,
+      "sha256": "93ec763d65b2bac21d4e9e359ebf2ca1704d425a4d8c39a1e8d5659cc943aa59"
+    },
+    "dessine.core.validation_analysis": {
+      "status": "pass",
+      "file": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/core/validation_analysis.py",
+      "inside_clean_venv": true,
+      "inside_venv_site_packages": true,
+      "sha256": "6d655e73c896fde0577a958476b583ada3586e3874e2590c00b8deaa6a609f17"
+    },
+    "dessine.validation": {
+      "status": "pass",
+      "file": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/validation/__init__.py",
+      "inside_clean_venv": true,
+      "inside_venv_site_packages": true,
+      "sha256": "17fe0ca797134df0dfb9709beb333e3770379de00d9e9e7100f8e57fa16b5b71"
+    },
+    "dessine.validation.__main__": {
+      "status": "pass",
+      "file": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/validation/__main__.py",
+      "inside_clean_venv": true,
+      "inside_venv_site_packages": true,
+      "sha256": "62300daae518af28e17f9b57c51e02512138d849787adcffb9521a03252bb00b"
+    },
+    "dessine.validation.alignment_audit": {
+      "status": "pass",
+      "file": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/validation/alignment_audit.py",
+      "inside_clean_venv": true,
+      "inside_venv_site_packages": true,
+      "sha256": "189507802968d0ede07ee32906528d7e648a214102916cae6b0bb310a00e3509"
+    },
+    "dessine.validation.audit": {
+      "status": "pass",
+      "file": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/validation/audit.py",
+      "inside_clean_venv": true,
+      "inside_venv_site_packages": true,
+      "sha256": "cb6ed32f9dcefc94d70a018a7a416a7b092c96ae54db96e89b9e32abc6cc6f76"
+    },
+    "dessine.validation.data_io": {
+      "status": "pass",
+      "file": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/validation/data_io.py",
+      "inside_clean_venv": true,
+      "inside_venv_site_packages": true,
+      "sha256": "bfa7e08587a38730f648f19daaf79b345eee266910e3af016fd89279301c0b23"
+    },
+    "dessine.validation.experiment": {
+      "status": "pass",
+      "file": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/validation/experiment.py",
+      "inside_clean_venv": true,
+      "inside_venv_site_packages": true,
+      "sha256": "57d296c65a5e53cc1b30e240bf37d2c2109fe4c646e944591889c8d88289dfa9"
+    },
+    "dessine.validation.report": {
+      "status": "pass",
+      "file": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/validation/report.py",
+      "inside_clean_venv": true,
+      "inside_venv_site_packages": true,
+      "sha256": "3fce8fc48c58484065883fadfc519c7d8773479cadd0788c2fd5b8422ade7e1c"
+    },
+    "dessine.validation.report_documents": {
+      "status": "pass",
+      "file": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/validation/report_documents.py",
+      "inside_clean_venv": true,
+      "inside_venv_site_packages": true,
+      "sha256": "fa6239dadefc6d98d835c9790e1d5894a264005ece0467495f79ff078035c10c"
+    },
+    "dessine.validation.simulation": {
+      "status": "pass",
+      "file": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/validation/simulation.py",
+      "inside_clean_venv": true,
+      "inside_venv_site_packages": true,
+      "sha256": "06dc3804a37a15b9a1facb7b636d73d8cf8ecf76870d1b9236e82b1727145ff5"
+    },
+    "matplotlib": {
+      "status": "pass",
+      "file": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/matplotlib/__init__.py",
+      "inside_clean_venv": true,
+      "inside_venv_site_packages": true,
+      "sha256": "c6c47d1ecf25d7934f38c8a55c3b8e116d41aa08d8ecfa82f6ae8af589216a3a"
+    },
+    "matplotlib.backends.backend_qt5agg": {
+      "status": "pass",
+      "file": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/matplotlib/backends/backend_qt5agg.py",
+      "inside_clean_venv": true,
+      "inside_venv_site_packages": true,
+      "sha256": "561ec7f24a961f85fc6b7557d976765737bdb2bc096af90d1c0671749533fdb9"
+    },
+    "numpy": {
+      "status": "pass",
+      "file": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/numpy/__init__.py",
+      "inside_clean_venv": true,
+      "inside_venv_site_packages": true,
+      "sha256": "8236a753805db34c29ef9cd03694e0af883b6325eb4fd246cc83d2be0b847e89"
+    },
+    "pandas": {
+      "status": "pass",
+      "file": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/pandas/__init__.py",
+      "inside_clean_venv": true,
+      "inside_venv_site_packages": true,
+      "sha256": "108be8ca3ae1a2a5c765ee6f87e8867d87c2fb5a89107e6c2d3a6acc96612b7b"
+    },
+    "scipy": {
+      "status": "pass",
+      "file": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/scipy/__init__.py",
+      "inside_clean_venv": true,
+      "inside_venv_site_packages": true,
+      "sha256": "a72412a5c62442876e073a01da1910c84b7214d1382380b71a873b470420dd68"
+    }
+  },
+  "assertions": {
+    "distribution_version_matches_current_pyproject": true,
+    "imported_version_matches_distribution": true,
+    "python_3_11": true,
+    "isolated_mode": true,
+    "fresh_venv_prefix": true,
+    "no_system_site_packages": true,
+    "pythonpath_and_pythonhome_absent": true,
+    "home_is_task_isolated": true,
+    "user_site_disabled": true,
+    "cwd_outside_checkout": true,
+    "checkout_absent_from_sys_path": true,
+    "all_current_required_imports_pass": true,
+    "all_imports_from_venv_site_packages": true,
+    "current_dependency_pins_match": true,
+    "all_pinned_versions_match": true,
+    "requires_python_matches": true,
+    "installed_from_normal_wheel": true,
+    "installed_wheel_archive_hash_matches": true,
+    "all_source_python_packaged": true,
+    "no_unexpected_packaged_python": true,
+    "all_package_bytes_match_manifest_source_wheel_install": true,
+    "all_current_declared_resources_readable_identical": true,
+    "metadata_archive_matches_install": true
+  },
+  "versions": {
+    "Brian2": "2.9.0",
+    "cycler": "0.12.1",
+    "Cython": "3.2.4",
+    "filelock": "3.18.0",
+    "matplotlib": "3.10.5",
+    "more-itertools": "10.8.0",
+    "numpy": "2.3.1",
+    "pandas": "2.3.3",
+    "pyparsing": "3.2.3",
+    "PyQt5": "5.15.11",
+    "scipy": "1.16.1"
+  },
+  "package_file_integrity": [
+    {
+      "source_relative_path": "src/dessine/__init__.py",
+      "wheel_path": "dessine/__init__.py",
+      "installed_path": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/__init__.py",
+      "manifest_sha256": "4019495e063b1f4f0c4d286801c4862f419feead9cb43e1d49e20c891025ab52",
+      "source_sha256": "4019495e063b1f4f0c4d286801c4862f419feead9cb43e1d49e20c891025ab52",
+      "wheel_sha256": "4019495e063b1f4f0c4d286801c4862f419feead9cb43e1d49e20c891025ab52",
+      "installed_sha256": "4019495e063b1f4f0c4d286801c4862f419feead9cb43e1d49e20c891025ab52",
+      "identical": true
+    },
+    {
+      "source_relative_path": "src/dessine/apps/DESSiNe_DM.py",
+      "wheel_path": "dessine/apps/DESSiNe_DM.py",
+      "installed_path": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/apps/DESSiNe_DM.py",
+      "manifest_sha256": "d687599268502b127bac84df20f71746255197fe1ef5f82d008bec94e0af1fe0",
+      "source_sha256": "d687599268502b127bac84df20f71746255197fe1ef5f82d008bec94e0af1fe0",
+      "wheel_sha256": "d687599268502b127bac84df20f71746255197fe1ef5f82d008bec94e0af1fe0",
+      "installed_sha256": "d687599268502b127bac84df20f71746255197fe1ef5f82d008bec94e0af1fe0",
+      "identical": true
+    },
+    {
+      "source_relative_path": "src/dessine/apps/DESSiNe_EL.py",
+      "wheel_path": "dessine/apps/DESSiNe_EL.py",
+      "installed_path": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/apps/DESSiNe_EL.py",
+      "manifest_sha256": "537159c16a59815dd79de2d47ae57c74a063909bfecfbe7969547fa79cdaf305",
+      "source_sha256": "537159c16a59815dd79de2d47ae57c74a063909bfecfbe7969547fa79cdaf305",
+      "wheel_sha256": "537159c16a59815dd79de2d47ae57c74a063909bfecfbe7969547fa79cdaf305",
+      "installed_sha256": "537159c16a59815dd79de2d47ae57c74a063909bfecfbe7969547fa79cdaf305",
+      "identical": true
+    },
+    {
+      "source_relative_path": "src/dessine/apps/__init__.py",
+      "wheel_path": "dessine/apps/__init__.py",
+      "installed_path": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/apps/__init__.py",
+      "manifest_sha256": "f087e5702a1cdb18f27c56bff061f531aecde20ca2d6452231e4846d6c10b3ea",
+      "source_sha256": "f087e5702a1cdb18f27c56bff061f531aecde20ca2d6452231e4846d6c10b3ea",
+      "wheel_sha256": "f087e5702a1cdb18f27c56bff061f531aecde20ca2d6452231e4846d6c10b3ea",
+      "installed_sha256": "f087e5702a1cdb18f27c56bff061f531aecde20ca2d6452231e4846d6c10b3ea",
+      "identical": true
+    },
+    {
+      "source_relative_path": "src/dessine/assets/ico/dessine_dm.ico",
+      "wheel_path": "dessine/assets/ico/dessine_dm.ico",
+      "installed_path": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/assets/ico/dessine_dm.ico",
+      "manifest_sha256": "4cc0a913df68eb918d48a1cbbcbec7064dc5aa9026a28ac48318569b6231a646",
+      "source_sha256": "4cc0a913df68eb918d48a1cbbcbec7064dc5aa9026a28ac48318569b6231a646",
+      "wheel_sha256": "4cc0a913df68eb918d48a1cbbcbec7064dc5aa9026a28ac48318569b6231a646",
+      "installed_sha256": "4cc0a913df68eb918d48a1cbbcbec7064dc5aa9026a28ac48318569b6231a646",
+      "identical": true
+    },
+    {
+      "source_relative_path": "src/dessine/assets/ico/dessine_el.ico",
+      "wheel_path": "dessine/assets/ico/dessine_el.ico",
+      "installed_path": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/assets/ico/dessine_el.ico",
+      "manifest_sha256": "58fd39ca296a767de4ea801eeede04e062f5dd747728dc31446db48bc4f4ff0e",
+      "source_sha256": "58fd39ca296a767de4ea801eeede04e062f5dd747728dc31446db48bc4f4ff0e",
+      "wheel_sha256": "58fd39ca296a767de4ea801eeede04e062f5dd747728dc31446db48bc4f4ff0e",
+      "installed_sha256": "58fd39ca296a767de4ea801eeede04e062f5dd747728dc31446db48bc4f4ff0e",
+      "identical": true
+    },
+    {
+      "source_relative_path": "src/dessine/assets/icons/dessine_dm.icns",
+      "wheel_path": "dessine/assets/icons/dessine_dm.icns",
+      "installed_path": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/assets/icons/dessine_dm.icns",
+      "manifest_sha256": "4cc0a913df68eb918d48a1cbbcbec7064dc5aa9026a28ac48318569b6231a646",
+      "source_sha256": "4cc0a913df68eb918d48a1cbbcbec7064dc5aa9026a28ac48318569b6231a646",
+      "wheel_sha256": "4cc0a913df68eb918d48a1cbbcbec7064dc5aa9026a28ac48318569b6231a646",
+      "installed_sha256": "4cc0a913df68eb918d48a1cbbcbec7064dc5aa9026a28ac48318569b6231a646",
+      "identical": true
+    },
+    {
+      "source_relative_path": "src/dessine/assets/icons/dessine_el.icns",
+      "wheel_path": "dessine/assets/icons/dessine_el.icns",
+      "installed_path": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/assets/icons/dessine_el.icns",
+      "manifest_sha256": "58fd39ca296a767de4ea801eeede04e062f5dd747728dc31446db48bc4f4ff0e",
+      "source_sha256": "58fd39ca296a767de4ea801eeede04e062f5dd747728dc31446db48bc4f4ff0e",
+      "wheel_sha256": "58fd39ca296a767de4ea801eeede04e062f5dd747728dc31446db48bc4f4ff0e",
+      "installed_sha256": "58fd39ca296a767de4ea801eeede04e062f5dd747728dc31446db48bc4f4ff0e",
+      "identical": true
+    },
+    {
+      "source_relative_path": "src/dessine/assets/images/DESSiNe_DM.PNG",
+      "wheel_path": "dessine/assets/images/DESSiNe_DM.PNG",
+      "installed_path": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/assets/images/DESSiNe_DM.PNG",
+      "manifest_sha256": "4cc0a913df68eb918d48a1cbbcbec7064dc5aa9026a28ac48318569b6231a646",
+      "source_sha256": "4cc0a913df68eb918d48a1cbbcbec7064dc5aa9026a28ac48318569b6231a646",
+      "wheel_sha256": "4cc0a913df68eb918d48a1cbbcbec7064dc5aa9026a28ac48318569b6231a646",
+      "installed_sha256": "4cc0a913df68eb918d48a1cbbcbec7064dc5aa9026a28ac48318569b6231a646",
+      "identical": true
+    },
+    {
+      "source_relative_path": "src/dessine/assets/images/DESSiNe_EL.PNG",
+      "wheel_path": "dessine/assets/images/DESSiNe_EL.PNG",
+      "installed_path": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/assets/images/DESSiNe_EL.PNG",
+      "manifest_sha256": "58fd39ca296a767de4ea801eeede04e062f5dd747728dc31446db48bc4f4ff0e",
+      "source_sha256": "58fd39ca296a767de4ea801eeede04e062f5dd747728dc31446db48bc4f4ff0e",
+      "wheel_sha256": "58fd39ca296a767de4ea801eeede04e062f5dd747728dc31446db48bc4f4ff0e",
+      "installed_sha256": "58fd39ca296a767de4ea801eeede04e062f5dd747728dc31446db48bc4f4ff0e",
+      "identical": true
+    },
+    {
+      "source_relative_path": "src/dessine/core/__init__.py",
+      "wheel_path": "dessine/core/__init__.py",
+      "installed_path": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/core/__init__.py",
+      "manifest_sha256": "6e453882704d0fceab683fa4905ca2a9955723c27dab54de85f680dd04b7475a",
+      "source_sha256": "6e453882704d0fceab683fa4905ca2a9955723c27dab54de85f680dd04b7475a",
+      "wheel_sha256": "6e453882704d0fceab683fa4905ca2a9955723c27dab54de85f680dd04b7475a",
+      "installed_sha256": "6e453882704d0fceab683fa4905ca2a9955723c27dab54de85f680dd04b7475a",
+      "identical": true
+    },
+    {
+      "source_relative_path": "src/dessine/core/data_generator.py",
+      "wheel_path": "dessine/core/data_generator.py",
+      "installed_path": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/core/data_generator.py",
+      "manifest_sha256": "867a7465404f0e3a72f94a5df0a4aef607c995154820d79b27d508e5d25da781",
+      "source_sha256": "867a7465404f0e3a72f94a5df0a4aef607c995154820d79b27d508e5d25da781",
+      "wheel_sha256": "867a7465404f0e3a72f94a5df0a4aef607c995154820d79b27d508e5d25da781",
+      "installed_sha256": "867a7465404f0e3a72f94a5df0a4aef607c995154820d79b27d508e5d25da781",
+      "identical": true
+    },
+    {
+      "source_relative_path": "src/dessine/core/functions.py",
+      "wheel_path": "dessine/core/functions.py",
+      "installed_path": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/core/functions.py",
+      "manifest_sha256": "e82b68f6a5d76992489eb6a9f9200af29eb0acffb69a72ac15ca80996de57ab4",
+      "source_sha256": "e82b68f6a5d76992489eb6a9f9200af29eb0acffb69a72ac15ca80996de57ab4",
+      "wheel_sha256": "e82b68f6a5d76992489eb6a9f9200af29eb0acffb69a72ac15ca80996de57ab4",
+      "installed_sha256": "e82b68f6a5d76992489eb6a9f9200af29eb0acffb69a72ac15ca80996de57ab4",
+      "identical": true
+    },
+    {
+      "source_relative_path": "src/dessine/core/network_set.py",
+      "wheel_path": "dessine/core/network_set.py",
+      "installed_path": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/core/network_set.py",
+      "manifest_sha256": "ec895ae7d093682751f8116efb89db329d3086ec354d3181cc32c1ff65f1efee",
+      "source_sha256": "ec895ae7d093682751f8116efb89db329d3086ec354d3181cc32c1ff65f1efee",
+      "wheel_sha256": "ec895ae7d093682751f8116efb89db329d3086ec354d3181cc32c1ff65f1efee",
+      "installed_sha256": "ec895ae7d093682751f8116efb89db329d3086ec354d3181cc32c1ff65f1efee",
+      "identical": true
+    },
+    {
+      "source_relative_path": "src/dessine/core/plot_func.py",
+      "wheel_path": "dessine/core/plot_func.py",
+      "installed_path": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/core/plot_func.py",
+      "manifest_sha256": "93ec763d65b2bac21d4e9e359ebf2ca1704d425a4d8c39a1e8d5659cc943aa59",
+      "source_sha256": "93ec763d65b2bac21d4e9e359ebf2ca1704d425a4d8c39a1e8d5659cc943aa59",
+      "wheel_sha256": "93ec763d65b2bac21d4e9e359ebf2ca1704d425a4d8c39a1e8d5659cc943aa59",
+      "installed_sha256": "93ec763d65b2bac21d4e9e359ebf2ca1704d425a4d8c39a1e8d5659cc943aa59",
+      "identical": true
+    },
+    {
+      "source_relative_path": "src/dessine/core/validation_analysis.py",
+      "wheel_path": "dessine/core/validation_analysis.py",
+      "installed_path": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/core/validation_analysis.py",
+      "manifest_sha256": "6d655e73c896fde0577a958476b583ada3586e3874e2590c00b8deaa6a609f17",
+      "source_sha256": "6d655e73c896fde0577a958476b583ada3586e3874e2590c00b8deaa6a609f17",
+      "wheel_sha256": "6d655e73c896fde0577a958476b583ada3586e3874e2590c00b8deaa6a609f17",
+      "installed_sha256": "6d655e73c896fde0577a958476b583ada3586e3874e2590c00b8deaa6a609f17",
+      "identical": true
+    },
+    {
+      "source_relative_path": "src/dessine/validation/__init__.py",
+      "wheel_path": "dessine/validation/__init__.py",
+      "installed_path": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/validation/__init__.py",
+      "manifest_sha256": "17fe0ca797134df0dfb9709beb333e3770379de00d9e9e7100f8e57fa16b5b71",
+      "source_sha256": "17fe0ca797134df0dfb9709beb333e3770379de00d9e9e7100f8e57fa16b5b71",
+      "wheel_sha256": "17fe0ca797134df0dfb9709beb333e3770379de00d9e9e7100f8e57fa16b5b71",
+      "installed_sha256": "17fe0ca797134df0dfb9709beb333e3770379de00d9e9e7100f8e57fa16b5b71",
+      "identical": true
+    },
+    {
+      "source_relative_path": "src/dessine/validation/__main__.py",
+      "wheel_path": "dessine/validation/__main__.py",
+      "installed_path": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/validation/__main__.py",
+      "manifest_sha256": "62300daae518af28e17f9b57c51e02512138d849787adcffb9521a03252bb00b",
+      "source_sha256": "62300daae518af28e17f9b57c51e02512138d849787adcffb9521a03252bb00b",
+      "wheel_sha256": "62300daae518af28e17f9b57c51e02512138d849787adcffb9521a03252bb00b",
+      "installed_sha256": "62300daae518af28e17f9b57c51e02512138d849787adcffb9521a03252bb00b",
+      "identical": true
+    },
+    {
+      "source_relative_path": "src/dessine/validation/alignment_audit.py",
+      "wheel_path": "dessine/validation/alignment_audit.py",
+      "installed_path": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/validation/alignment_audit.py",
+      "manifest_sha256": "189507802968d0ede07ee32906528d7e648a214102916cae6b0bb310a00e3509",
+      "source_sha256": "189507802968d0ede07ee32906528d7e648a214102916cae6b0bb310a00e3509",
+      "wheel_sha256": "189507802968d0ede07ee32906528d7e648a214102916cae6b0bb310a00e3509",
+      "installed_sha256": "189507802968d0ede07ee32906528d7e648a214102916cae6b0bb310a00e3509",
+      "identical": true
+    },
+    {
+      "source_relative_path": "src/dessine/validation/audit.py",
+      "wheel_path": "dessine/validation/audit.py",
+      "installed_path": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/validation/audit.py",
+      "manifest_sha256": "cb6ed32f9dcefc94d70a018a7a416a7b092c96ae54db96e89b9e32abc6cc6f76",
+      "source_sha256": "cb6ed32f9dcefc94d70a018a7a416a7b092c96ae54db96e89b9e32abc6cc6f76",
+      "wheel_sha256": "cb6ed32f9dcefc94d70a018a7a416a7b092c96ae54db96e89b9e32abc6cc6f76",
+      "installed_sha256": "cb6ed32f9dcefc94d70a018a7a416a7b092c96ae54db96e89b9e32abc6cc6f76",
+      "identical": true
+    },
+    {
+      "source_relative_path": "src/dessine/validation/data_io.py",
+      "wheel_path": "dessine/validation/data_io.py",
+      "installed_path": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/validation/data_io.py",
+      "manifest_sha256": "bfa7e08587a38730f648f19daaf79b345eee266910e3af016fd89279301c0b23",
+      "source_sha256": "bfa7e08587a38730f648f19daaf79b345eee266910e3af016fd89279301c0b23",
+      "wheel_sha256": "bfa7e08587a38730f648f19daaf79b345eee266910e3af016fd89279301c0b23",
+      "installed_sha256": "bfa7e08587a38730f648f19daaf79b345eee266910e3af016fd89279301c0b23",
+      "identical": true
+    },
+    {
+      "source_relative_path": "src/dessine/validation/experiment.py",
+      "wheel_path": "dessine/validation/experiment.py",
+      "installed_path": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/validation/experiment.py",
+      "manifest_sha256": "57d296c65a5e53cc1b30e240bf37d2c2109fe4c646e944591889c8d88289dfa9",
+      "source_sha256": "57d296c65a5e53cc1b30e240bf37d2c2109fe4c646e944591889c8d88289dfa9",
+      "wheel_sha256": "57d296c65a5e53cc1b30e240bf37d2c2109fe4c646e944591889c8d88289dfa9",
+      "installed_sha256": "57d296c65a5e53cc1b30e240bf37d2c2109fe4c646e944591889c8d88289dfa9",
+      "identical": true
+    },
+    {
+      "source_relative_path": "src/dessine/validation/report.py",
+      "wheel_path": "dessine/validation/report.py",
+      "installed_path": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/validation/report.py",
+      "manifest_sha256": "3fce8fc48c58484065883fadfc519c7d8773479cadd0788c2fd5b8422ade7e1c",
+      "source_sha256": "3fce8fc48c58484065883fadfc519c7d8773479cadd0788c2fd5b8422ade7e1c",
+      "wheel_sha256": "3fce8fc48c58484065883fadfc519c7d8773479cadd0788c2fd5b8422ade7e1c",
+      "installed_sha256": "3fce8fc48c58484065883fadfc519c7d8773479cadd0788c2fd5b8422ade7e1c",
+      "identical": true
+    },
+    {
+      "source_relative_path": "src/dessine/validation/report_documents.py",
+      "wheel_path": "dessine/validation/report_documents.py",
+      "installed_path": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/validation/report_documents.py",
+      "manifest_sha256": "fa6239dadefc6d98d835c9790e1d5894a264005ece0467495f79ff078035c10c",
+      "source_sha256": "fa6239dadefc6d98d835c9790e1d5894a264005ece0467495f79ff078035c10c",
+      "wheel_sha256": "fa6239dadefc6d98d835c9790e1d5894a264005ece0467495f79ff078035c10c",
+      "installed_sha256": "fa6239dadefc6d98d835c9790e1d5894a264005ece0467495f79ff078035c10c",
+      "identical": true
+    },
+    {
+      "source_relative_path": "src/dessine/validation/simulation.py",
+      "wheel_path": "dessine/validation/simulation.py",
+      "installed_path": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/dessine/validation/simulation.py",
+      "manifest_sha256": "06dc3804a37a15b9a1facb7b636d73d8cf8ecf76870d1b9236e82b1727145ff5",
+      "source_sha256": "06dc3804a37a15b9a1facb7b636d73d8cf8ecf76870d1b9236e82b1727145ff5",
+      "wheel_sha256": "06dc3804a37a15b9a1facb7b636d73d8cf8ecf76870d1b9236e82b1727145ff5",
+      "installed_sha256": "06dc3804a37a15b9a1facb7b636d73d8cf8ecf76870d1b9236e82b1727145ff5",
+      "identical": true
+    }
+  ],
+  "resources": [
+    {
+      "path": "assets/ico/dessine_dm.ico",
+      "size_bytes": 1025100,
+      "sha256": "4cc0a913df68eb918d48a1cbbcbec7064dc5aa9026a28ac48318569b6231a646",
+      "matches_manifest": true
+    },
+    {
+      "path": "assets/ico/dessine_el.ico",
+      "size_bytes": 696776,
+      "sha256": "58fd39ca296a767de4ea801eeede04e062f5dd747728dc31446db48bc4f4ff0e",
+      "matches_manifest": true
+    },
+    {
+      "path": "assets/icons/dessine_dm.icns",
+      "size_bytes": 1025100,
+      "sha256": "4cc0a913df68eb918d48a1cbbcbec7064dc5aa9026a28ac48318569b6231a646",
+      "matches_manifest": true
+    },
+    {
+      "path": "assets/icons/dessine_el.icns",
+      "size_bytes": 696776,
+      "sha256": "58fd39ca296a767de4ea801eeede04e062f5dd747728dc31446db48bc4f4ff0e",
+      "matches_manifest": true
+    },
+    {
+      "path": "assets/images/DESSiNe_DM.PNG",
+      "size_bytes": 1025100,
+      "sha256": "4cc0a913df68eb918d48a1cbbcbec7064dc5aa9026a28ac48318569b6231a646",
+      "matches_manifest": true
+    },
+    {
+      "path": "assets/images/DESSiNe_EL.PNG",
+      "size_bytes": 696776,
+      "sha256": "58fd39ca296a767de4ea801eeede04e062f5dd747728dc31446db48bc4f4ff0e",
+      "matches_manifest": true
+    }
+  ],
+  "all_distributions": [
+    {
+      "name": "autocommand",
+      "version": "2.2.2",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/setuptools/_vendor"
+    },
+    {
+      "name": "backports.tarfile",
+      "version": "1.2.0",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/setuptools/_vendor"
+    },
+    {
+      "name": "Brian2",
+      "version": "2.9.0",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages"
+    },
+    {
+      "name": "contourpy",
+      "version": "1.3.3",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages"
+    },
+    {
+      "name": "cycler",
+      "version": "0.12.1",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages"
+    },
+    {
+      "name": "Cython",
+      "version": "3.2.4",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages"
+    },
+    {
+      "name": "dessine",
+      "version": "1.2.4",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages"
+    },
+    {
+      "name": "filelock",
+      "version": "3.18.0",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages"
+    },
+    {
+      "name": "fonttools",
+      "version": "4.69.1",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages"
+    },
+    {
+      "name": "importlib_metadata",
+      "version": "8.0.0",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/setuptools/_vendor"
+    },
+    {
+      "name": "inflect",
+      "version": "7.3.1",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/setuptools/_vendor"
+    },
+    {
+      "name": "jaraco.collections",
+      "version": "5.1.0",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/setuptools/_vendor"
+    },
+    {
+      "name": "jaraco.context",
+      "version": "5.3.0",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/setuptools/_vendor"
+    },
+    {
+      "name": "jaraco.functools",
+      "version": "4.0.1",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/setuptools/_vendor"
+    },
+    {
+      "name": "jaraco.text",
+      "version": "3.12.1",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/setuptools/_vendor"
+    },
+    {
+      "name": "Jinja2",
+      "version": "3.1.6",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages"
+    },
+    {
+      "name": "kiwisolver",
+      "version": "1.5.1",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages"
+    },
+    {
+      "name": "MarkupSafe",
+      "version": "3.0.4",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages"
+    },
+    {
+      "name": "matplotlib",
+      "version": "3.10.5",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages"
+    },
+    {
+      "name": "more-itertools",
+      "version": "10.8.0",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages"
+    },
+    {
+      "name": "more-itertools",
+      "version": "10.3.0",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/setuptools/_vendor"
+    },
+    {
+      "name": "mpmath",
+      "version": "1.3.0",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages"
+    },
+    {
+      "name": "numpy",
+      "version": "2.3.1",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages"
+    },
+    {
+      "name": "packaging",
+      "version": "26.4",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages"
+    },
+    {
+      "name": "packaging",
+      "version": "24.2",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/setuptools/_vendor"
+    },
+    {
+      "name": "pandas",
+      "version": "2.3.3",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages"
+    },
+    {
+      "name": "pillow",
+      "version": "13.0.0",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages"
+    },
+    {
+      "name": "pip",
+      "version": "25.1.1",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages"
+    },
+    {
+      "name": "platformdirs",
+      "version": "4.2.2",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/setuptools/_vendor"
+    },
+    {
+      "name": "pyparsing",
+      "version": "3.2.3",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages"
+    },
+    {
+      "name": "PyQt5",
+      "version": "5.15.11",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages"
+    },
+    {
+      "name": "PyQt5-Qt5",
+      "version": "5.15.19",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages"
+    },
+    {
+      "name": "PyQt5_sip",
+      "version": "12.20.1",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages"
+    },
+    {
+      "name": "python-dateutil",
+      "version": "4.0.0",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages"
+    },
+    {
+      "name": "pytz",
+      "version": "2026.6",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages"
+    },
+    {
+      "name": "scipy",
+      "version": "1.16.1",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages"
+    },
+    {
+      "name": "setuptools",
+      "version": "80.9.0",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages"
+    },
+    {
+      "name": "sympy",
+      "version": "1.14.0",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages"
+    },
+    {
+      "name": "tomli",
+      "version": "2.0.1",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/setuptools/_vendor"
+    },
+    {
+      "name": "typeguard",
+      "version": "4.3.0",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/setuptools/_vendor"
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.12.2",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/setuptools/_vendor"
+    },
+    {
+      "name": "tzdata",
+      "version": "2026.6",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages"
+    },
+    {
+      "name": "wheel",
+      "version": "0.45.1",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/setuptools/_vendor"
+    },
+    {
+      "name": "zipp",
+      "version": "3.19.2",
+      "location": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages/setuptools/_vendor"
+    }
+  ],
+  "direct_url": {
+    "archive_info": {
+      "hash": "sha256=4990af53bcbe42e3b2fae8de01528a98e4fdc9fa7087416a34acb341cccdc26f",
+      "hashes": {
+        "sha256": "4990af53bcbe42e3b2fae8de01528a98e4fdc9fa7087416a34acb341cccdc26f"
+      }
+    },
+    "url": "file:///Users/Jer_ry/Desktop/DESSiNe%20test%20for%20Codex/validation/2026-11-30/submission-release/wheel/dessine-1.2.4-py3-none-any.whl"
+  },
+  "wheel_metadata": {
+    "name": "dessine",
+    "version": "1.2.4",
+    "requires_python": ">=3.11",
+    "requires_dist": [
+      "Brian2==2.9.0",
+      "cycler==0.12.1",
+      "Cython==3.2.4",
+      "filelock==3.18.0",
+      "matplotlib==3.10.5",
+      "more-itertools==10.8.0",
+      "numpy==2.3.1",
+      "pandas==2.3.3",
+      "pyparsing==3.2.3",
+      "PyQt5==5.15.11",
+      "scipy==1.16.1"
+    ],
+    "expected_pins": {
+      "brian2": "==2.9.0",
+      "cycler": "==0.12.1",
+      "cython": "==3.2.4",
+      "filelock": "==3.18.0",
+      "matplotlib": "==3.10.5",
+      "more-itertools": "==10.8.0",
+      "numpy": "==2.3.1",
+      "pandas": "==2.3.3",
+      "pyparsing": "==3.2.3",
+      "pyqt5": "==5.15.11",
+      "scipy": "==1.16.1"
+    },
+    "actual_pins": {
+      "brian2": "==2.9.0",
+      "cycler": "==0.12.1",
+      "cython": "==3.2.4",
+      "filelock": "==3.18.0",
+      "matplotlib": "==3.10.5",
+      "more-itertools": "==10.8.0",
+      "numpy": "==2.3.1",
+      "pandas": "==2.3.3",
+      "pyparsing": "==3.2.3",
+      "pyqt5": "==5.15.11",
+      "scipy": "==1.16.1"
+    }
+  },
+  "wheel_entries": [
+    "dessine-1.2.4.dist-info/METADATA",
+    "dessine-1.2.4.dist-info/RECORD",
+    "dessine-1.2.4.dist-info/WHEEL",
+    "dessine-1.2.4.dist-info/top_level.txt",
+    "dessine/__init__.py",
+    "dessine/apps/DESSiNe_DM.py",
+    "dessine/apps/DESSiNe_EL.py",
+    "dessine/apps/__init__.py",
+    "dessine/assets/ico/dessine_dm.ico",
+    "dessine/assets/ico/dessine_el.ico",
+    "dessine/assets/icons/dessine_dm.icns",
+    "dessine/assets/icons/dessine_el.icns",
+    "dessine/assets/images/DESSiNe_DM.PNG",
+    "dessine/assets/images/DESSiNe_EL.PNG",
+    "dessine/core/__init__.py",
+    "dessine/core/data_generator.py",
+    "dessine/core/functions.py",
+    "dessine/core/network_set.py",
+    "dessine/core/plot_func.py",
+    "dessine/core/validation_analysis.py",
+    "dessine/validation/__init__.py",
+    "dessine/validation/__main__.py",
+    "dessine/validation/alignment_audit.py",
+    "dessine/validation/audit.py",
+    "dessine/validation/data_io.py",
+    "dessine/validation/experiment.py",
+    "dessine/validation/report.py",
+    "dessine/validation/report_documents.py",
+    "dessine/validation/simulation.py"
+  ],
+  "source_python_file_count": 19,
+  "source_python_files_missing_from_wheel": [],
+  "unexpected_python_files_in_wheel": [],
+  "archive_metadata_matches_installed": true,
+  "required_import_count": 28,
+  "current_project_module_count": 19,
+  "current_resource_count": 6,
+  "status": "pass"
+}

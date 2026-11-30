@@ -1,0 +1,132 @@
+[
+  {
+    "id": "R1-title",
+    "reviewer": 1,
+    "topic": "Title"
+  },
+  {
+    "id": "R1-abstract",
+    "reviewer": 1,
+    "topic": "Abstract and workflow"
+  },
+  {
+    "id": "R1-keywords",
+    "reviewer": 1,
+    "topic": "Keywords"
+  },
+  {
+    "id": "R1-introduction",
+    "reviewer": 1,
+    "topic": "Structure concepts and model context"
+  },
+  {
+    "id": "R1-architecture",
+    "reviewer": 1,
+    "topic": "Methods architecture default sizes timing runtime"
+  },
+  {
+    "id": "R1-qc",
+    "reviewer": 1,
+    "topic": "QC scientific benchmarks convergence tests"
+  },
+  {
+    "id": "R1-reuse",
+    "reviewer": 1,
+    "topic": "Reuse examples external analysis scaling teaching"
+  },
+  {
+    "id": "R1-figure2",
+    "reviewer": 1,
+    "topic": "Figure 2"
+  },
+  {
+    "id": "R1-usability",
+    "reviewer": 1,
+    "topic": "Tutorial API metadata test suite"
+  },
+  {
+    "id": "R1-output",
+    "reviewer": 1,
+    "topic": "Sample output"
+  },
+  {
+    "id": "R1-online-docs",
+    "reviewer": 1,
+    "topic": "Compiled online documentation"
+  },
+  {
+    "id": "R2-qc",
+    "reviewer": 2,
+    "topic": "Tests and exact figure sources"
+  },
+  {
+    "id": "R2-reuse",
+    "reviewer": 2,
+    "topic": "Installable package data export extension"
+  },
+  {
+    "id": "R2-figures",
+    "reviewer": 2,
+    "topic": "Labels units events current figures captions source"
+  },
+  {
+    "id": "R2-docs",
+    "reviewer": 2,
+    "topic": "API and reuse documentation"
+  },
+  {
+    "id": "R2-samples",
+    "reviewer": 2,
+    "topic": "Archive documentation redundancy"
+  },
+  {
+    "id": "R2-summary",
+    "reviewer": 2,
+    "topic": "Reuse route flexibility spiking rationale"
+  },
+  {
+    "id": "R2-minor",
+    "reviewer": 2,
+    "topic": "Methods terminology Linux plotting packaging performance"
+  },
+  {
+    "id": "R3-workflow",
+    "reviewer": 3,
+    "topic": "Figure 2 inputs and outputs"
+  },
+  {
+    "id": "R3-tests",
+    "reviewer": 3,
+    "topic": "Unit tests coverage"
+  },
+  {
+    "id": "R3-reuse",
+    "reviewer": 3,
+    "topic": "Worked examples"
+  },
+  {
+    "id": "R3-screenshots",
+    "reviewer": 3,
+    "topic": "Compact readable GUI screenshots"
+  },
+  {
+    "id": "R3-usability",
+    "reviewer": 3,
+    "topic": "Cross reference usability"
+  },
+  {
+    "id": "R3-install",
+    "reviewer": 3,
+    "topic": "macOS damaged app and PyQt5 devcontainer"
+  },
+  {
+    "id": "R3-support-model",
+    "reviewer": 3,
+    "topic": "Support model conductance citation examples"
+  },
+  {
+    "id": "R3-typos",
+    "reviewer": 3,
+    "topic": "Four reported typos"
+  }
+]

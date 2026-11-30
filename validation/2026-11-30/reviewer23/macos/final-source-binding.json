@@ -1,0 +1,31 @@
+{
+  "source_manifest_sha256": "cc144e93df22659b05c28a2b7d4ded6141540d921e48293236ff4056ff3c1dd8",
+  "all_passed": true,
+  "checked_unix": 1796012426.6914828,
+  "checks": [
+    {
+      "app": "DM",
+      "command": [
+        "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/bin/python",
+        "-I",
+        "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/reviewer23/macos/verify_frozen_source.py",
+        "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/reviewer23/macos/local-build617/dist/DESSiNe_DMApp.app",
+        "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/reviewer23/integrated-source",
+        "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/reviewer23/macos/final-dm-source.json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "app": "EL",
+      "command": [
+        "/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/bin/python",
+        "-I",
+        "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/reviewer23/macos/verify_frozen_source.py",
+        "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/reviewer23/macos/local-build617/dist/DESSiNe_ELApp.app",
+        "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/reviewer23/integrated-source",
+        "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/reviewer23/macos/final-el-source.json"
+      ],
+      "exit_code": 0
+    }
+  ]
+}

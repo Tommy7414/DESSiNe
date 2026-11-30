@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/reviewer23/model-provenance/derive_values.py", line 63, in <module>
+    assert selected['create_neuron_groups.tau_m_in']['value_at_core_defaults']==10.0
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

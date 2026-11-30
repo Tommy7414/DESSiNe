@@ -1,0 +1,112 @@
+[
+  {
+    "cohort": "EI=0.0, IE=0.0, BG=300",
+    "cohort_requested": 550,
+    "n_requested": 50,
+    "bootstrap_replicates": 200,
+    "valid_replicates": 0,
+    "median_contributing_trials": 47.0,
+    "median_nrmse": null,
+    "q95_nrmse": null,
+    "precision_target_met": false
+  },
+  {
+    "cohort": "EI=0.0, IE=0.0, BG=300",
+    "cohort_requested": 550,
+    "n_requested": 100,
+    "bootstrap_replicates": 200,
+    "valid_replicates": 10,
+    "median_contributing_trials": 94.0,
+    "median_nrmse": 0.6001372256416557,
+    "q95_nrmse": 0.8429662260770705,
+    "precision_target_met": false
+  },
+  {
+    "cohort": "EI=0.0, IE=0.0, BG=300",
+    "cohort_requested": 550,
+    "n_requested": 200,
+    "bootstrap_replicates": 200,
+    "valid_replicates": 175,
+    "median_contributing_trials": 189.0,
+    "median_nrmse": 0.34986780123325817,
+    "q95_nrmse": 0.6870736024109555,
+    "precision_target_met": false
+  },
+  {
+    "cohort": "EI=0.5, IE=0.5, BG=300",
+    "cohort_requested": 200,
+    "n_requested": 50,
+    "bootstrap_replicates": 200,
+    "valid_replicates": 198,
+    "median_contributing_trials": 50.0,
+    "median_nrmse": 0.04244430011305908,
+    "q95_nrmse": 0.07732983228714595,
+    "precision_target_met": true
+  },
+  {
+    "cohort": "EI=0.5, IE=0.5, BG=300",
+    "cohort_requested": 200,
+    "n_requested": 100,
+    "bootstrap_replicates": 200,
+    "valid_replicates": 200,
+    "median_contributing_trials": 100.0,
+    "median_nrmse": 0.034451251280425574,
+    "q95_nrmse": 0.055503740180621805,
+    "precision_target_met": true
+  },
+  {
+    "cohort": "EI=0.5, IE=0.5, BG=300",
+    "cohort_requested": 200,
+    "n_requested": 200,
+    "bootstrap_replicates": 200,
+    "valid_replicates": 200,
+    "median_contributing_trials": 200.0,
+    "median_nrmse": 0.02340819936601119,
+    "q95_nrmse": 0.039483373478297674,
+    "precision_target_met": true
+  },
+  {
+    "cohort": "EI=1.25, IE=0, BG=300",
+    "cohort_requested": 50,
+    "n_requested": 50,
+    "bootstrap_replicates": 200,
+    "valid_replicates": 5,
+    "median_contributing_trials": 34.0,
+    "median_nrmse": 0.06074834792468846,
+    "q95_nrmse": 0.09892339283480922,
+    "precision_target_met": false
+  },
+  {
+    "cohort": "EI=1.25, IE=1.25, BG=300",
+    "cohort_requested": 700,
+    "n_requested": 50,
+    "bootstrap_replicates": 200,
+    "valid_replicates": 37,
+    "median_contributing_trials": 31.0,
+    "median_nrmse": 0.044557755791273246,
+    "q95_nrmse": 0.06007260258823979,
+    "precision_target_met": false
+  },
+  {
+    "cohort": "EI=1.25, IE=1.25, BG=300",
+    "cohort_requested": 700,
+    "n_requested": 100,
+    "bootstrap_replicates": 200,
+    "valid_replicates": 190,
+    "median_contributing_trials": 61.0,
+    "median_nrmse": 0.045952247770101776,
+    "q95_nrmse": 0.0823916663251794,
+    "precision_target_met": true
+  },
+  {
+    "cohort": "EI=1.25, IE=1.25, BG=300",
+    "cohort_requested": 700,
+    "n_requested": 200,
+    "bootstrap_replicates": 200,
+    "valid_replicates": 200,
+    "median_contributing_trials": 121.0,
+    "median_nrmse": 0.03193973053714076,
+    "q95_nrmse": 0.05727766438095922,
+    "precision_target_met": true
+  }
+]

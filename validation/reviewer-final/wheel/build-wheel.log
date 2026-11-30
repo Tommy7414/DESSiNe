@@ -1,0 +1,9 @@
+Processing /var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/build-source
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: dessine
+  Building wheel for dessine (pyproject.toml): started
+  Building wheel for dessine (pyproject.toml): finished with status 'done'
+  Created wheel for dessine: filename=dessine-1.2.4-py3-none-any.whl size=5061597 sha256=4990af53bcbe42e3b2fae8de01528a98e4fdc9fa7087416a34acb341cccdc26f
+  Stored in directory: /private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/pip-cache/wheels/60/3d/81/c007ba95940b9f9d8c2fdd4b5f0438433a0419009f37966f59
+Successfully built dessine

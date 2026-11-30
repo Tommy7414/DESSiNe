@@ -1,0 +1,31 @@
+Looking in links: /var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/wheelhouse
+Processing /Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/submission-release/wheel/dessine-1.2.4-py3-none-any.whl
+Processing /var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/wheelhouse/Brian2-2.9.0-cp311-cp311-macosx_11_0_arm64.whl (from dessine==1.2.4)
+Processing /var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/wheelhouse/cycler-0.12.1-py3-none-any.whl (from dessine==1.2.4)
+Processing /var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/wheelhouse/Cython-3.2.4-cp311-cp311-macosx_11_0_arm64.whl (from dessine==1.2.4)
+Processing /var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/wheelhouse/filelock-3.18.0-py3-none-any.whl (from dessine==1.2.4)
+Processing /var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/wheelhouse/matplotlib-3.10.5-cp311-cp311-macosx_11_0_arm64.whl (from dessine==1.2.4)
+Processing /var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/wheelhouse/more_itertools-10.8.0-py3-none-any.whl (from dessine==1.2.4)
+Processing /var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/wheelhouse/numpy-2.3.1-cp311-cp311-macosx_14_0_arm64.whl (from dessine==1.2.4)
+Processing /var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/wheelhouse/pandas-2.3.3-cp311-cp311-macosx_11_0_arm64.whl (from dessine==1.2.4)
+Processing /var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/wheelhouse/pyparsing-3.2.3-py3-none-any.whl (from dessine==1.2.4)
+Processing /var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/wheelhouse/PyQt5-5.15.11-cp38-abi3-macosx_11_0_arm64.whl (from dessine==1.2.4)
+Processing /var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/wheelhouse/scipy-1.16.1-cp311-cp311-macosx_14_0_arm64.whl (from dessine==1.2.4)
+Processing /var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/wheelhouse/sympy-1.14.0-py3-none-any.whl (from Brian2==2.9.0->dessine==1.2.4)
+Processing /var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/wheelhouse/Jinja2-3.1.6-py3-none-any.whl (from Brian2==2.9.0->dessine==1.2.4)
+Requirement already satisfied: setuptools>=61 in /private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv/lib/python3.11/site-packages (from Brian2==2.9.0->dessine==1.2.4) (80.9.0)
+Processing /var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/wheelhouse/packaging-26.4-py3-none-any.whl (from Brian2==2.9.0->dessine==1.2.4)
+Processing /var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/wheelhouse/contourpy-1.3.3-cp311-cp311-macosx_11_0_arm64.whl (from matplotlib==3.10.5->dessine==1.2.4)
+Processing /var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/wheelhouse/fonttools-4.69.1-cp311-cp311-macosx_10_9_universal2.whl (from matplotlib==3.10.5->dessine==1.2.4)
+Processing /var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/wheelhouse/kiwisolver-1.5.1-cp311-cp311-macosx_11_0_arm64.whl (from matplotlib==3.10.5->dessine==1.2.4)
+Processing /var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/wheelhouse/pillow-13.0.0-cp311-cp311-macosx_11_0_arm64.whl (from matplotlib==3.10.5->dessine==1.2.4)
+Processing /var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/wheelhouse/python_dateutil-4.0.0-py3-none-any.whl (from matplotlib==3.10.5->dessine==1.2.4)
+Processing /var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/wheelhouse/pytz-2026.6-py3-none-any.whl (from pandas==2.3.3->dessine==1.2.4)
+Processing /var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/wheelhouse/tzdata-2026.6-py3-none-any.whl (from pandas==2.3.3->dessine==1.2.4)
+Processing /var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/wheelhouse/PyQt5_sip-12.20.1-cp311-cp311-macosx_10_9_universal2.whl (from PyQt5==5.15.11->dessine==1.2.4)
+Processing /var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/wheelhouse/PyQt5_Qt5-5.15.19-py3-none-macosx_11_0_arm64.whl (from PyQt5==5.15.11->dessine==1.2.4)
+Processing /var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/wheelhouse/MarkupSafe-3.0.4-cp311-cp311-macosx_11_0_arm64.whl (from jinja2>=2.7->Brian2==2.9.0->dessine==1.2.4)
+Processing /var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/wheelhouse/mpmath-1.3.0-py3-none-any.whl (from sympy>=1.2->Brian2==2.9.0->dessine==1.2.4)
+Installing collected packages: pytz, PyQt5-Qt5, mpmath, tzdata, sympy, PyQt5-sip, pyparsing, pillow, packaging, numpy, more-itertools, MarkupSafe, kiwisolver, fonttools, filelock, Cython, cycler, scipy, python-dateutil, PyQt5, jinja2, contourpy, pandas, matplotlib, Brian2, dessine
+
+Successfully installed Brian2-2.9.0 Cython-3.2.4 MarkupSafe-3.0.4 PyQt5-5.15.11 PyQt5-Qt5-5.15.19 PyQt5-sip-12.20.1 contourpy-1.3.3 cycler-0.12.1 dessine-1.2.4 filelock-3.18.0 fonttools-4.69.1 jinja2-3.1.6 kiwisolver-1.5.1 matplotlib-3.10.5 more-itertools-10.8.0 mpmath-1.3.0 numpy-2.3.1 packaging-26.4 pandas-2.3.3 pillow-13.0.0 pyparsing-3.2.3 python-dateutil-4.0.0 pytz-2026.6 scipy-1.16.1 sympy-1.14.0 tzdata-2026.6

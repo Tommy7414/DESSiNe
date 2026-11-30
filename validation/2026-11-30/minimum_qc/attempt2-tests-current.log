@@ -1,0 +1,26 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.11.13, pytest-9.2.0, pluggy-1.7.0
+rootdir: /Users/Jer_ry/Desktop/DESSiNe test for Codex
+configfile: pytest.ini
+testpaths: tests
+plugins: cov-7.1.0
+collected 84 items
+
+tests/test_cli.py .                                                      [  1%]
+tests/test_csv_and_figure_mapping.py ..                                  [  3%]
+tests/test_experiment.py .......                                         [ 11%]
+tests/test_legacy_alignment.py ...                                       [ 15%]
+tests/test_missing_summaries.py .....                                    [ 21%]
+tests/test_numerical_analysis.py ..................                      [ 42%]
+tests/test_pipeline_io.py ........                                       [ 52%]
+tests/test_production_adapters.py ..........                             [ 64%]
+tests/test_reuse_workflow.py ...........                                 [ 77%]
+tests/test_scientific_reporting.py ...............                       [ 95%]
+tests/test_simulation.py ....                                            [100%]
+
+- generated xml file: /Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/minimum_qc/tests-current.xml -
+================================ tests coverage ================================
+______________ coverage: platform darwin, python 3.11.13-final-0 _______________
+
+Coverage XML written to file /Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/minimum_qc/coverage-current.xml
+======================== 84 passed in 151.13s (0:02:31) ========================

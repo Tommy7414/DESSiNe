@@ -1,0 +1,100 @@
+{
+  "brian2_version": "2.9.0",
+  "installed_source": "/opt/homebrew/lib/python3.11/site-packages/brian2/input/poissoninput.py",
+  "installed_source_sha256": "4b5fbec96fe949975e1c57009b7bfe5c487bdf20f7ce4da726688a1a0236e71e",
+  "official_source": "https://brian2.readthedocs.io/en/2.9.0/_modules/brian2/input/poissoninput.html",
+  "construction_only_no_new_network_simulation": true,
+  "inputs": [
+    {
+      "dt_ms": 0.1,
+      "rate_hz": 2400.0,
+      "N": 1,
+      "event_probability_per_input_per_step": 0.24,
+      "count_mean_per_second": 2400.0,
+      "count_variance_per_second": 1824.0,
+      "variance_over_exact_poisson": 0.76
+    },
+    {
+      "dt_ms": 0.1,
+      "rate_hz": 1200.0,
+      "N": 1,
+      "event_probability_per_input_per_step": 0.12,
+      "count_mean_per_second": 1200.0,
+      "count_variance_per_second": 1056.0,
+      "variance_over_exact_poisson": 0.88
+    },
+    {
+      "dt_ms": 0.1,
+      "rate_hz": 1200.0,
+      "N": 1,
+      "event_probability_per_input_per_step": 0.12,
+      "count_mean_per_second": 1200.0,
+      "count_variance_per_second": 1056.0,
+      "variance_over_exact_poisson": 0.88
+    },
+    {
+      "dt_ms": 0.1,
+      "rate_hz": 2400.0,
+      "N": 1,
+      "event_probability_per_input_per_step": 0.24,
+      "count_mean_per_second": 2400.0,
+      "count_variance_per_second": 1824.0,
+      "variance_over_exact_poisson": 0.76
+    },
+    {
+      "dt_ms": 0.1,
+      "rate_hz": 1200.0,
+      "N": 1,
+      "event_probability_per_input_per_step": 0.12,
+      "count_mean_per_second": 1200.0,
+      "count_variance_per_second": 1056.0,
+      "variance_over_exact_poisson": 0.88
+    },
+    {
+      "dt_ms": 0.05,
+      "rate_hz": 1200.0,
+      "N": 1,
+      "event_probability_per_input_per_step": 0.06,
+      "count_mean_per_second": 1200.0,
+      "count_variance_per_second": 1128.0,
+      "variance_over_exact_poisson": 0.94
+    },
+    {
+      "dt_ms": 0.05,
+      "rate_hz": 2400.0,
+      "N": 1,
+      "event_probability_per_input_per_step": 0.12,
+      "count_mean_per_second": 2400.0,
+      "count_variance_per_second": 2112.0,
+      "variance_over_exact_poisson": 0.88
+    },
+    {
+      "dt_ms": 0.05,
+      "rate_hz": 1200.0,
+      "N": 1,
+      "event_probability_per_input_per_step": 0.06,
+      "count_mean_per_second": 1200.0,
+      "count_variance_per_second": 1128.0,
+      "variance_over_exact_poisson": 0.94
+    },
+    {
+      "dt_ms": 0.05,
+      "rate_hz": 1200.0,
+      "N": 1,
+      "event_probability_per_input_per_step": 0.06,
+      "count_mean_per_second": 1200.0,
+      "count_variance_per_second": 1128.0,
+      "variance_over_exact_poisson": 0.94
+    },
+    {
+      "dt_ms": 0.05,
+      "rate_hz": 2400.0,
+      "N": 1,
+      "event_probability_per_input_per_step": 0.12,
+      "count_mean_per_second": 2400.0,
+      "count_variance_per_second": 2112.0,
+      "variance_over_exact_poisson": 0.88
+    }
+  ],
+  "interpretation": "For the implemented N=1 Binomial(N,rate*dt) input, halving dt changes count variance as well as Euler error. This is a discretization diagnostic, not a demonstrated sole cause of behavioral differences."
+}

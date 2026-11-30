@@ -1,0 +1,215 @@
+{
+  "source_root": "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN",
+  "python": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/bin/python",
+  "platform": "macOS-14.4.1-arm64-arm-64bit",
+  "architecture": "arm64",
+  "started_utc": "2026-11-30T15:57:52.438040+00:00",
+  "inputs_before": {
+    "pyinstaller/DESSiNe_DMApp.spec": "f9655b6088ea8d33e718cd95f47e8cbd42b7e5ee564f6a611d7db7b778b2b48d",
+    "pyinstaller/DESSiNe_ELApp.spec": "c57d62155c763a465db286d5afe62d9bd476847ec6c3397e8df7a8ffac9cfd47",
+    "pyinstaller/requirements-build.txt": "beb7091c306a7b3351f87d9ccf073110d3f0a10a1cadfed2c50fe22800b4a9a7",
+    "pyproject.toml": "83cf8950d214698a8c46b30560bf6a94c33fc9b7572d4601886b8e6a9bb14807",
+    "requirements.txt": "5f3252ecb093ace8ef5a4022746f84e098b06e9f186c0a6d5c2fea9437c24ff6",
+    "src/dessine/.DS_Store": "3f01c4137c5c619957adc240c86faf922bf449a372ebde8284674ea098ee3207",
+    "src/dessine/__init__.py": "4019495e063b1f4f0c4d286801c4862f419feead9cb43e1d49e20c891025ab52",
+    "src/dessine/apps/DESSiNe_DM.py": "d687599268502b127bac84df20f71746255197fe1ef5f82d008bec94e0af1fe0",
+    "src/dessine/apps/DESSiNe_EL.py": "537159c16a59815dd79de2d47ae57c74a063909bfecfbe7969547fa79cdaf305",
+    "src/dessine/apps/__init__.py": "f087e5702a1cdb18f27c56bff061f531aecde20ca2d6452231e4846d6c10b3ea",
+    "src/dessine/assets/.DS_Store": "93db97d17a1bb03570a06587cba635d0f96cc2ae3410bd808f284905dd3133cf",
+    "src/dessine/assets/ico/dessine_dm.ico": "4cc0a913df68eb918d48a1cbbcbec7064dc5aa9026a28ac48318569b6231a646",
+    "src/dessine/assets/ico/dessine_el.ico": "58fd39ca296a767de4ea801eeede04e062f5dd747728dc31446db48bc4f4ff0e",
+    "src/dessine/assets/icons/dessine_dm.icns": "4cc0a913df68eb918d48a1cbbcbec7064dc5aa9026a28ac48318569b6231a646",
+    "src/dessine/assets/icons/dessine_el.icns": "58fd39ca296a767de4ea801eeede04e062f5dd747728dc31446db48bc4f4ff0e",
+    "src/dessine/assets/images/DESSiNe_DM.PNG": "4cc0a913df68eb918d48a1cbbcbec7064dc5aa9026a28ac48318569b6231a646",
+    "src/dessine/assets/images/DESSiNe_EL.PNG": "58fd39ca296a767de4ea801eeede04e062f5dd747728dc31446db48bc4f4ff0e",
+    "src/dessine/core/__init__.py": "6e453882704d0fceab683fa4905ca2a9955723c27dab54de85f680dd04b7475a",
+    "src/dessine/core/data_generator.py": "867a7465404f0e3a72f94a5df0a4aef607c995154820d79b27d508e5d25da781",
+    "src/dessine/core/functions.py": "e82b68f6a5d76992489eb6a9f9200af29eb0acffb69a72ac15ca80996de57ab4",
+    "src/dessine/core/network_set.py": "ec895ae7d093682751f8116efb89db329d3086ec354d3181cc32c1ff65f1efee",
+    "src/dessine/core/plot_func.py": "93ec763d65b2bac21d4e9e359ebf2ca1704d425a4d8c39a1e8d5659cc943aa59",
+    "src/dessine/core/validation_analysis.py": "6d655e73c896fde0577a958476b583ada3586e3874e2590c00b8deaa6a609f17",
+    "src/dessine/validation/__init__.py": "17fe0ca797134df0dfb9709beb333e3770379de00d9e9e7100f8e57fa16b5b71",
+    "src/dessine/validation/__main__.py": "62300daae518af28e17f9b57c51e02512138d849787adcffb9521a03252bb00b",
+    "src/dessine/validation/alignment_audit.py": "189507802968d0ede07ee32906528d7e648a214102916cae6b0bb310a00e3509",
+    "src/dessine/validation/audit.py": "cb6ed32f9dcefc94d70a018a7a416a7b092c96ae54db96e89b9e32abc6cc6f76",
+    "src/dessine/validation/data_io.py": "bfa7e08587a38730f648f19daaf79b345eee266910e3af016fd89279301c0b23",
+    "src/dessine/validation/experiment.py": "57d296c65a5e53cc1b30e240bf37d2c2109fe4c646e944591889c8d88289dfa9",
+    "src/dessine/validation/report.py": "3fce8fc48c58484065883fadfc519c7d8773479cadd0788c2fd5b8422ade7e1c",
+    "src/dessine/validation/report_documents.py": "fa6239dadefc6d98d835c9790e1d5894a264005ece0467495f79ff078035c10c",
+    "src/dessine/validation/simulation.py": "06dc3804a37a15b9a1facb7b636d73d8cf8ecf76870d1b9236e82b1727145ff5"
+  },
+  "commands": [
+    {
+      "argv": [
+        "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/bin/python",
+        "-I",
+        "-m",
+        "PyInstaller",
+        "--clean",
+        "--noconfirm",
+        "--distpath",
+        "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/submission-release/macos/dist",
+        "--workpath",
+        "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/submission-release/macos/work/DM",
+        "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/pyinstaller/DESSiNe_DMApp.spec"
+      ],
+      "label": "build-DM",
+      "exit_code": 0
+    },
+    {
+      "argv": [
+        "codesign",
+        "--verify",
+        "--deep",
+        "--strict",
+        "--verbose=2",
+        "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/submission-release/macos/dist/DESSiNe_DMApp.app"
+      ],
+      "label": "signature-DM",
+      "exit_code": 0
+    },
+    {
+      "argv": [
+        "ditto",
+        "-c",
+        "-k",
+        "--sequesterRsrc",
+        "--keepParent",
+        "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/submission-release/macos/dist/DESSiNe_DMApp.app",
+        "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/submission-release/macos/release/DESSiNe_DMApp-macos-arm64-adhoc.zip"
+      ],
+      "label": "archive-DM",
+      "exit_code": 0
+    },
+    {
+      "argv": [
+        "ditto",
+        "-x",
+        "-k",
+        "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/submission-release/macos/release/DESSiNe_DMApp-macos-arm64-adhoc.zip",
+        "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/submission-release/macos/roundtrip/DM"
+      ],
+      "label": "extract-DM",
+      "exit_code": 0
+    },
+    {
+      "argv": [
+        "codesign",
+        "--verify",
+        "--deep",
+        "--strict",
+        "--verbose=2",
+        "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/submission-release/macos/roundtrip/DM/DESSiNe_DMApp.app"
+      ],
+      "label": "roundtrip-signature-DM",
+      "exit_code": 0
+    },
+    {
+      "argv": [
+        "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/bin/python",
+        "-I",
+        "-m",
+        "PyInstaller",
+        "--clean",
+        "--noconfirm",
+        "--distpath",
+        "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/submission-release/macos/dist",
+        "--workpath",
+        "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/submission-release/macos/work/EL",
+        "/Users/Jer_ry/Documents/\u795e\u7d93\u751f\u7269\u5b78/\u795e\u7d93\u8a08\u7b97/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/pyinstaller/DESSiNe_ELApp.spec"
+      ],
+      "label": "build-EL",
+      "exit_code": 0
+    },
+    {
+      "argv": [
+        "codesign",
+        "--verify",
+        "--deep",
+        "--strict",
+        "--verbose=2",
+        "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/submission-release/macos/dist/DESSiNe_ELApp.app"
+      ],
+      "label": "signature-EL",
+      "exit_code": 0
+    },
+    {
+      "argv": [
+        "ditto",
+        "-c",
+        "-k",
+        "--sequesterRsrc",
+        "--keepParent",
+        "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/submission-release/macos/dist/DESSiNe_ELApp.app",
+        "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/submission-release/macos/release/DESSiNe_ELApp-macos-arm64-adhoc.zip"
+      ],
+      "label": "archive-EL",
+      "exit_code": 0
+    },
+    {
+      "argv": [
+        "ditto",
+        "-x",
+        "-k",
+        "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/submission-release/macos/release/DESSiNe_ELApp-macos-arm64-adhoc.zip",
+        "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/submission-release/macos/roundtrip/EL"
+      ],
+      "label": "extract-EL",
+      "exit_code": 0
+    },
+    {
+      "argv": [
+        "codesign",
+        "--verify",
+        "--deep",
+        "--strict",
+        "--verbose=2",
+        "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/submission-release/macos/roundtrip/EL/DESSiNe_ELApp.app"
+      ],
+      "label": "roundtrip-signature-EL",
+      "exit_code": 0
+    }
+  ],
+  "signing_scope": "ad-hoc bundle integrity only; no Developer ID or notarization claimed",
+  "status": "complete",
+  "inputs_after": {
+    "pyinstaller/DESSiNe_DMApp.spec": "f9655b6088ea8d33e718cd95f47e8cbd42b7e5ee564f6a611d7db7b778b2b48d",
+    "pyinstaller/DESSiNe_ELApp.spec": "c57d62155c763a465db286d5afe62d9bd476847ec6c3397e8df7a8ffac9cfd47",
+    "pyinstaller/requirements-build.txt": "beb7091c306a7b3351f87d9ccf073110d3f0a10a1cadfed2c50fe22800b4a9a7",
+    "pyproject.toml": "83cf8950d214698a8c46b30560bf6a94c33fc9b7572d4601886b8e6a9bb14807",
+    "requirements.txt": "5f3252ecb093ace8ef5a4022746f84e098b06e9f186c0a6d5c2fea9437c24ff6",
+    "src/dessine/.DS_Store": "3f01c4137c5c619957adc240c86faf922bf449a372ebde8284674ea098ee3207",
+    "src/dessine/__init__.py": "4019495e063b1f4f0c4d286801c4862f419feead9cb43e1d49e20c891025ab52",
+    "src/dessine/apps/DESSiNe_DM.py": "d687599268502b127bac84df20f71746255197fe1ef5f82d008bec94e0af1fe0",
+    "src/dessine/apps/DESSiNe_EL.py": "537159c16a59815dd79de2d47ae57c74a063909bfecfbe7969547fa79cdaf305",
+    "src/dessine/apps/__init__.py": "f087e5702a1cdb18f27c56bff061f531aecde20ca2d6452231e4846d6c10b3ea",
+    "src/dessine/assets/.DS_Store": "93db97d17a1bb03570a06587cba635d0f96cc2ae3410bd808f284905dd3133cf",
+    "src/dessine/assets/ico/dessine_dm.ico": "4cc0a913df68eb918d48a1cbbcbec7064dc5aa9026a28ac48318569b6231a646",
+    "src/dessine/assets/ico/dessine_el.ico": "58fd39ca296a767de4ea801eeede04e062f5dd747728dc31446db48bc4f4ff0e",
+    "src/dessine/assets/icons/dessine_dm.icns": "4cc0a913df68eb918d48a1cbbcbec7064dc5aa9026a28ac48318569b6231a646",
+    "src/dessine/assets/icons/dessine_el.icns": "58fd39ca296a767de4ea801eeede04e062f5dd747728dc31446db48bc4f4ff0e",
+    "src/dessine/assets/images/DESSiNe_DM.PNG": "4cc0a913df68eb918d48a1cbbcbec7064dc5aa9026a28ac48318569b6231a646",
+    "src/dessine/assets/images/DESSiNe_EL.PNG": "58fd39ca296a767de4ea801eeede04e062f5dd747728dc31446db48bc4f4ff0e",
+    "src/dessine/core/__init__.py": "6e453882704d0fceab683fa4905ca2a9955723c27dab54de85f680dd04b7475a",
+    "src/dessine/core/data_generator.py": "867a7465404f0e3a72f94a5df0a4aef607c995154820d79b27d508e5d25da781",
+    "src/dessine/core/functions.py": "e82b68f6a5d76992489eb6a9f9200af29eb0acffb69a72ac15ca80996de57ab4",
+    "src/dessine/core/network_set.py": "ec895ae7d093682751f8116efb89db329d3086ec354d3181cc32c1ff65f1efee",
+    "src/dessine/core/plot_func.py": "93ec763d65b2bac21d4e9e359ebf2ca1704d425a4d8c39a1e8d5659cc943aa59",
+    "src/dessine/core/validation_analysis.py": "6d655e73c896fde0577a958476b583ada3586e3874e2590c00b8deaa6a609f17",
+    "src/dessine/validation/__init__.py": "17fe0ca797134df0dfb9709beb333e3770379de00d9e9e7100f8e57fa16b5b71",
+    "src/dessine/validation/__main__.py": "62300daae518af28e17f9b57c51e02512138d849787adcffb9521a03252bb00b",
+    "src/dessine/validation/alignment_audit.py": "189507802968d0ede07ee32906528d7e648a214102916cae6b0bb310a00e3509",
+    "src/dessine/validation/audit.py": "cb6ed32f9dcefc94d70a018a7a416a7b092c96ae54db96e89b9e32abc6cc6f76",
+    "src/dessine/validation/data_io.py": "bfa7e08587a38730f648f19daaf79b345eee266910e3af016fd89279301c0b23",
+    "src/dessine/validation/experiment.py": "57d296c65a5e53cc1b30e240bf37d2c2109fe4c646e944591889c8d88289dfa9",
+    "src/dessine/validation/report.py": "3fce8fc48c58484065883fadfc519c7d8773479cadd0788c2fd5b8422ade7e1c",
+    "src/dessine/validation/report_documents.py": "fa6239dadefc6d98d835c9790e1d5894a264005ece0467495f79ff078035c10c",
+    "src/dessine/validation/simulation.py": "06dc3804a37a15b9a1facb7b636d73d8cf8ecf76870d1b9236e82b1727145ff5"
+  },
+  "inputs_unchanged": true,
+  "finished_utc": "2026-11-30T16:00:35.128158+00:00",
+  "archive_sha256": {
+    "DESSiNe_ELApp-macos-arm64-adhoc.zip": "4ed4a24e31530c7f33ade53e4bfc4c7abbacf96b07b87c1d5ed4f0f5032976bd",
+    "DESSiNe_DMApp-macos-arm64-adhoc.zip": "edead8967b0797e6f8319b7e02669af8ea3f5b6ffab23279514c9c8ffd561c73"
+  }
+}

@@ -1,0 +1,14 @@
+Proposed response to Reviewer 1 — Quality Control
+Use after incorporating the supplied manuscript replacement text and attaching the evidence.
+
+Thank you for this comment. We agree that functional demonstrations alone do not establish numerical or scientific validity. The revised QC section separates the four functional checks from Example Usage and provides automated tests, sampling analyses, and a model-benchmark table.
+
+The local suite passed 87 tests, including analytic drift/potential references, decision-time and no-decision definitions, data compatibility, alignment, and short Brian2 simulations. JUnit results, coverage scope and tested-source hashes are supplied. A Numerical QC workflow is provided; a successful remote run of this revised suite has not yet been verified.
+
+Existing archived data quantify sampling sensitivity. At the existing practical criterion, the EI=IE=1.25 cohort met the target at requested bootstrap sizes of 100 and 200 (95th-percentile NRMSE 0.082 and 0.057), whereas the unselective cohort did not meet it at 200 (0.687). These are errors against a finite, overlapping reference, not proof of convergence or a universal minimum trial count. Bin-width, lag and state-support sensitivity are reported separately.
+
+A held-out 360-trial confirmation showed the expected descriptive accuracy and decision-time trends with increasing positive evidence. Selective-inhibition efficiency improvement was not reproduced; the time-dependent attractor interpretation remained unresolved. BSI modulation is not claimed as validated.
+
+We also report substantial timestep sensitivity: halving dt increased zero-evidence mean decision time by approximately 29% and 35%. A one-seed fixed-input diagnostic did not eliminate sensitivity in the mapped-selective condition. Consequently, we do not claim whole-network numerical convergence. Poisson-input discretization and the NMDA equation/voltage convention are explicitly documented as limitations.
+
+These additions support specified numerical components and configuration-specific qualitative behavior. They do not establish full quantitative replication of Wang et al. or Liu et al.; the corresponding claims have been narrowed accordingly.

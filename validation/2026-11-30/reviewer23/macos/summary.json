@@ -1,0 +1,114 @@
+{
+  "checked_utc": "2026-11-29T20:14:54.516537+00:00",
+  "platform": {
+    "macOS": "14.4.1",
+    "build": "23E224",
+    "architecture": "arm64",
+    "python": "3.11.13",
+    "PyInstaller": "6.17.0",
+    "hooks": "2026.10"
+  },
+  "most_likely_cause": "The official release ZIP procedure damages macOS bundle structure by dereferencing or omitting symbolic links.",
+  "confidence": "High for the verified v1.2.3 artifact defect and controlled packaging reproducer; the reviewer exact artifact/OS sequence remains unverified.",
+  "official_release": {
+    "source": "https://github.com/Tommy7414/DESSiNe/releases/download/v1.2.3/DESSiNe_ELApp-macos.zip",
+    "release_tag": "v1.2.3",
+    "release_commit": "c69332279d0f73f8f5fe632d5fdf9c248db6ba2e",
+    "expected_digest": "sha256:f491293c81600e8a3c38b983836d5b1e83d49dc3371abefa438c758bc03dce9c",
+    "sha256": "f491293c81600e8a3c38b983836d5b1e83d49dc3371abefa438c758bc03dce9c",
+    "size_bytes": 127021979,
+    "entry_count": 1917,
+    "symlink_entries": [],
+    "framework_version_entries": [
+      "DESSiNe_ELApp.app/Contents/Frameworks/Python.framework/Python",
+      "DESSiNe_ELApp.app/Contents/Frameworks/Python.framework/Versions/3.11/Python",
+      "DESSiNe_ELApp.app/Contents/Frameworks/Python.framework/Versions/3.11/_CodeSignature/CodeResources",
+      "DESSiNe_ELApp.app/Contents/Frameworks/Python.framework/Versions/3.11/Resources/Info.plist"
+    ]
+  },
+  "apps": {
+    "DM": {
+      "bundle": "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/reviewer23/macos/local-build617/dist/DESSiNe_DMApp.app",
+      "symlink_count": 268,
+      "broken_symlinks": [],
+      "checks": {
+        "system": 0,
+        "info": 0,
+        "architecture": 0,
+        "signature-detail": 0,
+        "signature-verify": 0,
+        "gatekeeper": 3,
+        "distribution-policy": 70,
+        "stapler": 65,
+        "quarantine": 1
+      },
+      "archive": {
+        "method": "ditto",
+        "archive": "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/reviewer23/macos/archive-dm617/DESSiNe_DMApp-ditto.zip",
+        "sha256": "fb4d6c1271a5b5ddef70861a4044a1b7feabfe53d456627adfb5c6252325fe1b",
+        "size_bytes": 93021935,
+        "zip_symlink_count": 268,
+        "original_symlink_count": 268,
+        "extracted_symlink_count": 268,
+        "links_identical": true,
+        "strict_signature_exit": 0
+      },
+      "packaged_source_and_assets_match": true,
+      "project_modules_compared": 6,
+      "declared_assets_compared": 6,
+      "native_launch": {
+        "running_before_cleanup": true,
+        "pid_owned_window_count": 5,
+        "cleanup_complete": true
+      }
+    },
+    "EL": {
+      "bundle": "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/reviewer23/macos/local-build617/dist/DESSiNe_ELApp.app",
+      "symlink_count": 268,
+      "broken_symlinks": [],
+      "checks": {
+        "system": 0,
+        "info": 0,
+        "architecture": 0,
+        "signature-detail": 0,
+        "signature-verify": 0,
+        "gatekeeper": 3,
+        "distribution-policy": 70,
+        "stapler": 65,
+        "quarantine": 1
+      },
+      "archive": {
+        "method": "ditto",
+        "archive": "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/reviewer23/macos/archive-el617/DESSiNe_ELApp-ditto.zip",
+        "sha256": "adbd7b88053b441e7045de158e9def755aeffc5d69672f65a6ce7061ae1920dc",
+        "size_bytes": 92514977,
+        "zip_symlink_count": 268,
+        "original_symlink_count": 268,
+        "extracted_symlink_count": 268,
+        "links_identical": true,
+        "strict_signature_exit": 0
+      },
+      "packaged_source_and_assets_match": true,
+      "project_modules_compared": 8,
+      "declared_assets_compared": 6,
+      "native_launch": {
+        "running_before_cleanup": true,
+        "pid_owned_window_count": 6,
+        "cleanup_complete": true
+      }
+    }
+  },
+  "notarization_status": "Not complete. Both new apps are ad-hoc signed, lack TeamIdentifier, fail Gatekeeper assessment and lack a stapled notary ticket.",
+  "next_gate": "Authorized maintainer Developer ID signing/notarization; browser download and Finder launch of final signed release on a clean compatible Mac.",
+  "existing_dist_modified": false,
+  "remote_workflow_run": "Not run by this work; prepared locally only.",
+  "global_packages_modified": false,
+  "workflow": {
+    "standalone_gate": ".github/workflows/macos-bundle-check.yml",
+    "official_release_patch": "pyinstaller/official-release-workflow.patch",
+    "official_patch_validation": "validation/2026-11-30/reviewer23/macos/workflow-validation.json",
+    "official_events_matrix_release_job_preserved": true,
+    "pushed_or_executed_remotely": false
+  },
+  "source_binding_rechecked_utc": "2026-11-30T03:59:26.705001+00:00"
+}

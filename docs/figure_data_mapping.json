@@ -1,0 +1,444 @@
+{
+  "mapping_version": 1,
+  "review_basis": {
+    "reviewed_pdf": {
+      "path": "/Users/Jer_ry/Desktop/DESSiNe_main_0313_v2_2.pdf",
+      "sha256": "1ab68de963d65f32b456f4d703ee9663862f640207e6193f7d667b5d561f9f13",
+      "physical_page_count": 10,
+      "two_manuscript_pages_per_physical_page": true
+    },
+    "source_tex": {
+      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/paper_tex/main.tex",
+      "sha256": "08281084c5dc2ceaabc62c0a9cf14518ed7669e64ead6c0a12e88b26a8997b19"
+    },
+    "source_pdf": {
+      "path": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/paper_tex/DESSiNe_main_0313_v2.pdf",
+      "sha256": "3137083362cf5486dad01acfca5473ba092d85ce284b0aedf3c9aa81529e451d",
+      "page_count": 20
+    }
+  },
+  "policy": "Source images verified by PDF pixel identity; numerical source linkage remains pending, confirmed by the author on 2026-11-29. Null means unverified, not a default. No PKL filenames assigned.",
+  "figures": [
+    {
+      "figure_number": 7,
+      "source_tex_label": "fig1",
+      "source_image": {
+        "file": "Fig1_DESSiNe_EL.png",
+        "sha256": "9f1ba11521280b682e389c9569a44711faa5513ee0d7cf9fd6b625ac3f95da75",
+        "pdf_page": 7,
+        "source_pdf_page": 13,
+        "pixel_identity_verified": true
+      },
+      "source_files": [],
+      "data_status": "awaiting_author",
+      "simulation_protocol": null,
+      "parameters": {
+        "gamma_ee": null,
+        "gamma_ei": null,
+        "gamma_ie": null,
+        "gamma_ii": null,
+        "evidence_strength_percent": null,
+        "top_down": null,
+        "S": null,
+        "R": null,
+        "n_E": null,
+        "n_I": null,
+        "n_NSE": null
+      },
+      "trial_count": null,
+      "software_version": null,
+      "analysis_settings": {
+        "verified_executed_settings": null,
+        "visible_plot_observations": {
+          "panel_layout": [
+            3,
+            3
+          ],
+          "rows": [
+            "excitatory E_L/E_R",
+            "inhibitory I_L/I_R",
+            "NSE"
+          ],
+          "columns": [
+            "representative membrane trace",
+            "spike raster",
+            "population rate"
+          ],
+          "axis_labels_present": false,
+          "axis_units_present": false,
+          "phase_markers_present": false,
+          "threshold_line_present": false,
+          "post_decision_phase_independently_identifiable": false,
+          "unit_labels_supported_by_current_plot_source": {
+            "x": "Time (ms)",
+            "left_y": "Membrane potential (model units)",
+            "middle_y": "Neuron index",
+            "right_y": "Firing rate (Hz)"
+          },
+          "warning": "Source-supported labels do not establish historical run settings. Physical V/mV calibration requires author confirmation and cannot be inferred from the numerical range.",
+          "membrane_state_representation": "network_set.py declares v dimensionless (: 1); plot_data plots raw v without volt conversion",
+          "physical_membrane_calibration_verified": false
+        },
+        "visible_controls": {}
+      },
+      "author_action": "Provide the exact raw file/session identifiers, file hashes, complete run parameters and trial counts, generating software identity, and actual analysis settings. Visual parameter agreement alone is not a data-file identification.",
+      "unresolved_fields": [
+        "source_record_identifiers",
+        "source_trial_selection",
+        "historical_software_version",
+        "historical_random_seed",
+        "full_simulation_parameters",
+        "historical_analysis_parameters",
+        "actual background/stimulus-offset/postdecision event times",
+        "actual decision definition and smoothing widths",
+        "unclipped decision readout",
+        "full monitor recording or reproducible replacement",
+        "physical calibration of dimensionless membrane state before any V/mV labeling"
+      ]
+    },
+    {
+      "figure_number": 8,
+      "source_tex_label": "fig2",
+      "source_image": {
+        "file": "Fig2_DESSiNe_EL.png",
+        "sha256": "88711e0b573a97ac2bd200c9e39f6af99e76147fe4bbd9dd62503f9e523d63bc",
+        "pdf_page": 7,
+        "source_pdf_page": 13,
+        "pixel_identity_verified": true
+      },
+      "source_files": [],
+      "data_status": "awaiting_author",
+      "simulation_protocol": null,
+      "parameters": {
+        "gamma_ee": 1.25,
+        "gamma_ei": 1.25,
+        "gamma_ie": 1.25,
+        "gamma_ii": 0.0,
+        "evidence_strength_percent": 0.0,
+        "top_down": null,
+        "S": null,
+        "R": null,
+        "n_E": null,
+        "n_I": null,
+        "n_NSE": null
+      },
+      "trial_count": null,
+      "software_version": null,
+      "analysis_settings": {
+        "verified_executed_settings": null,
+        "visible_plot_observations": {
+          "panel_count": 1,
+          "curve_count": 1,
+          "linestyle": "dashed",
+          "x_label": "Delta E rate (Hz)",
+          "x_tick_range_hz": [
+            -40,
+            40
+          ],
+          "y_label": "U(x) (a.u.)",
+          "potential_reference_visible": "approximately U(0)=0",
+          "shape": "central maximum with falling edges; two bounded minima are not displayed",
+          "lag_ms": null,
+          "bin_width_hz": null
+        },
+        "visible_controls": {}
+      },
+      "author_action": "Provide the exact raw file/session identifiers, file hashes, complete run parameters and trial counts, generating software identity, and actual analysis settings. Visual parameter agreement alone is not a data-file identification.",
+      "unresolved_fields": [
+        "source_record_identifiers",
+        "source_trial_selection",
+        "historical_software_version",
+        "historical_random_seed",
+        "full_simulation_parameters",
+        "historical_analysis_parameters",
+        "lag, binning, normalization, baseline and unsupported-bin policy"
+      ]
+    },
+    {
+      "figure_number": 9,
+      "source_tex_label": "fig3",
+      "source_image": {
+        "file": "Fig3_DESSiNe_EL.png",
+        "sha256": "0c89ebbb7cf57abc145ee3398af85701fb8f4641d4ca09478734eda31eb90a46",
+        "pdf_page": 7,
+        "source_pdf_page": 14,
+        "pixel_identity_verified": true
+      },
+      "source_files": [],
+      "data_status": "awaiting_author",
+      "simulation_protocol": null,
+      "parameters": {
+        "gamma_ee": null,
+        "gamma_ei": null,
+        "gamma_ie": null,
+        "gamma_ii": null,
+        "evidence_strength_percent": null,
+        "top_down": null,
+        "S": null,
+        "R": null,
+        "n_E": null,
+        "n_I": null,
+        "n_NSE": null
+      },
+      "trial_count": null,
+      "software_version": null,
+      "analysis_settings": {
+        "verified_executed_settings": null,
+        "visible_plot_observations": {
+          "panel_count": 1,
+          "curve_count": 6,
+          "window_overlap": true,
+          "x_label": "Delta E rate (Hz)",
+          "x_tick_range_hz": [
+            -15,
+            15
+          ],
+          "y_label": "U(x) (a.u.)",
+          "boundary_control_text": "Boundary value B (integrate from x = -B):",
+          "potential_reference_visible": "near-zero left boundary; U(0) is not zero",
+          "time_origin_visible": false,
+          "monotonic_deepening_visible": false,
+          "shape": "central heights rise for second/third windows then fall",
+          "parameter_legend_present": false,
+          "GUI_controls_visible": true,
+          "alignment_claim_verified": false
+        },
+        "visible_controls": {
+          "displayed_windows_ms": [
+            [
+              650,
+              850
+            ],
+            [
+              700,
+              900
+            ],
+            [
+              750,
+              950
+            ],
+            [
+              800,
+              1000
+            ],
+            [
+              850,
+              1050
+            ],
+            [
+              900,
+              1100
+            ]
+          ],
+          "window_width_ms": 200,
+          "window_step_ms": 50,
+          "boundary_control_B": 15.0
+        }
+      },
+      "author_action": "Provide the exact raw file/session identifiers, file hashes, complete run parameters and trial counts, generating software identity, and actual analysis settings. Visual parameter agreement alone is not a data-file identification.",
+      "unresolved_fields": [
+        "source_record_identifiers",
+        "source_trial_selection",
+        "historical_software_version",
+        "historical_random_seed",
+        "full_simulation_parameters",
+        "historical_analysis_parameters",
+        "explicit alignment policy and time origin",
+        "contributing trials and increments for every window/bin",
+        "confirm whether parameter condition equals Figure 8"
+      ]
+    },
+    {
+      "figure_number": 10,
+      "source_tex_label": "fig4",
+      "source_image": {
+        "file": "Fig4_DESSiNe_EL.png",
+        "sha256": "74694d12090b7ee72e59bb240a21a702bbbcc74e9a6d8482faff4dcc0861f508",
+        "pdf_page": 7,
+        "source_pdf_page": 14,
+        "pixel_identity_verified": true
+      },
+      "source_files": [],
+      "data_status": "awaiting_author",
+      "simulation_protocol": null,
+      "parameters": {
+        "gamma_ee": null,
+        "gamma_ei": null,
+        "gamma_ie": null,
+        "gamma_ii": null,
+        "evidence_strength_percent": null,
+        "top_down": null,
+        "S": null,
+        "R": null,
+        "n_E": null,
+        "n_I": null,
+        "n_NSE": null,
+        "visible_legend_conditions": [
+          {
+            "color": "blue",
+            "gamma_ee": 1.25,
+            "gamma_ei": 1.25,
+            "gamma_ie": 1.25,
+            "gamma_ii": 0.0,
+            "evidence_strength_percent": 0.0
+          },
+          {
+            "color": "orange",
+            "gamma_ee": 1.25,
+            "gamma_ei": 0.0,
+            "gamma_ie": 0.0,
+            "gamma_ii": 0.0,
+            "evidence_strength_percent": 0.0
+          },
+          {
+            "color": "green",
+            "gamma_ee": 1.25,
+            "gamma_ei": 0.5,
+            "gamma_ie": 0.5,
+            "gamma_ii": 0.0,
+            "evidence_strength_percent": 0.0
+          }
+        ]
+      },
+      "trial_count": null,
+      "software_version": null,
+      "analysis_settings": {
+        "verified_executed_settings": null,
+        "visible_plot_observations": {
+          "panel_count": 1,
+          "curve_count": 3,
+          "linestyle": "dashed",
+          "x_label": "Delta E rate (Hz)",
+          "x_tick_range_hz": [
+            -30,
+            30
+          ],
+          "y_label": "U(x) (a.u.)",
+          "potential_reference_visible": "each curve near-zero at left boundary; positive central maxima",
+          "same_potential_reference_as_figure8": false,
+          "current_caption_wrong_crossreference": "Fig. 2 is not the full-scale Figure 8"
+        },
+        "visible_controls": {}
+      },
+      "author_action": "Provide the exact raw file/session identifiers, file hashes, complete run parameters and trial counts, generating software identity, and actual analysis settings. Visual parameter agreement alone is not a data-file identification.",
+      "unresolved_fields": [
+        "source_record_identifiers",
+        "source_trial_selection",
+        "historical_software_version",
+        "historical_random_seed",
+        "full_simulation_parameters",
+        "historical_analysis_parameters",
+        "per-curve source subsets",
+        "bound/baseline/normalization differences from Figure 8"
+      ]
+    },
+    {
+      "figure_number": 11,
+      "source_tex_label": "fig5",
+      "source_image": {
+        "file": "Fig5_DESSiNe_EL.png",
+        "sha256": "1b8e42d51d43688a2f794cf065d247529afe4517b70aebea2f8fbca92749e048",
+        "pdf_page": 8,
+        "source_pdf_page": 15,
+        "pixel_identity_verified": true
+      },
+      "source_files": [],
+      "data_status": "awaiting_author",
+      "simulation_protocol": null,
+      "parameters": {
+        "gamma_ee": null,
+        "gamma_ei": null,
+        "gamma_ie": null,
+        "gamma_ii": null,
+        "evidence_strength_percent": null,
+        "top_down": null,
+        "S": null,
+        "R": null,
+        "n_E": null,
+        "n_I": null,
+        "n_NSE": null,
+        "visible_legend_conditions": [
+          {
+            "color": "blue",
+            "gamma_ee": 1.25,
+            "gamma_ei": 0.0,
+            "gamma_ie": 0.0,
+            "gamma_ii": 0.0
+          },
+          {
+            "color": "orange",
+            "gamma_ee": 1.25,
+            "gamma_ei": 1.25,
+            "gamma_ie": 1.25,
+            "gamma_ii": 0.0
+          }
+        ]
+      },
+      "trial_count": null,
+      "software_version": null,
+      "analysis_settings": {
+        "verified_executed_settings": null,
+        "visible_plot_observations": {
+          "panel_layout": [
+            2,
+            1
+          ],
+          "group_count": 2,
+          "top_y_label": "Performance",
+          "bottom_y_label": "Reaction Time (ms)",
+          "x_label": "Evidence Strength (%)",
+          "x_scale": "logarithmic",
+          "x_tick_values_percent": [
+            1,
+            3.2,
+            6.4,
+            12.8,
+            25.6,
+            51.2,
+            100
+          ],
+          "zero_percent_marker_visible": false,
+          "smooth_performance_lines": true,
+          "RT_lines": "dashed",
+          "RT_marker": "square",
+          "RT_error_bars_present": true,
+          "error_bar_definition_verified": false,
+          "generating_route_verified": false,
+          "current_GUI_multigroup_layout_compatible": true,
+          "current_GUI_single_group_layout": "one panel with dual y-axes",
+          "standalone_script_origin_proved": false,
+          "performance_denominator_verified": false,
+          "RT_population_verified": false,
+          "RT_time_origin_verified": false,
+          "historical_baseline_RT_definition": "E_R-choice-only mean and population SD of stored RT, no background subtraction",
+          "current_RT_definition": "both-decision-side mean/SD, stimulus-relative by metadata BG_len",
+          "warning": "Definitions describe inspected source paths; neither establishes which version generated the historical PNG."
+        },
+        "visible_controls": {
+          "visible_evidence_markers_percent": [
+            3.2,
+            6.4,
+            12.8,
+            25.6,
+            51.2
+          ]
+        }
+      },
+      "author_action": "Provide the exact raw file/session identifiers, file hashes, complete run parameters and trial counts, generating software identity, and actual analysis settings. Visual parameter agreement alone is not a data-file identification.",
+      "unresolved_fields": [
+        "source_record_identifiers",
+        "source_trial_selection",
+        "historical_software_version",
+        "historical_random_seed",
+        "full_simulation_parameters",
+        "historical_analysis_parameters",
+        "requested/decided/no-decision counts per group and evidence strength",
+        "performance denominator",
+        "RT population and time origin",
+        "error-bar definition and psychometric fit settings",
+        "whether hidden zero-evidence data enter fits",
+        "exact GUI branch or standalone plotting command"
+      ]
+    }
+  ]
+}

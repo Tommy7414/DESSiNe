@@ -1,0 +1,136 @@
+{
+  "source_sha256_before": {
+    "src/dessine/apps/DESSiNe_EL.py": "8fcc10406154ed05845439c6640aa7fc944c2be6f7fee11fba202b0295b0e2e6",
+    "src/dessine/core/functions.py": "8206456cc18f2d95014d870144c635f22cd6f360b73b7cd1de9facbd81143b97",
+    "src/dessine/core/validation_analysis.py": "afb9c7e2cf33d0ccb1fa91decc393d3bc72db5bcc5b0afd092383b4cae790c81",
+    "tests/test_gui_analysis_controls.py": "5157fe2c4ba39429731de33d2442a1e7254625df36b6227b4bde67021e637414"
+  },
+  "data_files_verified": 77,
+  "settings": {
+    "lag_ms": 20.0,
+    "bin_width": 0.1,
+    "min_trials": 10,
+    "alignment": "absolute",
+    "stop_at_decision": true
+  },
+  "outputs": {
+    "public_gui_Fig8": {
+      "axes": 1,
+      "lines": [
+        1
+      ]
+    },
+    "public_gui_Fig9_B40": {
+      "axes": 1,
+      "lines": [
+        6
+      ]
+    },
+    "public_gui_Fig10_bin0p4": {
+      "axes": 1,
+      "lines": [
+        3
+      ]
+    }
+  },
+  "routes": {
+    "loaded_1_groups": {
+      "verified": true,
+      "rows": [
+        {
+          "gamma_ei": 1.25,
+          "choice": [
+            0.5023696682464455,
+            0.8451443569553806,
+            0.95625,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rt": [
+            1501.2322274881515,
+            1452.1341207349085,
+            1346.2599999999998,
+            1089.223711340206,
+            766.9040000000001,
+            495.37199999999996
+          ]
+        }
+      ]
+    },
+    "loaded_2_groups": {
+      "verified": true,
+      "rows": [
+        {
+          "gamma_ei": 0.0,
+          "choice": [
+            0.47692307692307695,
+            0.7368421052631579,
+            0.9217687074829932,
+            0.9966666666666667,
+            1.0,
+            1.0
+          ],
+          "rt": [
+            592.2226923076923,
+            576.6325187969925,
+            531.2129251700682,
+            470.16233333333327,
+            367.89,
+            270.2246666666666
+          ]
+        },
+        {
+          "gamma_ei": 1.25,
+          "choice": [
+            0.5023696682464455,
+            0.8451443569553806,
+            0.95625,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rt": [
+            1501.2322274881515,
+            1452.1341207349085,
+            1346.2599999999998,
+            1089.223711340206,
+            766.9040000000001,
+            495.37199999999996
+          ]
+        }
+      ]
+    },
+    "live_both_sides_and_deadline": {
+      "verified": true,
+      "BG_len_ms": 300,
+      "deadline_ms": 400,
+      "p_right": 0.5,
+      "mean_rt_ms": 200.0,
+      "sd_rt_ms": 100.0
+    }
+  },
+  "window_200ms_B15_reference_agrees": true,
+  "coarse_0p4_reference_agrees": true,
+  "source_sha256_after": {
+    "src/dessine/apps/DESSiNe_EL.py": "8fcc10406154ed05845439c6640aa7fc944c2be6f7fee11fba202b0295b0e2e6",
+    "src/dessine/core/functions.py": "8206456cc18f2d95014d870144c635f22cd6f360b73b7cd1de9facbd81143b97",
+    "src/dessine/core/validation_analysis.py": "afb9c7e2cf33d0ccb1fa91decc393d3bc72db5bcc5b0afd092383b4cae790c81",
+    "tests/test_gui_analysis_controls.py": "5157fe2c4ba39429731de33d2442a1e7254625df36b6227b4bde67021e637414"
+  },
+  "source_unchanged_during_replay": true,
+  "output_sha256": {
+    "public_gui_behavior_1groups.png": "c30a736df090db268ca9c9b15b333b956f9ff86d500f117ad6f5fb42b91fa345",
+    "public_gui_Fig8.png": "5a34e64588115939b73e323a41a8b8859eb3dc18479beee7810c4a57c773c387",
+    "public_gui_Fig10_bin0p4.png": "5e315b54924ac54912a946232699ee555a3631d840c3accb2ad0fcddd40e00c1",
+    "behavior_route_2_window.png": "edf8b94ef6e33cb2aa74322d943feac1c571863eebc5653d4a19e8c98ae55c1c",
+    "public_gui_live_fixture.png": "79c0e6442b7a63bb2c3cb9b88ed8b225b47e027f0815b3261b66747b63de4a03",
+    "public_gui_Fig9_B40_window.png": "4b402446baf645afb045e1d177e4fe14210b442d677337fab54b3a9618913490",
+    "public_gui_Fig9_B40.png": "18ea4d138d98a525fbcfd282986089376be06bcd442be4656b71f021ed798452",
+    "behavior_route_1_window.png": "8bace17396b01acf858550fac71f43341253838cd0d28af23e36e0ee72facc7f",
+    "public_gui_Fig10_bin0p4_window.png": "f53ed94e3d7942acf8edf7f4f718a358b31bfbd75b4df35510da3aff41cd7fa8",
+    "behavior_route_live_window.png": "93b90ccdef35ef9c43ebd038eeb7f533ed1c4e4a5021ffca51bac05452784a8a",
+    "public_gui_Fig8_window.png": "0760aacd0c805bb5577d5cfe10685f51a5a41652d6b5d69434b2da3037b3b727",
+    "public_gui_behavior_2groups.png": "c47b7882062064f40fa7f8af70738b4822c5d5d3ea495edd30fcad8732193c3e"
+  }
+}

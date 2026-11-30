@@ -1,0 +1,7 @@
+{
+  "basis_url": "https://github.com/Tommy7414/DESSiNe/blob/main/.github/workflows/build.yml",
+  "basis_sha256": "76a3207a0a2bfaef059b2efafb4272d8f423b59d8bd9a556fabfa08257e5c3a7",
+  "candidate_sha256": "7a0870af3d0aae0013c97df6b02db89000a280afed650fabd19f9da3a031c07d",
+  "patch_path": "pyinstaller/official-release-workflow.patch",
+  "preserved": "All event triggers, OS matrix, Windows/Linux build steps, archive names and release job; local patch draft only."
+}

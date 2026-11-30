@@ -1,0 +1,87 @@
+FFF                                                                      [100%]
+=================================== FAILURES ===================================
+___________ test_harmonic_potential_has_correct_sign_and_scale[0.05] ___________
+
+step = 0.05
+
+    @pytest.mark.parametrize('step', [.05, .1, .2])
+    def test_harmonic_potential_has_correct_sign_and_scale(step):
+        x = np.arange(-3, 3 + step/2, step)
+        u = analysis().integrate_potential(x, -2*x)
+>       np.testing.assert_allclose(u, x*x, atol=.011)
+E       AssertionError: 
+E       Not equal to tolerance rtol=1e-07, atol=0.011
+E       
+E       Mismatched elements: 118 / 121 (97.5%)
+E       Max absolute difference among violations: 18.
+E       Max relative difference among violations: 2.
+E        ACTUAL: array([-9.0000e+00, -8.7025e+00, -8.4100e+00, -8.1225e+00, -7.8400e+00,
+E              -7.5625e+00, -7.2900e+00, -7.0225e+00, -6.7600e+00, -6.5025e+00,
+E              -6.2500e+00, -6.0025e+00, -5.7600e+00, -5.5225e+00, -5.2900e+00,...
+E        DESIRED: array([9.00000e+00, 8.70250e+00, 8.41000e+00, 8.12250e+00, 7.84000e+00,
+E              7.56250e+00, 7.29000e+00, 7.02250e+00, 6.76000e+00, 6.50250e+00,
+E              6.25000e+00, 6.00250e+00, 5.76000e+00, 5.52250e+00, 5.29000e+00,...
+
+tests/test_numerical_analysis.py:61: AssertionError
+___________ test_harmonic_potential_has_correct_sign_and_scale[0.1] ____________
+
+step = 0.1
+
+    @pytest.mark.parametrize('step', [.05, .1, .2])
+    def test_harmonic_potential_has_correct_sign_and_scale(step):
+        x = np.arange(-3, 3 + step/2, step)
+        u = analysis().integrate_potential(x, -2*x)
+>       np.testing.assert_allclose(u, x*x, atol=.011)
+E       AssertionError: 
+E       Not equal to tolerance rtol=1e-07, atol=0.011
+E       
+E       Mismatched elements: 60 / 61 (98.4%)
+E       Max absolute difference among violations: 18.
+E       Max relative difference among violations: 2.
+E        ACTUAL: array([-9.  , -8.41, -7.84, -7.29, -6.76, -6.25, -5.76, -5.29, -4.84,
+E              -4.41, -4.  , -3.61, -3.24, -2.89, -2.56, -2.25, -1.96, -1.69,
+E              -1.44, -1.21, -1.  , -0.81, -0.64, -0.49, -0.36, -0.25, -0.16,...
+E        DESIRED: array([9.000000e+00, 8.410000e+00, 7.840000e+00, 7.290000e+00,
+E              6.760000e+00, 6.250000e+00, 5.760000e+00, 5.290000e+00,
+E              4.840000e+00, 4.410000e+00, 4.000000e+00, 3.610000e+00,...
+
+tests/test_numerical_analysis.py:61: AssertionError
+___________ test_harmonic_potential_has_correct_sign_and_scale[0.2] ____________
+
+step = 0.2
+
+    @pytest.mark.parametrize('step', [.05, .1, .2])
+    def test_harmonic_potential_has_correct_sign_and_scale(step):
+        x = np.arange(-3, 3 + step/2, step)
+        u = analysis().integrate_potential(x, -2*x)
+>       np.testing.assert_allclose(u, x*x, atol=.011)
+E       AssertionError: 
+E       Not equal to tolerance rtol=1e-07, atol=0.011
+E       
+E       Mismatched elements: 30 / 31 (96.8%)
+E       Max absolute difference among violations: 18.
+E       Max relative difference among violations: 2.
+E        ACTUAL: array([-9.  , -7.84, -6.76, -5.76, -4.84, -4.  , -3.24, -2.56, -1.96,
+E              -1.44, -1.  , -0.64, -0.36, -0.16, -0.04,  0.  , -0.04, -0.16,
+E              -0.36, -0.64, -1.  , -1.44, -1.96, -2.56, -3.24, -4.  , -4.84,
+E              -5.76, -6.76, -7.84, -9.  ])
+E        DESIRED: array([9.000000e+00, 7.840000e+00, 6.760000e+00, 5.760000e+00,
+E              4.840000e+00, 4.000000e+00, 3.240000e+00, 2.560000e+00,
+E              1.960000e+00, 1.440000e+00, 1.000000e+00, 6.400000e-01,...
+
+tests/test_numerical_analysis.py:61: AssertionError
+=============================== warnings summary ===============================
+../../../../../../Desktop/DESSiNe test for Codex/validation/2026-11-29/test-deps/_pytest/cacheprovider.py:487
+  /Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-29/test-deps/_pytest/cacheprovider.py:487: PytestCacheWarning: cache could not write path /Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/.pytest_cache/v/cache/nodeids: [Errno 1] Operation not permitted: '/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/.pytest_cache/v/cache/nodeids'
+    config.cache.set("cache/nodeids", sorted(str(n) for n in self.cached_nodeids))
+
+../../../../../../Desktop/DESSiNe test for Codex/validation/2026-11-29/test-deps/_pytest/cacheprovider.py:439
+  /Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-29/test-deps/_pytest/cacheprovider.py:439: PytestCacheWarning: cache could not write path /Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/.pytest_cache/v/cache/lastfailed: [Errno 1] Operation not permitted: '/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/.pytest_cache/v/cache/lastfailed'
+    config.cache.set("cache/lastfailed", current_lastfailed)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_numerical_analysis.py::test_harmonic_potential_has_correct_sign_and_scale[0.05]
+FAILED tests/test_numerical_analysis.py::test_harmonic_potential_has_correct_sign_and_scale[0.1]
+FAILED tests/test_numerical_analysis.py::test_harmonic_potential_has_correct_sign_and_scale[0.2]
+3 failed, 2 warnings in 0.33s

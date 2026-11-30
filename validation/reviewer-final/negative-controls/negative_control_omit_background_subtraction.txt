@@ -1,0 +1,29 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_______________ test_decision_uses_times_and_excludes_background _______________
+
+    def test_decision_uses_times_and_excludes_background():
+        t = np.arange(0, 500, .5)
+        r = np.zeros(t.size); l = np.zeros(t.size)
+        r[t < 100] = 100
+        l[(t >= 350) & (t < 370)] = 70
+        d = analysis().detect_decision(t, r, l, threshold=60, bg_ms=300)
+        assert d['choice'] == -1
+        assert d['time_absolute_ms'] == 350
+>       assert d['decision_time_ms'] == 50
+E       assert 350.0 == 50
+
+tests/test_numerical_analysis.py:30: AssertionError
+=============================== warnings summary ===============================
+../../../../../../Desktop/DESSiNe test for Codex/validation/2026-11-29/test-deps/_pytest/cacheprovider.py:487
+  /Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-29/test-deps/_pytest/cacheprovider.py:487: PytestCacheWarning: cache could not write path /Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/.pytest_cache/v/cache/nodeids: [Errno 1] Operation not permitted: '/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/.pytest_cache/v/cache/nodeids'
+    config.cache.set("cache/nodeids", sorted(str(n) for n in self.cached_nodeids))
+
+../../../../../../Desktop/DESSiNe test for Codex/validation/2026-11-29/test-deps/_pytest/cacheprovider.py:439
+  /Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-29/test-deps/_pytest/cacheprovider.py:439: PytestCacheWarning: cache could not write path /Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/.pytest_cache/v/cache/lastfailed: [Errno 1] Operation not permitted: '/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/.pytest_cache/v/cache/lastfailed'
+    config.cache.set("cache/lastfailed", current_lastfailed)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_numerical_analysis.py::test_decision_uses_times_and_excludes_background
+1 failed, 2 warnings in 0.26s

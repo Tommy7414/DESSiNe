@@ -1,0 +1,18 @@
+Collecting pyinstaller==6.15.0
+  Downloading pyinstaller-6.15.0-py3-none-macosx_10_13_universal2.whl.metadata (8.4 kB)
+Collecting pyinstaller-hooks-contrib==2025.8
+  Downloading pyinstaller_hooks_contrib-2025.8-py3-none-any.whl.metadata (16 kB)
+Requirement already satisfied: setuptools>=42.0.0 in /private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages (from pyinstaller==6.15.0) (80.9.0)
+Collecting altgraph (from pyinstaller==6.15.0)
+  Downloading altgraph-0.17.5-py2.py3-none-any.whl.metadata (7.5 kB)
+Collecting macholib>=1.8 (from pyinstaller==6.15.0)
+  Downloading macholib-1.16.4-py2.py3-none-any.whl.metadata (12 kB)
+Requirement already satisfied: packaging>=22.0 in /private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-reviewer2-clean-z0h2m7yr/venv/lib/python3.11/site-packages (from pyinstaller==6.15.0) (26.4)
+Downloading pyinstaller-6.15.0-py3-none-macosx_10_13_universal2.whl (1.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.0/1.0 MB 7.4 MB/s eta 0:00:00
+Downloading pyinstaller_hooks_contrib-2025.8-py3-none-any.whl (442 kB)
+Downloading macholib-1.16.4-py2.py3-none-any.whl (38 kB)
+Downloading altgraph-0.17.5-py2.py3-none-any.whl (21 kB)
+Installing collected packages: altgraph, pyinstaller-hooks-contrib, macholib, pyinstaller
+
+Successfully installed altgraph-0.17.5 macholib-1.16.4 pyinstaller-6.15.0 pyinstaller-hooks-contrib-2025.8

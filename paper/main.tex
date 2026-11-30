@@ -4,13 +4,18 @@
 \usepackage{listings}
 \usepackage{amsmath, amssymb, amsfonts}
 \usepackage{enumitem}
-\usepackage{graphicx} 
+\usepackage{graphicx}
 \graphicspath{{figures/}}
 \usepackage{xcolor}
 \usepackage{tikz}
 \usepackage{float}
+\usepackage[T1]{fontenc}
+\usepackage{microtype}
+\setlength{\headheight}{15pt}
+\emergencystretch=1em
 \usepackage{hyperref}
 \usepackage{xurl}
+\hypersetup{hypertexnames=false,pageanchor=false}
 % --- citations: numeric + parentheses, allow (1, 2) and (5-13, 20)
 \usepackage[numbers,sort&compress,round]{natbib}
 
@@ -30,25 +35,18 @@
 \pagestyle{fancy}
 \definecolor{mygray}{gray}{0.6}
 \renewcommand\headrule{}
-\rhead{\footnotesize 3}
-\rhead{\textcolor{gray}{UP JORS software Latex paper template version 0.1}}
+\rhead{\textcolor{gray}{\footnotesize DESSiNe: spiking decision networks}}
 
 \begin{document}
 \bibliographystyle{vancouver}
 
-{\bf Software paper for submission to the Journal of Open Research Software} \\
 
-To complete this template, please replace the blue text with your own. The paper has three main sections: (1) Overview; (2) Availability; (3) Reuse potential. \\
-
-Please submit the completed paper to: editor.jors@ubiquitypress.com
-
-\rule{\textwidth}{1pt}
 
 \section*{(1) Overview}
 
 \vspace{0.5cm}
 
-\section*{DESSiNe: Software for Simulation of Decision-Making in Spiking Neural Networks}
+\section*{DESSiNe: Software for Simulation and Visualization of Decision-Making in Spiking Neural Networks}
 
 \section*{Paper Authors}
 
@@ -67,174 +65,216 @@ Brain Research Center, National Tsing Hua University, Hsinchu, Taiwan
 
 \section*{Abstract}
 
-\textcolor{black}{Neural mechanisms of the perceptual decision have been extensively studied over the past few decades. Although the attractor dynamics theory has been established as an underlying mechanism, there is a lack of standardized tools to bridge the gap between theoretical models and practical, interactive exploration of decision making dynamics in spiking neural networks. To address this issue, we developed DESSiNe (Decision-making Energy landscape in Spiking Neural networks). This Python-based application provides an interactive SNN simulator for investigating two-choice perceptual decision-making processes. It supports real-time, adjustable selective inhibition and top-down modulation, integrating Brian2 with a PyQt5 GUI for parameter control, live visualization, and energy-landscape plots. Standalone deployment is supported through PyInstaller, enabling broad accessibility across platforms. Its modular architecture and flexible configurability make it a reusable tool for research on decision-making, inhibitory control, attractor dynamics, and cognitive computational modeling. Source code is available at https://github.com/Tommy7414/DESSiNe.}
+\textcolor{black}{Neural mechanisms of perceptual decision-making have been extensively studied over the past few decades. Although the attractor dynamics theory, which describes how recurrent neural interactions drive network activity toward stable states representing alternative choices, has been widely used to explain decision-making processes, there remains a need for standardized tools that bridge theoretical models and practical, interactive exploration of decision-making dynamics in spiking neural networks (SNNs). To address this issue, we developed DESSiNe (Decision-making Energy landscape in Spiking Neural networks). This Python-based application provides an interactive SNN simulator for investigating two-choice perceptual decision-making processes. Brian2, a general-purpose Python simulator for spiking neural networks, serves as DESSiNe's simulation engine. Building on this foundation, DESSiNe provides a configurable decision-making network incorporating selective inhibition and top-down modulation, a PyQt5 interface for interactive parameter control and real-time visualization, and a dedicated module for multi-trial energy-landscape analysis. Standalone deployment is supported through PyInstaller, enabling broad accessibility across platforms. DESSiNe consists of two complementary modules: DESSiNe\_DM for real-time inspection of neural activity and DESSiNe\_EL for batch simulations and analysis of decision performance, reaction times, and energy landscapes. Users can vary synaptic selectivity ($\gamma$) and top-down modulation (S/R) parameters across simulations to examine their effects on psychometric curves and energy-landscape profiles. Source code is available at \url{https://github.com/Tommy7414/DESSiNe}.}
 
 \section*{Keywords}
-\textcolor{black}{Spiking Neural Networks; Decision-Making; Selective Inhibition; Top-Down Modulation; Psychometrics function; Attractor Dynamics; Energy Landscape; Real-Time Visualization; Computational Neuroscience}
+\textcolor{black}{Spiking Neural Networks; Perceptual Decision-Making; Selective Inhibition; Top-Down Modulation; Psychometric Function; Attractor Dynamics; Energy Landscape; Real-Time Visualization; Computational Neuroscience; Brian2; Speed--Accuracy Tradeoff}
 
 \section*{Introduction}
 
-\textcolor{black}{Perceptual decision-making is a fundamental cognitive process, relying on the integration of noisy sensory evidence within dynamic neural circuits \citep{WongEtAl2007, OConnellEtAl2018, OConnellKelly2021, OkazawaKiani2023}. Previous theoretical frameworks, such as attractor neural network models, have provided mechanistic insights into how excitatory and inhibitory neural populations interact to drive decision outcomes \citep{Wong2006, Wang2008, Rubin2017, Pettine2021, Roach2023}.}
+\textcolor{black}{Perceptual decision-making is a fundamental cognitive process, relying on the integration of noisy sensory evidence within dynamic neural circuits \citep{WongEtAl2007, OConnellEtAl2018, OConnellKelly2021, OkazawaKiani2023}. Attractor neural network models have provided mechanistic insights into how excitatory and inhibitory neural populations interact to drive decision outcomes \citep{Wong2006,Wang2008,Rubin2017,Pettine2021,Roach2023}. These models offer a means of examining how circuit-level mechanisms shape behavioral measures such as choice accuracy and reaction time. However, connecting biologically detailed network simulations with accessible tools for exploring and visualizing these relationships remains a practical challenge.}
 
-\textcolor{black}{Within this framework, decision outcomes correspond to stable attractor states whose structure is commonly visualized as an energy landscape; critically for the present work, this landscape can evolve over time with circuit conditions \citep{Roxin2008, Ye2021, Finkelstein2021}.}
+\textcolor{black}{In attractor-based models, recurrent neural activity tends to evolve toward stable patterns of population activity, known as attractor states, which may represent alternative decision outcomes \citep{Wong2006,Wang2008}. An effective energy landscape provides an intuitive representation of these dynamics: valleys correspond to relatively stable states, whereas the regions separating them help characterize the difficulty of transitions between states \citep{Roxin2008,Ye2021}. Changes in sensory inputs or circuit conditions can reshape this landscape over time, potentially influencing both decision outcomes and response times \citep{Ye2021}. Attractor-like dynamics have also been observed in neural activity during decision-making tasks \citep{Finkelstein2021,Wang2023}.}
 
-\textcolor{black}{Empirically, distinct configurations of neural populations yield diverse landscape dynamics and behavior \citep{Liu2025, Ye2021}, and attractor-based analyses have been validated in animal decision experiments \citep{Wang2023}. }
+\textcolor{black}{The dynamics of decision attractors can be modulated by top-down inputs and the organization of inhibitory connectivity. Top-down control implemented as balanced synaptic input (BSI) can modulate the speed--accuracy trade-off (SAT) by varying the relative contributions of excitation and inhibition \citep{Wang2013,Lo2015}. In addition, selective inhibitory connectivity, including interactions among choice-selective inhibitory populations, can alter competition between choices and the temporal evolution of the effective energy landscape \citep{Liu2021}. The selective-inhibition model implemented in DESSiNe draws on the framework proposed by Liu et al.\ \citep{Liu2021}, published as a preprint. Experimental evidence for choice selectivity in inhibitory populations \citep{Najafi2020} and independent modeling work demonstrating its roles in competition and stability \citep{Roach2023} provide further support for investigating these inhibitory interactions.}
 
-\textcolor{black}{Attractor dynamics shape not only which choice is reached but also fine-grained behavioral signatures; for example, post-error slowing can arise when recent errors transiently deform the landscape and delay departures from the decision saddle  \citep{Albantakis2011, BerlemontNadal2019}. }
+\textcolor{black}{Computational tools for studying perceptual decision-making operate at different levels of description. PyDDM and ChaRTr provide tools for modeling choices and reaction times \citep{Shinn2018, Chandrasekaran2019}, whereas PyRates supports rate-based neural network simulations \citep{Gast2019}. General-purpose simulators such as Brian2 and NEST enable researchers to construct and simulate spiking neural networks \citep{Stimberg2019, Gewaltig:NEST}. However, investigating how top-down control and connectivity selectivity influence decision dynamics and effective energy landscapes using these general-purpose simulators generally requires implementing a task-specific network model and additional procedures for analyzing simulation results.}
 
-\textcolor{black}{Local connectivity motifs further constrain the repertoire of attractor states: threshold-linear analyses show that embedded “core” synaptic motifs are strongly predictive of specific stable or oscillatory attractors, thereby scaffolding the effective energy-landscape geometry \citep{Parmelee2022}. Thus, synaptic architecture is a key determinant of decision dynamics.}
+\textcolor{black}{To facilitate such investigations, we introduce DESSiNe, a Brian2-based application for modeling two-choice perceptual decision-making using a spiking neural network. The network comprises two competing choice-selective excitatory populations (EL/ER), corresponding inhibitory populations (IL/IR), and a nonselective excitatory population (NSE), incorporating AMPA/NMDA-mediated excitation and GABA-mediated inhibition, as illustrated in Fig.~\ref{fig0}. Users can configure sensory evidence, top-down balanced synaptic input (BSI), and connectivity selectivity through a PyQt5 graphical interface. DESSiNe provides two modules: DESSiNe\_DM for interactive simulation and real-time visualization of neural activity during individual trials, and DESSiNe\_EL for batch simulations and analysis of simulated choice performance, reaction times, and effective energy landscapes. By running simulations under different parameter settings, researchers can examine how circuit properties influence decision behavior and landscape profiles without implementing the underlying network and analysis procedures from scratch. The software is available at \url{https://github.com/Tommy7414/DESSiNe} and supports standalone deployment through PyInstaller.}
 
-\textcolor{black}{Notably, maintaining a balance between excitation and inhibition in these circuits is critical \citep{Bhatia2019}. Balanced synaptic input (BSI) from the top-down control modulates the speed–accuracy trade-off (SAT) by shifting the energy potential of systems \citep{Wang2013, Lo2015, Hennequin2017}, consistent with observations that the emphasis on accuracy reduces baseline firing in prefrontal neurons \citep{Reppert2023}.}
-
-\textcolor{black}{Inhibitory circuit motifs play specialized roles in shaping decision dynamics \citep{Machens2005, Jovanic2016, Mahajan2022}. Selective inhibition among inhibitory neurons can impose a time-varying term on the landscape, improving efficiency by tilting early against premature commitments and later deepening the correct basin \citep{Liu2021, Roach2023, Najafi2020}.}
-
-\textcolor{black}{The extensive literature suggests that numerous neural dynamics can be explored within the attractor models of decision-making. However, there is a lack of user-friendly applications that enable researchers to interactively investigate these complex dynamics—such as the effects of selective inhibition on energy landscapes—without substantial programming expertise.}
-
-\textcolor{black}{Several software tools were developed for modeling decision-making, such as PyDDM \citep{Shinn2018}, PyRates \citep{Gast2019}, and ChaRTr \citep{Chandrasekaran2019}. These rate-based frameworks effectively fit behavioral data but do not model detailed neural dynamics and therefore offer limited biological interpretability. On the other hand, spiking neuron simulators such as Brian2 \citep{Stimberg2019} and NEST \citep{Gewaltig:NEST} provide biological realism as general-purpose platforms, but building a specific decision neural network model using these tools requires substantial expertise and development time.}
-
-\textcolor{black}{In this paper, we introduce DESSiNe, a Brian2-based application that models excitatory (\texttt{AMPA}/\texttt{NMDA}) and inhibitory (\texttt{GABA\_A}) conductances, realistic membrane/refractory dynamics, and background noise. A PyQt5 GUI lets users adjust population sizes, top-down BSI, and selective inhibition, then watch real-time decisions emerge from two excitatory pools ($\text{E}_L/\text{E}_R$) with reciprocal inhibition ($\text{I}_L/\text{I}_R$) and non-selective excitatory (NSE) pool stabilizes post-decision states after stimulus offset. A circuit schematic is shown in Fig.~\ref{fig0}.}
-
-\textcolor{black}{DESSiNe supports both interactive exploration via the GUI and scripted batch runs for large-scale analyses. Packaged with PyInstaller for standalone use and distributed at \href{https://github.com/Tommy7414/DESSiNe-A-Brian2-Based-SNN-Software-for-Modeling-Perceptual-Decision-Making.git}{Github DESSiNe}, the software bridges biological realism with usability, offering researchers a practical tool to connect circuit parameters with time-evolving landscapes and behavior.}
+DESSiNe retains explicit neuron-level spikes and receptor-specific synaptic dynamics so that users can inspect these events alongside population activity and decision summaries, and modify particular connection classes in the source model. Reduced rate-based models can capture related population decision dynamics \citep{Wong2006}. A matched spiking-versus-rate comparison has not been performed here; the software does not establish that explicit spiking is necessary for each illustrated phenomenon or generally superior to an appropriate rate description.
 
 % fig0
 \begin{figure}[H]
-    \centering
-    \includegraphics[width=1\linewidth]{fig1.png}
-    \caption{\textbf{Circuit schematic of DESSiNe.} DESSiNe implements a generalized two-choice decision network model featuring top-down control signals and selective inhibitory populations. Two excitatory pools ($E_L,E_R$) receive sensory and top-down signals and compete via inhibitory interneurons ($I_L,I_R$).
-    Triangle-headed arrows denote excitatory (AMPA/NMDA) connections; red bar-headed arrows denote inhibitory (GABA\_A) connections.
-    Dashed top-down arrows indicate balanced synaptic input (BSI) with gain $S$ and inhibitory bias $R$.
-    Sensory inputs project to $E_L$ and $E_R$; the decision readout is $\Delta E=\mathrm{rate}_{ER}-\mathrm{rate}_{EL}$.
-    (NSE pool is depicted as $ExcBg$ here, stabilizes post-decision states after stimulus offset.)}
-    \label{fig0}
+  \centering
+  \includegraphics[width=.90\linewidth]{fig1.png}
+  \caption{\textbf{Circuit schematic of the DESSiNe decision network.} The model comprises two choice-selective excitatory populations ($E_L$ and $E_R$), two inhibitory populations ($I_L$ and $I_R$), and a nonselective excitatory population (NSE). Blue arrows indicate sensory input to $E_L$ and $E_R$ and the corresponding decision-output pathways. Black arrowheads denote excitatory projections, whereas red bar-ended connections denote inhibitory projections. When top-down modulation is enabled, Ctr1 and Ctr2 provide AMPA-mediated excitation and GABA-mediated inhibition, respectively, to $E_L$; Ctr3 and Ctr4 provide the corresponding inputs to $E_R$. Their relative drive is controlled through the balanced-synaptic-input (BSI) parameters $S$ and $R$. The enclosing outline labelled NSE schematically represents the nonselective excitatory background population rather than an additional Poisson noise source. Although its individual projections are omitted for clarity, NSE sends AMPA- and NMDA-mediated excitation to $E_L$, $E_R$, $I_L$, and $I_R$. Independent Poisson background inputs additionally drive these four populations and NSE. The choice variable is $x=r_{E_R}-r_{E_L}$, where $r$ denotes population firing rate.}
+  \label{fig0}
 \end{figure}
 
 \section*{Method}
 \subsubsection*{Network Construction}
-For interested readers, here we briefly describe the methodological foundations underlying the network simulation:
-The spiking neural network model follows biophysically grounded equations to simulate membrane potential dynamics and synaptic interactions. The membrane potential $V(t)$ of each neuron evolves according to a leaky integrate-and-fire model\citep{Wang2013, Lo2015}:
 
-\[C_m \frac{dV(t)}{dt} \;=\; -g_L (V(t) - V_L) - I_{\text{syn}}(t),\]
-where the total synaptic current $I_{\text{syn}}(t)$ consists of multiple contributions:
+DESSiNe implements an adapted spiking decision network with conductance-inspired synaptic interactions, drawing on the models of Wang et al.\ \citep{Wang2013}, Lo et al.\ \citep{Lo2015}, and Liu et al.\ \citep{Liu2021}. The network comprises two competing excitatory populations (ExcR and ExcL), two corresponding inhibitory populations (InhR and InhL), and a non-selective excitatory population (NSE). Neuronal dynamics follow leaky integrate-and-fire equations, with synaptic interactions mediated by AMPA, NMDA, and GABA$_A$ receptors. These components are implemented using Brian2 neuron groups and synaptic connections. The cited studies provide the scientific motivation; numerical identity with their full models has not been established.
 
-\[I_{\text{syn}}(t) \;=\; I_{\text{stimulus}}(t) + I_{\text{recurrent}}(t) + I_{\text{noise}}(t) + I_{\text{top-down}}(t).\]
-Synaptic currents are mediated by \texttt{AMPA}, \texttt{NMDA}, and \texttt{GABA\_A} receptors, each contributing to the postsynaptic response according to:
+For the decision-selective excitatory populations, the executable Brian2 membrane variable is dimensionless ($v:1$), with dynamics
+\[
+\frac{dv}{dt}=\frac{I+I_{se}+I_{si}+I_{snse}+I_{bsi}-(v-v_0)}{\tau}.
+\]
+The implemented NMDA factor is
+\[
+M(v)=\frac{1}{1+0.001\exp(-0.062v)/3.57}.
+\]
+Rest, reset and threshold values are $-0.07$, $-0.055$ and $-0.05$ in these model units. No conversion to physical voltage or conductance units is asserted. This NMDA expression differs algebraically from the equations printed in the cited Wang/Lo studies, including the position of the magnesium-block constant; its intended physical normalization and coefficient calibration require author confirmation. The neuronal and synaptic equations have been retained unchanged during validation.
 
-\begin{align}
-I_{\text{syn}}(t) \;=\; &
-     g_{\text{AMPA}}\,s_{\text{AMPA}}(t)\bigl(V(t)-V_E\bigr) \nonumber \\[4pt]
-  &+ \frac{g_{\text{NMDA}}\,s_{\text{NMDA}}(t)\bigl(V(t)-V_E\bigr)}
-         {1 + [\mathrm{Mg}^{2+}]\,e^{-0.062V(t)/3.57}} \nonumber \\[4pt]
-  &+ g_{\text{GABA}}\,s_{\text{GABA}}(t)\bigl(V(t)-V_I\bigr).
-\end{align}
+The default configuration contains 60 neurons in each decision-selective excitatory population, 50 in each inhibitory population, and 280 in the non-selective excitatory population. These population sizes are configurable and determine the scale and computational cost of the simulated network. Each trial begins with a configurable background period, followed by sensory stimulation. Independent \path{PoissonInput} events directly increment the membrane variable $v$ throughout simulation, with configured rates of 1200 Hz for E/NSE and 2400 Hz for inhibitory and control populations. These events are distinct from the simulated NSE population and from a continuous AMPA background-current term. Direct sensory input is delivered selectively to ExcR and ExcL. The relative stimulus strengths can be adjusted to represent different levels of sensory evidence.
 
-To mimic the stochastic nature of brain activity, background noise is applied to all neuronal populations in the form of Poisson-distributed spike trains during the initial 400 ms of each trial. In contrast, sensory stimulus inputs are selectively delivered only to the two excitatory groups responsible for decision-making, namely ExcR and ExcL.
+DESSiNe provides two configurable mechanisms for examining the effects of network modulation: balanced synaptic input (BSI) and selective connectivity. When top-down control is enabled, additional control populations provide AMPA-mediated excitatory and GABA$_A$-mediated inhibitory inputs to the two decision-selective excitatory populations. Following Wang et al.\ \citep{Wang2013} and Lo et al.\ \citep{Lo2015}, these inputs are parameterized by the relative inhibitory strength $R$ and the overall input strength $S$, defined as
 
-A key regulatory mechanism incorporated in the network is the concept of Balanced Synaptic Input (BSI). Neurons in the ExcR and ExcL populations receive a steady-state combination of excitatory (\texttt{AMPA-mediated}) and inhibitory (\texttt{GABA\_A-mediated}) synaptic inputs. The BSI is carefully tuned such that \citep{ Wang2013, Lo2015}:
+\[
+R = \frac{r_i g^{\mathrm{BSI}}_{\mathrm{GABA}}}
+         {r_e g^{\mathrm{BSI}}_{\mathrm{AMPA}}},
+\qquad
+S = 0.3\,r_e g^{\mathrm{BSI}}_{\mathrm{AMPA}},
+\]
 
+where $r_e=27.09627587529249$ and $r_i=26.84231894755238$ are fixed reference-rate literals, not rates measured in each trial. The implemented effective control coefficients are $g_{\mathrm{ctr},e}=S/(0.3r_e)$ and $g_{\mathrm{ctr},i}=Rr_e g_{\mathrm{ctr},e}/r_i$. The reference-rate provenance and transfer of the model-specific 0.3 normalization require author confirmation.
 
-\[I_{\text{BSI}} = -g^{\text{BSI}}_{\text{AMPA}} s^{\text{BSI}}_{\text{AMPA}} (V_B - V_E) - g^{\text{BSI}}_{\text{GABA}} s^{\text{BSI}}_{\text{GABA}} (V_B - V_I) \approx 0,\]
+The parameters $S$ and $R$ are nominal implementation controls, rather than calibrated physiological strengths or measured current ratios. In the control synapses, the coefficient enters both the presynaptic state increment and the postsynaptic current, so a single event's contribution scales quadratically with that coefficient. Current balance also depends on receptor kinetics, voltage and realized control-population activity. The optional control projections are feedforward; they do not implement the published feedback pathway. BSI behavioral equivalence and exact current balance have not been established.
 
-ensuring that the excitatory and inhibitory drives are balanced based on the spike rates $r_e$ and $r_i$ of their respective sources. At steady-state, the ratio between excitatory and inhibitory strength is determined by:
+Selective connectivity is implemented by adjusting synaptic conductances within and between the competing populations, following the connectivity framework of Liu et al.\ \citep{Liu2021}. Four parameters, $\gamma_{ee}$, $\gamma_{ei}$, $\gamma_{ie}$, and $\gamma_{ii}$, independently control excitatory-to-excitatory, excitatory-to-inhibitory, inhibitory-to-excitatory, and inhibitory-to-inhibitory connections, respectively. For each connection class $c$ and receptor type $\rho$, the conductances are modified according to
 
+\[
+\begin{aligned}
+g^{\mathrm{same}}_{c,\rho}
+    &= g^{0}_{c,\rho}(1+\gamma_c)^{\sigma_c},\\
+g^{\mathrm{cross}}_{c,\rho}
+    &= g^{0}_{c,\rho}(1+\gamma_c)^{-\sigma_c},
+\end{aligned}
+\]
 
-\[R \,=\,\frac{r_i g^{\text{BSI}}_{\text{GABA}}}{r_e g^{\text{BSI}}_{\text{AMPA}}} = \frac{\tau_{\text{AMPA}} (V_B - V_E)}{-\tau_{\text{GABA}} (V_B - V_I)} = -0.4 \,\frac{V_B}{V_B + 70}.\]
+where $g^{0}_{c,\rho}$ denotes the baseline conductance and $\sigma_c=+1$ for EE and EI connections, or $-1$ for IE and II connections. Here, ``same'' denotes within-population recurrent connections for EE and II, and connections between corresponding populations for EI and IE; ``cross'' denotes connections between opposing populations. This formulation allows users to systematically vary the relative strengths of these connections while retaining the underlying network structure. The baseline conductances and their receptor-specific assignments are provided in Table~\ref{tab:network_conductances}, with the complete implementation available in \path{src/dessine/core/network_set.py}.
 
-and BSI strength is defined as: 
-
-\[S \,=\,0.3\,r_e g^{\text{BSI}}_{\text{AMPA}}\]
-
-Finally, based on recent experimental findings and modeling studies that challenge the traditional view of broad, non-selective inhibition \citep{Liu2021}, we introduce selectivity to describe the extent to which inhibitory neurons preferentially connect to specific neural populations. This selectivity is controlled by systematically modulating the synaptic weights for within-group and cross-group connections according to tuning parameters $\gamma$. Specifically, the effective conductances for recurrent and cross connections are:
-
-\[\begin{aligned}
-g^{\text{rec}}_{\text{AMPA,EE}} &= 0.00013 \times (1 + \gamma_{ee}), \quad &g^{\text{cross}}_{\text{AMPA,EE}} &= 0.000130 / (1 + \gamma_{ee}), \\
-g^{\text{rec}}_{\text{NMDA,EE}} &= 0.000620 \times (1 + \gamma_{ee}), \quad &g^{\text{cross}}_{\text{NMDA,EE}} &= 0.000620 / (1 + \gamma_{ee}), \\
-g^{\text{same}}_{\text{GABA,IE}} &= 0.0151 / (1 + \gamma_{ie}), \quad &g^{\text{opp}}_{\text{GABA,IE}} &= 0.0151 \times (1 + \gamma_{ie}), \\
-g^{\text{rec}}_{\text{GABA,II}} &= 0.003348 / (1 + \gamma_{ii}), \quad &g^{\text{cross}}_{\text{GABA,II}} &= 0.003348 \times (1 + \gamma_{ii}), \\
-g^{\text{same}}_{\text{AMPA,EI}} &= 0.000130 \times (1 + \gamma_{ei}), \quad &g^{\text{opp}}_{\text{AMPA,EI}} &= 0.000130 / (1 + \gamma_{ei}), \\
-g^{\text{same}}_{\text{NMDA,EI}} &= 0.000380 \times (1 + \gamma_{ei}), \quad &g^{\text{opp}}_{\text{NMDA,EI}} &= 0.000380 / (1 + \gamma_{ei}).
-\end{aligned}\]
-
+\begin{table}[htbp]
+\centering
+\caption{Baseline synaptic conductance parameters used
+in DESSiNe. The connection-specific conductances are
+obtained by applying the selectivity scaling rules
+defined in Network Construction. Values are dimensionless effective coefficients of the executable
+implementation, not physical conductances in nS. Their physical conversion
+and inherited or adjusted parameter lineage require author confirmation.}
+\label{tab:network_conductances}
+\begin{tabular}{llll}
+\hline
+Connection & Receptor & Baseline $g^{0}_{c,\rho}$ & $\sigma_c$ \\
+\hline
+EE & AMPA    & 0.000130 & +1 \\
+EE & NMDA    & 0.000620 & +1 \\
+EI & AMPA    & 0.000130 & +1 \\
+EI & NMDA    & 0.000380 & +1 \\
+IE & GABA$_A$ & 0.015100 & -1 \\
+II & GABA$_A$ & 0.003348 & -1 \\
+\hline
+\end{tabular}
+\end{table}
 
 \subsubsection*{Approximate energy-landscape estimation}
-The Energy Landscape module (\path{DESSiNe_EL.py}) makes $U(x,t)$ explicit through a data-driven approach. We project population activity onto a one-dimensional decision variable $x(t)=\Delta E(t)=\text{rate}_{ER}(t)-\text{rate}_{EL}(t)$ (optionally $\Delta I=\text{rate}_{IR}-\text{rate}_{IL}$). With a step $\Delta t=20$ ms, we compute increments $\Delta x=x(t+\Delta t)-x(t)$ and estimate the empirical drift as the conditional average $v(x)=\mathbb{E}[\Delta x\,|\,x]$ by pooling samples across trials and time and binning $x$ into small ranges. The quasi-potential is then obtained by discrete integration $U(x)\propto-\sum_x v(x)$, normalized by $U(0)=0$ (constant of integration dropped), following standard reductions from attractor dynamics to 1-D landscapes \citep{Wong2006,Roxin2008,Wang2013,Lo2015}. 
 
-This approach reveals how key parameters influence decision dynamics. Increasing BSI parameter R (inhibitory bias) lowers peak energy and flattens slopes, yielding slower but more accurate decision ramping; the gain parameter S magnifies these effects \citep{Wang2013, Lo2015, Hennequin2017}. Selective inhibition parameters ($\gamma_{ei}$,$\gamma_{ie}$) reshape attraction basins: without selectivity, basins are symmetric and shallow; with moderate selectivity, the losing basin becomes shallower while the winning basin deepens—reducing noise-driven reversals and typically shortening RT; with excessively strong selectivity, the negative option's basin collapses, risking fast but inaccurate commitments \citep{Liu2021, Roach2023}. 
+DESSiNe estimates a descriptive one-dimensional effective potential from population activity, following the drift-based motivation of attractor analyses \citep{Wong2006,Roxin2008,Wang2013,Lo2015}. The decision variable is $x(t)=r_{ER}(t)-r_{EL}(t)$, using Gaussian-smoothed
+excitatory population rates (10-ms standard deviation). For lag
+$\Delta=20$ ms and state bins $B_k$ of width 0.1 Hz, the finite-lag drift is
+\[
+ \widehat v_\Delta(x_k)=\frac{1}{N_k\Delta}
+ \sum_{(i,t):x_i(t)\in B_k}
+ \left[x_i(t+\Delta)-x_i(t)\right].
+\]
+Here $N_k$ counts valid (trial,time) sample pairs; the number of distinct
+contributing trials is recorded separately. This is a finite-lag
+conditional-increment estimate, not an assertion that
+the projected process has an autonomous instantaneous drift. The effective
+potential is estimated by trapezoidal integration over the state coordinate,
+\[
+ \widehat U(x)=-\int_0^x\widehat v_\Delta(z)\,dz,
+ \qquad \widehat U(0)=0.
+\]
+Thus both lag normalization and state-bin spacing enter the calculation;
+with rates in Hz and time in ms, the potential has units Hz$^2$/ms.
+The validation analyses reported here require at least ten distinct
+contributing trials per bin. The revised GUI explicitly defaults to this ten-trial criterion;
+programmatic callers must set and report their support threshold rather
+than assuming that all analysis routes use identical defaults. Unsupported bins remain missing,
+and integration is restricted to the contiguous supported component spanning
+zero. A custom state boundary restricts the domain without changing the
+zero reference.
 
-To capture temporal deformation, we plot both full-scale $U(x)$ and RT-aligned time-windowed $U(x,t)$ (aligned to the detected reaction time, with a fallback to absolute time if RT is undefined)\citep{Liu2021}. The performance/RT analysis sweeps evidence strength ($\text{E}_R - \text{E}_L$ input difference) to reveal speed–accuracy trade-off regimes: at low $R$ (excitation-biased), increasing $S$ steepens $U(x)$ and speeds evidence accumulation (shorter RT, lower accuracy); at high $R$ (inhibition-biased), increasing $S$ flattens $U(x)$ and slows ramping (longer RT, higher accuracy). Here, evidence strength is equivalent to the coherence parameter in \citet{Liu2021}. Thus, varying S while fixing R scales within a regime, while varying R switches between regimes, with an optimal selectivity gain emerging that balances speed and accuracy.
+Time-window origin is specified explicitly as stimulus-relative,
+decision-relative, or absolute. An unavailable decision-relative window is
+not replaced by an absolute-time window. Historical batches did not retain
+no-decision trajectories; these missing trajectories cannot be reconstructed.
+The separate fixed-stimulus validation protocol retains complete trajectories,
+including no-decision trials, and is not pooled with the historical
+decision-triggered protocol. The estimated potential is a descriptive
+projection, not a verified Lyapunov function or proof of an attractor mechanism.
 
-Practically, firing rates are smoothed and $\Delta t$ is matched to this timescale, yielding stable drift estimates while preserving task-relevant dynamics. This data-driven quasi-potential is not a formal Lyapunov function, but it faithfully reflects attractor tilts/depth changes under BSI and selective-inhibition manipulations.
+The inhibitory projection $r_{IR}-r_{IL}$ can be requested with the Python analysis argument \texttt{EXC=False}; it does not change excitatory decision classification or stored excitatory rate differences. Excitatory and inhibitory batch rates use Gaussian smoothing with standard deviations of 10 and 30 ms, respectively. The DM display, core batch and EL GUI have distinct stopping, smoothing-context and retained-time protocols, documented in \path{docs/data_format.md}; they must not be pooled as identical experiments.
 
-
+For Figs.~\ref{fig2}--\ref{fig4}, the identified archived trajectories are analyzed only up to their accepted decisions. Full-record estimates begin at stimulus onset; Fig.~\ref{fig3} uses explicitly absolute windows from simulation start. The revised GUI exposes absolute, stimulus-relative and decision-relative window origins, state-bin width, minimum distinct-trial support, drift lag and pre-decision selection. Its defaults are absolute windows, 0.1-Hz bins, ten contributing trials, 20-ms lag and pre-decision pairs. The state-bound control defaults to $B=40$ Hz, with zero also selecting the full $\pm40$-Hz domain. The six absolute-window curves shown here were originally generated programmatically with these settings; decision-aligned positive windows have no support for this archived cohort.
 
 \section*{Implementation and architecture}
-\textcolor{black}{DESSiNe provides two independent executables (Fig.~\ref{demo_workflow}):
-\path{DESSiNe_DM} for single-session, real-time visualization without file output, and
-\path{DESSiNe_EL} for plotting from existing data or running new batch simulations
-(energy landscape or performance/RT)}
+
+DESSiNe provides two user-facing applications (Fig.~\ref{demo_workflow}): \protect\path{DESSiNe_DM} for single-session simulation and online visualization, and \protect\path{DESSiNe_EL} for batch simulation, energy-landscape estimation, and performance/reaction-time (RT) analysis. Both applications use a shared simulation core built with Brian2, implementing the decision-network models and mechanisms described by Wang et al.\ \citep{Wang2013}, Lo et al.\ \citep{Lo2015}, and Liu et al.\ \citep{Liu2021}.
 
 \begin{figure}[H]
   \centering
-  \includegraphics[width=0.75\linewidth]{demo_workflow.png}
-  \caption{\textbf{DESSiNe's two executables and their functions}
-  \path{DESSiNe_DM}: single-session, real-time visualization without file output.
-  \path{DESSiNe_EL}: plotting from existing data or running new batches
-  (energy landscape; performance/RT). See Fig.~\ref{demo_DM} and
-  Fig.~\ref{demo_EL_1}--\ref{demo_EL_3} for detailed steps.}
+  \includegraphics[width=.98\linewidth]{demo_workflow.png}
+  \caption{\textbf{Scientific foundations and software workflows of DESSiNe.} The decision-circuit model draws on the balanced-synaptic-input and top-down-modulation framework of Wang et al. (2013) and selective inhibitory connectivity described by Liu et al. (2021). A shared Brian2 simulation core implements neuronal dynamics, synaptic interactions, and trial execution. \texttt{DESSiNe\_DM} supports real-time inspection of single-trial population activity (Fig.~\ref{fig1}), whereas \texttt{DESSiNe\_EL} supports batch generation, loading saved results, and analyzing effective energy landscapes and behavioral measures (Figs.~\ref{fig2}--\ref{fig5}).}
   \label{demo_workflow}
 \end{figure}
 
 \subsubsection*{Implementation}
-DESSiNe is implemented in Python (NumPy for numerical routines; Brian2 for
-biologically detailed spiking simulation) with a modular architecture built around
-two main modules:
-(i) \path{DESSiNe_DM.py}, which offers a real-time decision monitor; and
-(ii) \path{DESSiNe_EL.py}, which offers energy-landscape and performance/RT analysis.
-Supporting helper modules (\path{network_set.py}, \path{functions.py},
-\path{plot_func.py}) handle network construction, data generation, and multi-panel visualization; in this paper, we refer to the two executables as the main modules.
+
+DESSiNe is implemented in Python, using Brian2 for spiking neural network simulation, NumPy for numerical operations, PyQt5 for graphical user interfaces, and Matplotlib for visualization. The shared core includes \path{network_set.py} for network construction and synaptic configuration, \path{functions.py} for multi-trial simulation and analysis, and \path{plot_func.py} for activity visualization. The two applications provide different workflows while sharing the underlying network implementation.
+
+The default network contains 500 neurons: 60 in each of the two decision-selective excitatory populations, 50 in each inhibitory population, and 280 in the non-selective excitatory population. Additional control populations are included when top-down modulation is enabled. These population sizes are user-configurable rather than fixed biological population counts.
+
+The network configuration was informed by Wang et al.\ \citep{Wang2013}, with population ratios and synaptic conductances further adjusted empirically to support characteristic attractor-like decision dynamics. Specifically, the reference configuration was selected to maintain low spontaneous activity without excessive recurrent amplification, permit stimulus-driven competition and divergence between the decision-selective populations, and sustain choice-selective activity following stimulus withdrawal. These dynamical properties are consistent with recurrent attractor models of perceptual decision-making \citep{Wong2006,Wang2013}. The default settings therefore provide a practical starting point for simulation rather than a universally optimal network configuration.
 
 \subsubsection*{Module Design}
-\paragraph{\path{DESSiNe_DM.py} (real-time decision monitor)}
-The PyQt5 GUI streams E\_L/E\_R and I\_L/I\_R activity (membrane potentials, spike rasters, and firing rates) together with an NSE pool that stabilizes post-decision states after stimulus offset. Users can adjust population sizes, $\gamma$ parameters, and top-down (S,R) and immediately observe how decisions emerge under noise. \textit{(We standardize Evidence Strength as a percentage (\%); the DM input applies $I{L/R}=I_0(1\mp\text{str}/100)$ for consistency with batch modes)} Decision calling uses smoothed rates and an overlap criterion; we unify the thresholding and smoothing across modules (30-ms smoothing, overlap ratio 0.3 by default; see Methods).
-\paragraph{\path{DESSiNe_EL.py} (energy landscape \& SAT)}
-The GUI supports three workflows: (a) load existing result files to plot full-scale $U(x)$ or time-windowed $U(x,t)$ curves (up to 5 parameter groups overlaid; time-window mode requires a single, consistent parameter set); (b) run new trials to visualize energy landscapes; (c) run evidence strength sweeps to obtain performance/RT curves.
+
+\paragraph{\texttt{DESSiNe\_DM.py} (real-time decision monitor)}
+
+The PyQt5 interface allows users to configure population sizes, selective connectivity parameters ($\gamma$), and top-down modulation ($S$, $R$). To support online monitoring, the Brian2 simulation is advanced incrementally in 10-ms intervals of simulated time. DM uses a threshold-sample stopping rule and its final displayed crossing can differ from the online trigger or the input-offset event; it is not the core/EL batch classifier. After each interval, population firing rates are retrieved from Brian2 monitors to update the visualization and evaluate threshold-based decision criteria. Once a decision event is detected, sensory input is withdrawn and post-decision activity can be monitored. The resulting activity plots include firing rates, membrane potentials, and spike rasters. This incremental execution strategy enables visualization during simulation, although it does not guarantee execution at biological real-time speed.
+
+\paragraph{\texttt{DESSiNe\_EL.py} (energy landscape and SAT)}
+
+The EL interface supports three workflows: (a) loading existing simulation results to estimate full-record or time-windowed energy landscapes, with comparisons across up to five parameter groups for full-record plots; (b) running new batches of trials for energy-landscape estimation; and (c) running batches across predefined evidence-strength levels to generate psychometric and RT analyses. Simulation results can be saved and subsequently reloaded for analysis.
+
+The quality of the energy-landscape estimate depends on sampled trajectories and state-bin support. Trial counts must be justified for each configuration through sampling and support analysis; no universal count, including 1,000 trials, is a validated convergence threshold. The configuration-dependent results and limitations are reported in Quality control.
+
+\paragraph{Computational considerations}
+
+As an indicative performance reference, simulations were evaluated on a 2022 MacBook Air equipped with an Apple M2 processor, 8 GB of RAM, and macOS Sonoma 14.4.1. A single trial in \path{DESSiNe_DM} required approximately three minutes of wall-clock time, including continuous visualization updates. In contrast, \path{DESSiNe_EL} generally required less than one minute per trial under the tested conditions. This difference is primarily attributable to the absence of continuous plotting during batch execution and the early termination of trials once the decision criteria are satisfied. These timings are approximate observations rather than standardized benchmarks. Actual execution times depend on the network configuration, simulation duration, decision dynamics, visualization overhead, and hardware performance.
+
 \section*{EXAMPLE USAGE}
 
 \paragraph{Installation options}
-\begin{itemize}[leftmargin=*, itemsep=2pt, topsep=2pt]
-  \item \textbf{Standalone apps} (\emph{recommended}). 
-  PyInstaller builds for macOS/Windows bundle Python and all libraries; launch and use directly.
-  \item \textbf{From source} (\emph{developers}). 
-  Create a virtual environment and install \texttt{PyQt5}, \texttt{Brian2}, \texttt{matplotlib}, \texttt{NumPy}, \texttt{pandas}. 
-  Running from source and from the app bundle call the same back end and produce identical outputs.
-\end{itemize}
+The verified development environment uses Python 3.11. From a supplied revised checkout, create a virtual environment and build/install a standard wheel using a new, empty wheel directory:
+\begin{lstlisting}[basicstyle=\ttfamily\small,breaklines=true]
+python3.11 -m venv .venv
+source .venv/bin/activate
+python -m pip wheel --no-deps --wheel-dir wheelhouse .
+python -m pip install wheelhouse/dessine-*.whl
+python -m pip check
+\end{lstlisting}
+On Windows, activate \path{.venv/Scripts/activate} instead. Installing the wheel installs the pinned runtime dependencies; an editable installation is available for model modifications. The repository README gives the complete procedure. On Linux, GUI use also requires the Qt system libraries and a display described in \path{docs/linux_install.md}; headless batch use with Matplotlib's Agg backend does not require a desktop. Interactive Linux desktop verification was not completed in this revision; numerical CI provides a separate offscreen and headless test path. PyInstaller bundles provide an alternative deployment route, with platform-specific launch and signing checks described in \path{docs/deployment.md}. Source and standalone builds use the shared core, but numerical identity across independently built environments has not been demonstrated.
 
-\paragraph{Sample files (for quick start)}
-Because energy landscapes and performance/RT are aggregate statistics, we recommend using sufficiently many trials during validation to reduce sampling variability(e.g., $\ge 1000$ trials for stable landscapes and $\ge 100$ trials per evidence strength for psychometric/RT curves)
-For convenience, the repository includes a small set of example \path{.pkl} files (generated by DESSiNe)
-that can be loaded directly in \path{DESSiNe_EL} via \emph{Load data and plot}. These files allow users to
-quickly reproduce the representative plots in Figs.~\ref{fig2}--\ref{fig5} without running new simulations.
-\paragraph{Live, single-trial inspection (\path{DESSiNe_DM})}
+\paragraph{Sample files and worked example}
+\path{docs/tutorial.md} explains a selective-inhibition research question, DM inspection, EL loading/batches, and a local simulation route. \path{examples/batch_simulation.py} generates illustrative data, reloads the PKL results, writes trial-level CSV, and produces noninteractive figures; its small default run checks the workflow rather than a scientific effect. \path{docs/api.md} and \path{docs/data_format.md} document calls, units, returns, metadata, time origins and protocol compatibility.
+
+The numerical sources of the newly assembled Figs.~\ref{fig1}--\ref{fig5} are identified in the accompanying \path{figure_data_manifest.json}. Figure~\ref{fig1} is a declared one-trial DM demonstration; Figs.~\ref{fig2}--\ref{fig5} are analyses of identified archived simulation cohorts. Their numerical tables and plot arrays are supplied with that manifest. These associations do not recover the provenance of earlier manuscript screenshots. Historical population sizes, random seeds, integration step, generating version, smoothing width and independence beyond exact duplicate exclusion remain incompletely recorded. A fully author-confirmed tutorial dataset and public distribution location remain pending.
+
+\paragraph{Live, single-trial inspection (\texttt{DESSiNe\_DM})}
 Open the \path{DESSiNe_DM} application. On the \emph{Parameter Setting} panel, modify motif hyper-parameters (ex. $\gamma_{ee},\gamma_{ei},\gamma_{ie},\gamma_{ii}$), and optionally enable top-down control. In the \emph{Running Trial} window, set running parameters. Then start to stream membrane potentials, and rates for $E_L/E_R$, $I_L/I_R$, and NSE in real time. This mode is intended for interactive demonstration and does not write result files. The dynamic readout is exemplified in Fig.~\ref{fig1}, and the interaction flow is summarized in Fig.~\ref{demo_DM}.
 
 % figure demo_DM
 \begin{figure}[H]
   \centering
-  \includegraphics[width=0.75\linewidth]{demo_DM.png}
-  \caption{\textbf{Graphical interface of \path{DESSiNe_DM}.} Left: Upon executing \protect\path{DESSiNe_DM}, the users will see a Parameter Setting window where they can specify population sizes ($n_E,n_I,n_{NSE}$), motif hyper-parameters ($\gamma_{ee},\gamma_{ei},\gamma_{ie},\gamma_{ii}$), and optionally enable top-down control (\emph{Use top-down}) with $S$ and $R$ and click \emph{Confirm}. Right: After the parameters are confirmed, another window will pop up and the users can set timing, sensory input amplitude, evidence strength, and decision threshold (Hz), then click \emph{Start Running} to visualize a single decision trial in real time.}
+  \includegraphics[width=1.00\linewidth]{demo_DM.png}
+  \caption{\textbf{Parameter configuration and trial execution in DESSiNe\_DM.} The Parameter Setting dialog (left) specifies the excitatory, inhibitory, and NSE population sizes; four connectivity parameters ($\gamma_{EE}$, $\gamma_{EI}$, $\gamma_{IE}$, $\gamma_{II}$); and optional top-down input controlled by $S$ and $R$. After confirmation, the Running Trial window (right) allows users to set background and trial durations, sensory input amplitude, evidence strength, and the decision threshold before starting real-time visualization. The displayed values illustrate GUI operation and are not the configuration of the example trial in Fig.~\ref{fig1}.}
   \label{demo_DM}
 \end{figure}
 
-\paragraph{Load data and plot (\path{DESSiNe_EL})}
+\paragraph{Load data and plot (\texttt{DESSiNe\_EL})}
 \begin{itemize}[leftmargin=1.5em, itemsep=2pt, topsep=2pt]
   \item \textbf{Open and select mode.} Launch \path{DESSiNe_EL} and choose \emph{Load data and plot}.
   \item \textbf{Load files.} Click \emph{choose files} to add one or more \path{.pkl} files.
         \begin{itemize}[leftmargin=1.2em, itemsep=1pt]
-          \item Files are merged and grouped by embedded metadata: $\gamma$’s and evidence strength must match; if any file has \path{top_down=True}, then $S$ and $R$ must also match.
+          \item For landscapes, replicate files must have compatible metadata including evidence strength. Performance/RT curves group compatible network/protocol settings across strengths, then merge replicates within each strength. Population sizes, timing, classifier, smoothing, source hashes and conditional top-down settings remain compatibility constraints (\path{docs/data_format.md}); filenames do not determine grouping.
         \end{itemize}
   \item \textbf{Plot actions} (same window).
         \begin{itemize}[leftmargin=1.2em, itemsep=1pt]
           \item \textbf{Plot Energy\_Landscape (full scale):} overlay up to five parameter groups for direct comparison of $U(x)$.
-          \item \textbf{Plot Energy\_Landscape changes by time:} compute RT-aligned, time-windowed $U(x,t)$; requires a single, internally consistent parameter group (overlay disabled).
+          \item \textbf{Plot Energy\_Landscape changes by time:} estimate windowed $U(x,t)$ for a single compatible group (overlay disabled). Select the time-window origin explicitly; absolute simulation-start time is the revised default used for Fig.~\ref{fig3}. Unsupported windows are skipped. The dialog also exposes state bound, bin width, trial support, lag and pre-decision selection; Fig.~\ref{fig4} uses 0.4-Hz bins instead of the 0.1-Hz default.
           \item \textbf{Plot Performance (6 evidence strengths required):} build psychometric/chronometric curves; requires a complete set of evidence strengths \([0, 3.2, 6.4, 12.8, 25.6, 51.2]\%\) per group. If multiple complete groups are loaded, curves are compared across groups.
         \end{itemize}
   \item \textbf{Workflow}: Refer to Fig.~\ref{demo_EL_1}. Representative outputs: Fig.~\ref{fig2} (full-scale $U(x)$), Fig.~\ref{fig3} (time-windowed $U(x,t)$), Fig.~\ref{fig4} (multi-group overlay), Fig.~\ref{fig5} (Performance/RT).
@@ -243,49 +283,49 @@ Open the \path{DESSiNe_DM} application. On the \emph{Parameter Setting} panel, m
 % figure demo_EL_1
 \begin{figure}[H]
   \centering
-  \includegraphics[width=0.75\linewidth]{demo_EL_1.png}
-  \caption{\textbf{Graphical interface of \path{DESSiNe_EL} — \textit{Load data and plot} mode} Load one or more \path{.pkl} files, then choose: full-scale $U(x)$ (multi-group overlay), time-windowed $U(x,t)$ (single consistent group), or Performance/RT (six evidence strengths required; multiple complete groups supported for comparison).}
+  \includegraphics[width=.98\linewidth]{demo_EL_1.png}
+  \caption{\textbf{Loading and analyzing existing results in DESSiNe\_EL.} Selecting \emph{Load data and plot} (left) opens an interface for choosing saved \texttt{.pkl} files. Compatible trials at a given evidence strength can be combined for full-scale or window-dependent effective-potential estimation (upper right), whereas performance/decision-time analysis organizes results from multiple evidence strengths under compatible network settings (lower right). The illustrated selections of three and eighteen files are examples, not fixed file-count requirements; the current performance interface specifies six evidence-strength levels.}
   \label{demo_EL_1}
 \end{figure}
 
-\paragraph{Run new trials: plot energy landscape (\path{DESSiNe_EL})}
-Select \emph{Run new trials (energy)} to compute, in real time, how $N$ trials at a single evidence strength aggregate into an energy landscape. Configure all parameters first. Then in \emph{Execution}, set the energy-mode evidence strength (\%) and click \emph{Run}. The interface displays per-trial decision calls during execution; upon completion, the full-scale and time-windowed landscapes (cf. Fig.~\ref{fig2} and Fig.~\ref{fig3}) can be rendered and the results optionally saved to a single \path{.pkl} with metadata. Because the landscape estimator benefits from large sample sizes, batch generation via existing files or \path{data_generator.py} is recommended when demonstration of per-trial dynamics is not required. The workflow is shown in Fig.~\ref{demo_EL_2}.
+\paragraph{Run new trials: plot energy landscape (\texttt{DESSiNe\_EL})}
+Select \emph{Run new trials (energy)} to compute, in real time, how $N$ trials at a single evidence strength aggregate into an energy landscape. Configure all parameters first. Then in \emph{Execution}, set the energy-mode evidence strength (\%) and click \emph{Run}. The interface displays per-trial decision calls during execution; upon completion, the full-scale landscape and supported time-windowed landscapes can be rendered using the explicitly selected analysis settings and the results optionally saved to a single \path{.pkl} with metadata. Because the landscape estimator benefits from large sample sizes, batch generation via existing files or \path{data_generator.py} is recommended when demonstration of per-trial dynamics is not required. The workflow is shown in Fig.~\ref{demo_EL_2}.
 
 \begin{figure}[H]
   \centering
-  \includegraphics[width=0.75\linewidth]{demo_EL_2.png}
-  \caption{\textbf{Graphical interface of \path{DESSiNe_EL} — \textit{Run new trials (energy landscape)} mode.} Configure top-down and other parameters, set the single-evidence strength value in \emph{Execution}, run the trials, then plot $U(x)$ or $U(x,t)$ and optionally save the aggregated results as one \path{.pkl}.}
+  \includegraphics[width=.98\linewidth]{demo_EL_2.png}
+  \caption{\textbf{Configuring an energy-landscape batch in DESSiNe\_EL.} After choosing \emph{Run new trials (energy landscape)} (upper left), users configure optional top-down parameters $S$, $R$, and the control population size (lower left), followed by neuronal populations, connectivity, trial count, timing, input amplitude, and decision threshold (upper right). The execution dialog (lower right) specifies the evidence strength for the batch. The screenshot shows an illustrative five-trial run at 3.2\% evidence with top-down control enabled. Five trials demonstrate the workflow but are not sufficient to establish a numerically converged landscape.}
   \label{demo_EL_2}
 \end{figure}
 
-\paragraph{Run new trials: plot performance/RT (\path{DESSiNe_EL})}
-Select \emph{Run new trials (performance/RT)} to sweep the six evidence strengths \([0, 3.2, 6.4, 12.8, 25.6, 51.2]\%\) and generate psychometric and chronometric summaries in a single run. Parameter setup mirrors the energy mode. After execution, the summary figure is displayed, and the software offers to save six \path{.pkl} files—one per evidence strength—with identical metadata apart from evidence strength. These files are subsequently recognized as a complete group under \emph{Load data and plot}, enabling comparison across parameter sets. The workflow is summarized in Fig.~\ref{demo_EL_3}.
+\paragraph{Run new trials: plot performance/RT (\texttt{DESSiNe\_EL})}
+Select \emph{Run new trials (performance/RT)} to sweep the six evidence strengths \([0, 3.2, 6.4, 12.8, 25.6, 51.2]\%\) and generate psychometric and chronometric summaries in a single run. Parameter setup mirrors the energy mode. After execution, the summary figure is displayed, and the software offers to save six \path{.pkl} files---one per evidence strength---with identical metadata apart from evidence strength. These files are subsequently recognized as a complete group under \emph{Load data and plot}, enabling comparison across parameter sets. The workflow is summarized in Fig.~\ref{demo_EL_3}.
 
 \begin{figure}[H]
   \centering
-  \includegraphics[width=0.75\linewidth]{demo_EL_3.png}
-  \caption{\textbf{Workflow of \path{DESSiNe_EL} — Run new trials (performance/RT).} Execute a six-evidence-strength sweep, visualize Performance/RT, and optionally save one \path{.pkl} per evidence strength for later grouped analysis. Those file are recognized by the \emph{Load data and plot} mode even if renamed.}
+  \includegraphics[width=1.00\linewidth]{demo_EL_3.png}
+  \caption{\textbf{Performance/decision-time batch workflow in DESSiNe\_EL.} The user selects \emph{Run new trials (performance/RT)} (left), configures the simulation parameters, and launches trial execution (upper right). The application offers to save the generated results as \texttt{.pkl} files with metadata (lower panels), allowing subsequent loading and comparison across evidence strengths. Only representative stages of the GUI workflow are displayed; intermediate parameter dialogs are omitted.}
   \label{demo_EL_3}
 \end{figure}
 
 
-\paragraph{For advanced users use (developer API)}
+\paragraph{Advanced programmatic use}
 For users who wish to script batch runs or modify models beyond the GUI, the following entry points are recommended.
 \begin{itemize}[leftmargin=*, itemsep=2pt, topsep=2pt]
 
   \item \textbf{Helper functions (used in \path{DESSiNe_DM} and \path{DESSiNe_EL})}
   \begin{itemize}[leftmargin=1.2em]
-    \item \path{network_set.py}: includes methods to construct the neuron network, can set spiking neuron model parameters here, like \path{init\_parameters()} (default neuron/synapse constants); \path{build_network()} (population sizes, connection matrices, selective inhibition mapping via $\gamma$; top–down BSI injection with $S,R$).
-    \item \path{functions.py}: includes methods to run trials and summarize/visualize the result, for example \path{DataGeneration()}; \path{run_experiment()};\path{calculate_performance()}; \path{plot_energy_landscapes()}
+    \item \path{network_set.py}: includes methods to construct the neuron network, can set spiking neuron model parameters here, like \path{init_parameters()} (default neuron/synapse constants); \path{build_network()} (population sizes, connection matrices, selective inhibition mapping via $\gamma$; top--down BSI injection with $S,R$).
+    \item \path{functions.py}: includes methods to run trials and summarize/visualize the result, for example \path{DataGeneration()}; \path{run_experiment()}; \path{calculate_performance()}; \path{plot_energy_landscapes()}
     \item \path{plot_func.py}: provides plotting routines specialized for visualizing the decision process (membrane potential, spikes and  firing rate over time)
   \end{itemize}
 
 
-  \item \textbf{Data Generation Function: \path{data_generator.py} } 
+  \item \textbf{Data Generation Function: \path{data_generator.py} }
     Generates GUI-compatible \path{.pkl} result bundles for single-evidence-strength energy-landscape runs or six-evidence-strength performance/RT sweeps, using the same metadata schema as the EL GUI, but saving time by omitting real-time plotting. Main methods include \path{data_generator()}, \path{_filename_base_from_params()},
     \path{_build_metadata()}, \path{_compose_filepath()}, \path{_save_pkl()}.
- 
-  \item \textbf{Extend the model}
+
+  \item \textbf{Extending the model}
   \begin{itemize}[leftmargin=1.2em]
     \item Change spiking neuron equations or synaptic dynamics in \path{network_set.py}; adjust selective-inhibition mapping via $\gamma$ and BSI ($S,R$).
     \item Recommend keeping the metadata keys consistent when writing new files so \path{DESSiNe_EL} can auto-group/overlay runs.
@@ -296,89 +336,145 @@ For users who wish to script batch runs or modify models beyond the GUI, the fol
 
 
 \section*{Quality control}
-\textcolor{black}{
-Quality control in DESSiNe focuses on functional validation of the two GUIs and
-sanity checks of model/analysis outputs against well-established qualitative signatures
-of two-choice attractor decision networks. All checks use simulated data generated by the DESSiNe.
-}
-\textcolor{black}{
-The current release is validated primarily via end-to-end functional tests and
-output sanity checks. Tests were performed on the platforms listed in the Availability section.
-}
-\textcolor{black}{(Execution steps are described in \emph{Example Usage}; below we list expected outcomes.)}
+Quality control distinguishes functional verification, numerical analysis
+checks, and scientific model benchmarks. Executable tests cover analytic
+linear-drift, double-well and finite-lag Ornstein--Uhlenbeck references,
+decision-time definitions, both choice populations, no-decision outcomes,
+trajectory alignment, compatible metadata-based merging, and short actual
+Brian2 simulations. The local execution record, source hashes, JUnit output
+and coverage are supplied with the supplementary validation package. Coverage
+does not represent complete interactive GUI or cross-platform verification.
+A Numerical QC workflow is provided; a successful remote execution of this
+revised numerical test suite has not been verified.
+
+The four functional checks are retained here rather than in Example Usage:
 \begin{enumerate}
-\item \textbf{\path{DESSiNe_DM} (single-session run):}
-during stimulus, one of $\texttt{E\_L}/\texttt{E\_R}$ rates should rise and cross the decision threshold, followed by a brief post-decision relaxation as the network converges to the winning attractor state; DM should not write output files by design.
-\item \textbf{\path{DESSiNe_EL} (energy mode, 0\% evidence):}
-the full-scale $U(x)$ should be concave and approximately symmetric around $\Delta E \approx 0$; time-windowed plots should show progressively deepening wells as evidence accumulates.
-\item \textbf{\path{DESSiNe_EL} (performance/RT):}
-performance should increase monotonically with evidence strength and mean RT should decrease.
-\item \textbf{\texttt{Load data and plot} (I/O integrity):}
-multiple \path{.pkl} files with identical embedded metadata should be merged and grouped consistently; renaming files should not change grouping or overlay behavior.
+\item \textbf{Single-session monitoring:} population activity and decision/event
+annotations are checked against the recorded quantities; this is not a
+universal claim of post-decision convergence to a winning attractor.
+\item \textbf{Landscape analysis:} analytic reference fixtures test integration
+sign and scale; empirical plots require explicit alignment and sufficient
+state-bin support. Concavity or progressively deepening wells is not imposed
+as a universal expected outcome.
+\item \textbf{Decision summaries:} accepted left and right decisions enter
+stimulus-relative decision-time summaries. Conditional accuracy and the
+no-decision fraction are reported separately; zero evidence has no designated
+correct response.
+\item \textbf{Data reuse:} trajectory alignment, lossless trial merging and
+metadata/protocol compatibility are checked; grouping is determined by
+embedded metadata rather than filenames.
 \end{enumerate}
 
-\paragraph{Representative outputs}
-\textcolor{black}{
-Representative outputs used in these checks are shown in Figs.~\ref{fig1}--\ref{fig5};
-the corresponding example \path{.pkl} files are provided in the code repository.
-}
+Sampling sensitivity was assessed using existing archived cohorts, state-bin
+widths of 0.1, 0.2 and 0.4 Hz, drift lags of 10, 20 and 40 ms, and requested
+bootstrap sample sizes of 50, 100 and 200 trials, resampled with replacement
+first across files and then trials. The existing practical target required
+at least 80\% usable bootstrap replicates and a 95th-percentile normalized
+error no greater than 0.20 relative to the finite full-cohort estimate.
+Some configurations met this target and others did not. These overlapping
+finite-reference comparisons do not establish a universal trial-count
+threshold or numerical convergence.
+
+A held-out confirmation used 360 trials across two connectivity settings and
+six evidence levels, with 30 trials per cell. Both settings displayed the
+expected descriptive accuracy/decision-time trends over positive evidence.
+However, the tested selective-inhibition configuration did not improve the
+joint efficiency endpoint. The opposing-attractor time-evolution claim
+remained unresolved because common-state support was insufficient.
+
+Whole-network timestep equivalence was not established. At zero evidence,
+halving the integration step increased conditional mean decision time by
+approximately 29--35\%. Input-count discretization also changes with the
+timestep, and the mapping of the normalized NMDA voltage expression to the
+published physical-unit formulation requires clarification. No neuronal or
+synaptic equation was changed during this validation. The supplementary
+qualitative benchmark explicitly separates observed behavior, results not
+reproduced, and unresolved mechanisms, including BSI modulation. These checks
+do not constitute quantitative replication of all original-model results.
+
+A one-seed fixed-event probe applied identical reference-grid external event counts at both integration steps. Choice direction agreed in both configurations, while decision time increased by approximately 1.0\% and 31.5\%, respectively. This restricted probe does not establish population-level timestep convergence or attribute all differences to one source.
+
+\paragraph{Representative outputs and denominators}
+Figures~\ref{fig1}--\ref{fig5} illustrate declared software outputs and archived-data reanalyses, separately from the 360-trial held-out confirmation above. The archived behavioral curves use both completed choice sides, with background duration subtracted from stored decision times. They are conditional on accepted decisions, so no-decision rates and denominators are retained in Table~\ref{tab:archived_denominators}. Nominal Wilson intervals treat the saved trials as observations; incomplete historical seed and independence records limit their interpretation. The archived data support descriptive comparisons, not quantitative equivalence to the complete published models.
+
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Denominators for Fig.~\ref{fig5}. U denotes $\gamma_{EI}=\gamma_{IE}=0$; S denotes $\gamma_{EI}=\gamma_{IE}=1.25$. Other settings are stated in the figure caption. Decided/requested counts include both choice sides; ND is the percentage without an accepted decision.}
+\label{tab:archived_denominators}
+\begin{tabular}{r r r r r}
+\hline
+Evidence (\%) & U: decided/requested & U: ND (\%) & S: decided/requested & S: ND (\%) \\
+\hline
+0 & 520/550 & 5.5 & 422/700 & 39.7 \\
+3.2 & 532/550 & 3.3 & 381/600 & 36.5 \\
+6.4 & 294/300 & 2.0 & 160/200 & 20.0 \\
+12.8 & 300/300 & 0.0 & 194/200 & 3.0 \\
+25.6 & 300/300 & 0.0 & 200/200 & 0.0 \\
+51.2 & 300/300 & 0.0 & 200/200 & 0.0 \\
+\hline
+\end{tabular}
+\end{table}
 
 \paragraph{Support}
 Users can request support by opening an issue in the project repository and are welcome to contribute via pull requests. For collaboration or theoretical extensions, please contact the corresponding author via GitHub (\path{@Tommy7414}) or email (\path{jerry74144@gmail.com}).
 \begin{figure}[H]
-    \centering
-    \includegraphics[width=1\linewidth]{Fig1_DESSiNe_EL.png}
-    \caption{Single session illustrating the competition between $E_L$ and $E_R$ (rates smoothed online), accompanying inhibitory ($I_L, I_R$) and NSE activity, and the decision call (first threshold crossing, $\text{thr}=60$ Hz by default) followed by a brief post-decision relaxation as the network converges to the winning attractor state. Background $\rightarrow$ stimulus $\rightarrow$ post-decision phases are shown.}
-    \label{fig1}
+  \centering
+  \includegraphics[width=1.00\linewidth]{Fig1_DESSiNe_EL.png}
+  \caption{\textbf{Single-trial neural population activity in DESSiNe\_DM.} Rows show activity of the choice-selective excitatory pools ($E_L$, $E_R$), the inhibitory pools ($I_L$, $I_R$), and NSE. Columns show representative membrane variables (model units), spike raster plots (neuron index), and smoothed population firing rates (Hz). The example contains 60 neurons in each excitatory pool, 50 in each inhibitory pool, and 280 NSE neurons, with $(\gamma_{EE},\gamma_{EI},\gamma_{IE},\gamma_{II}) =(1.2,0,0,0)$, top-down modulation disabled, input amplitude 0.00156 (model units), 51.2\% evidence, and a 60-Hz decision threshold. Times are relative to simulation start: the dotted line marks stimulus onset (400 ms), the annotated DM decision readout occurs at 676.3 ms, and the dashed line marks stimulus offset (690 ms), followed by 500 ms of continued recording. The decision readout uses the existing final 30-ms smoothing, whereas the plotted rates use 10-ms smoothing; it is distinct from the input-offset event. This is a software demonstration, not recovered historical trial data. Source: DM-DEMO, seed 20261130, as identified in \texttt{figure\_data\_manifest.json}.}
+  \label{fig1}
 \end{figure}
 \begin{figure}[H]
-    \centering
-    \includegraphics[width=0.75\linewidth]{Fig2_DESSiNe_EL.png}
-    \caption{Full-scale potential $U(x)$ for a single parameter set at one evidence strength (typically 0\%). $x$ is $\Delta E=\text{rate}_{ER}-\text{rate}_{EL}$ and $U(x)$ is obtained by integrating $-\langle \Delta E(t+\Delta)-\Delta E(t)\rangle$ across all trials (default window $\Delta\approx20$ ms, limit $\pm40$ Hz); curve is centered so $U(0)=0$.}
-    \label{fig2}
+  \centering
+  \includegraphics[width=.98\linewidth]{Fig2_DESSiNe_EL.png}
+  \caption{\textbf{Full-scale effective potential at zero evidence.} The condition uses $(\gamma_{EE},\gamma_{EI},\gamma_{IE},\gamma_{II}) =(1.25,1.25,1.25,0)$ with top-down modulation disabled. Of 700 requested trials, 422 yield recorded trajectories retained for the estimate. The projected state is the firing-rate difference $x=r_{E_R}-r_{E_L}$ (Hz). The reported analysis uses a 20-ms drift lag and 0.1-Hz state bins, with at least ten contributing trials per supported bin. The resulting effective potential $U(x)$ has units Hz$^2$/ms and is referenced to $U(0)=0$. Within the displayed domain, the profile is relatively flat near the center and decreases toward larger $|x|$; this projected profile alone does not establish the stability of distinct attractor basins. Source: ARCH-S-0 in \texttt{figure\_data\_manifest.json}.}
+  \label{fig2}
 \end{figure}
 \begin{figure}[H]
-    \centering
-    \includegraphics[width=0.75\linewidth]{Fig3_DESSiNe_EL.png}
-    \caption{Temporal evolution of $U(x)$ for the same selective-inhibition parameter set using successive 200-ms windows referenced to the first threshold crossing (RT). Early windows are shallow and later windows deepen, showing evidence accumulation; optional integration bound $B$ (e.g., $|x|\le B$) restricts the domain used for the estimate.}
-    \label{fig3}
-\end{figure}
-\begin{figure}
-    \centering
-    \includegraphics[width=0.75\linewidth]{Fig4_DESSiNe_EL.png}
-    \caption{Full-scale $U(x)$ overlaid for multiple metadata-defined groups (labels show $\gamma_{EE},\gamma_{EI},\gamma_{IE},\gamma_{II}$ and, when enabled, $S,R$). Curves are computed exactly as in Fig. 2 and reveal how coupling/top-down settings reshape the decision landscape. Up to five groups can be compared.}
-    \label{fig4}
+  \centering
+  \includegraphics[width=.98\linewidth]{Fig3_DESSiNe_EL.png}
+  \caption{\textbf{Window-dependent effective potentials at zero evidence.} The network uses $(\gamma_{EE},\gamma_{EI},\gamma_{IE},\gamma_{II}) =(1.25,1.25,1.25,0)$ with top-down input disabled. Six overlapping 200-ms windows are analyzed at 50-ms increments: 650--850, 700--900, 750--950, 800--1000, 850--1050, and 900--1100 ms, all measured from simulation start rather than aligned to individual reaction times. The reported analysis uses a 20-ms drift lag and 0.1-Hz state bins within $|x|\leq40$ Hz, with at least ten distinct contributing trials per supported bin. Trajectories are restricted to their accepted-decision prefixes. The state variable is $x=r_{E_R}-r_{E_L}$, and each effective potential is referenced to $U(0)=0$. The changing profiles and unequal supported state ranges illustrate window-dependent estimates of the projected dynamics; they do not independently demonstrate monotonically deepening wells or the disappearance of an attractor. Source: ARCH-S-0 in \texttt{figure\_data\_manifest.json}.}
+  \label{fig3}
 \end{figure}
 \begin{figure}[H]
-    \centering
-    \includegraphics[width=0.75\linewidth]{Fig5_DESSiNe_EL.png}
-    \caption{Performance (fraction of $E_R$ choices) and mean RT with SD error bars across the six evidence strengths $[0, 3.2, 6.4, 12.8, 25.6, 51.2]\%$. Results merge all compatible \path{.pkl} files within each parameter group; performance increases and RT decreases with evidence strength, with optional overlays to compare up to five groups.}
-    \label{fig5}
+  \centering
+  \includegraphics[width=.98\linewidth]{Fig4_DESSiNe_EL.png}
+  \caption{\textbf{Effective-potential profiles across inhibitory-connectivity settings.} At zero evidence and with top-down modulation disabled, $\gamma_{EE}=1.25$ and $\gamma_{II}=0$ remain fixed, while $\gamma_{EI}=\gamma_{IE}$ is 0 (blue), 0.5 (green), or 1.25 (orange). The respective numbers of recorded/requested trials are 520/550, 199/200, and 422/700. The potentials are estimated using a 20-ms drift lag and 0.4-Hz state bins, with at least ten distinct contributing trials per supported bin and $U(0)=0$; this bin width differs from Fig.~\ref{fig2}. The curves show connectivity-associated differences in the projected potential geometry; unequal retained-trial fractions should be considered when interpreting these contrasts. Sources: ARCH-U-0, ARCH-M-0, and ARCH-S-0 in \texttt{figure\_data\_manifest.json}.}
+  \label{fig4}
+\end{figure}
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=.95\linewidth]{Fig5_DESSiNe_EL.png}
+  \caption{\textbf{Conditional right-choice probability and decision time across evidence strengths.} The two configurations have $\gamma_{EI}=\gamma_{IE}=0$ (blue) or $1.25$ (orange), with $\gamma_{EE}=1.25$, $\gamma_{II}=0$, and no top-down input. (a) Conditional right-choice probability, $P(E_R\mid\mathrm{decision})$, with nominal Wilson 95\% confidence intervals; at zero evidence this is a choice probability, not an accuracy measure. (b) Mean stimulus-relative decision time for completed left- and right-choice trials, with population standard-deviation bars ($\mathrm{ddof}=0$). The six evidence strengths are 0, 3.2, 6.4, 12.8, 25.6, and 51.2\%; points are joined for display without fitted curves. The horizontal axis uses a symmetric-log transform: 0--3.2\% is linear and larger positive values are logarithmic. Trial denominators and no-decision fractions are reported in Table~\ref{tab:archived_denominators} and the accompanying behavioral data. The figure is a programmatically generated analysis of saved simulation results rather than a single-group GUI screenshot. Sources: ARCH-U and ARCH-S in \texttt{figure\_data\_manifest.json}.}
+  \label{fig5}
 \end{figure}
 
 
 \section*{(2) Availability}
 \vspace{0.5cm}
 \section*{Operating system}
-DESSiNe is available for macOS, Windows, and Linux. The software is distributed through a public GitHub repository, and prebuilt standalone application bundles are provided via the GitHub Releases page. Release assets are generated for each supported platform and are provided separately for the Decision-Making module (\path{DESSiNe_DM}) and the Energy-Landscape module (\path{DESSiNe_EL}).
+The source targets macOS, Windows and Linux. Verification reported here is bounded by the supplied local macOS records; interactive Linux desktop verification was not completed, and cross-platform numerical equivalence has not been established. The public GitHub repository and Releases page distribute source and platform-specific standalone assets. Bundle availability does not establish application-launch compatibility, macOS signing or notarization; see \path{docs/deployment.md}. The revised local checkout is distinct from those historical release assets.
 
 \section*{Programming language}
-Python~3.9--3.12. Python~3.13 is currently unsupported.
+Python 3.11 is the verified environment; current package metadata requires Python $\geq3.11$. Other Python versions require separate verification.
 
 \section*{Additional system requirements}
 For typical interactive use (GUI mode), the main requirements are a standard desktop/laptop environment with a graphical display. For batch runs (energy landscape or performance/RT sweeps), runtime scales with the number of trials; we recommend sufficient RAM and CPU resources for large trial counts.
 
 \section*{Dependencies}
 DESSiNe is implemented in Python and depends on:
-PyQt5 ($\ge$ 5.10), Brian2 ($\ge$ 2.0.1), NumPy ($\ge$ 1.18), Matplotlib ($\ge$ 3.0), pandas ($\ge$ 1.0).
+PyQt5 5.15.11, Brian2 2.9.0, NumPy 2.3.1, Matplotlib 3.10.5, pandas 2.3.3 and the additional runtime packages pinned in \path{requirements.txt}. The package build reads those pins; resolved transitive dependencies and platform libraries must also be recorded for reproduction.
 
 \section*{List of contributors}
-SUNG-I TSAI – Main contributor (code, writing).
-Chung-Chuan Lo – Contributor (writing, review).
+SUNG-I TSAI -- Main contributor (code, writing).
+Chung-Chuan Lo -- Contributor (writing, review).
 
 \section*{Software location:}
 
-{\bf Archive} 
+This reviewer revision is version 1.2.4, with local macOS builds checked against the revised source. The source is identified by the Git tag \texttt{reviewer-v1.2.4}. A new Zenodo archive for this revision has not yet been published. The archive details below identify the earlier version 1.2.3 release.
+
+{\bf Archive} (historical release metadata supplied by the authors; the present revision is not yet archived)
 
 \begin{description}[noitemsep,topsep=0pt]
 	\item[Name:] Zenodo
@@ -406,13 +502,22 @@ DESSiNe provides a reusable spiking decision-network workflow for studying attra
 
 For users who wish to extend the model, \path{network_set.py} serves as the main entry point for modifying network construction and circuit motifs, while \path{functions.py} exposes the core routines for running experiments and analysis; for headless batch generation of GUI-compatible result files, \path{data_generator.py} provides a scriptable pathway that follows the same metadata schema.
 
+For example, in a separate research copy, users can change the single \path{tau_GABA = 5*ms} assignment in \path{create_synapses()} to \path{tau_GABA = 10*ms}, restart the application, and compare firing-rate trajectories, choice outcomes, decision times and supported landscapes while holding the task and other parameters fixed. This is a source-level modification rather than a GUI parameter or a validated alternative setting. The worked instructions in \path{docs/api.md} explain which GABA projections are affected and the need to rerun relevant checks and retain the modified source identity.
+
+For external analysis, the trial-level CSV and documented read-only trajectory arrays provide starting points for fitting drift-diffusion models, comparing population decision variables with EEG/MEG-derived signals, or using simulated summaries in Bayesian parameter estimation. These applications require external analysis tools and appropriate data transformations; they are not built-in or independently validated integrations.
+
+Scalability is constrained by the densely connected architecture. Increasing all population sizes proportionally at fixed connection density increases the number of synapses approximately quadratically with neuron count, raising memory and runtime demands. Larger configurations may require synaptic-strength adjustment and renewed assessment of decision dynamics and landscape state-bin support. Large-scale performance and dynamical equivalence have not been systematically benchmarked.
+
+Reuse is supported by the installation instructions, worked research workflow, Python API reference, saved-data specification and executable batch example described above. PKL containers hold embedded metadata and ten-slot per-trial records, with explicit times in ms and rates in Hz; no-decision entries and protocol differences must be preserved. New experiments should record seeds, population sizes, source identity and complete settings, and establish numerical reliability for their chosen parameters. The documented scientific limitations on NMDA calibration, BSI and timestep/sampling sensitivity apply to derived studies as well.
+
 \section*{Acknowledgements}
 We thank members of the Lo lab, including Ning Chang and Chen-Chieh Liao, for helpful discussions and valuable research advice. We also thank our families for their support throughout this project. We acknowledge National Taiwan University and National Tsing Hua University for providing computational resources and research infrastructure that supported this work.
 
 \section*{Funding statement}
 
 National Science and Technology Council:
-Grant numbers NSTC 114-2311-B-007 -016 -MY3 & NSTC 114-2321-B-007-006 -
+Grant numbers NSTC 114-2311-B-007-016-MY3 \& NSTC 114-2321-B-007-006
+% Author verification pending: confirm the complete second NSTC grant identifier.
 
 \section*{Competing interests}
 

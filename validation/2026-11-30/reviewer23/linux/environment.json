@@ -1,0 +1,191 @@
+{
+  "timestamp_utc": "2026-11-29T20:03:27.142919+00:00",
+  "recorder_python": "3.11.13 (main, Jun  3 2025, 18:38:25) [Clang 16.0.0 (clang-1600.0.26.6)]",
+  "host_platform": "macOS-14.4.1-arm64-arm-64bit",
+  "executables": {
+    "docker": "/usr/local/bin/docker",
+    "podman": null,
+    "colima": null,
+    "limactl": null,
+    "python3.11": "/Users/Jer_ry/.pyenv/shims/python3.11"
+  },
+  "source_hashes": {
+    "pyproject.toml": "872b054d5b7f3173b51001f810138130ba2aa91562d9476fdc170a0519ef01dc",
+    "requirements.txt": "5f3252ecb093ace8ef5a4022746f84e098b06e9f186c0a6d5c2fea9437c24ff6",
+    "src/dessine/core/functions.py": "7c2bdfb888a37d86b16ea327497c9430990b5021be98a6619a2b3a06bd8ebe84",
+    "src/dessine/core/data_generator.py": "867a7465404f0e3a72f94a5df0a4aef607c995154820d79b27d508e5d25da781"
+  },
+  "commands": [
+    {
+      "argv": [
+        "sw_vers"
+      ],
+      "exit_code": 0,
+      "stdout": "ProductName:\t\tmacOS\nProductVersion:\t\t14.4.1\nBuildVersion:\t\t23E224\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "uname",
+        "-m"
+      ],
+      "exit_code": 0,
+      "stdout": "arm64\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/usr/local/bin/docker",
+        "version"
+      ],
+      "exit_code": 1,
+      "stdout": "Client:\n Version:           28.1.1\n API version:       1.49\n Go version:        go1.23.8\n Git commit:        4eba377\n Built:             Fri Apr 18 09:49:45 2025\n OS/Arch:           darwin/arm64\n Context:           desktop-linux\n",
+      "stderr": "Cannot connect to the Docker daemon at unix:///Users/Jer_ry/.docker/run/docker.sock. Is the docker daemon running?\n"
+    },
+    {
+      "argv": [
+        "/usr/local/bin/docker",
+        "context",
+        "show"
+      ],
+      "exit_code": 0,
+      "stdout": "desktop-linux\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/usr/local/bin/docker",
+        "context",
+        "ls"
+      ],
+      "exit_code": 0,
+      "stdout": "NAME              DESCRIPTION                               DOCKER ENDPOINT                                ERROR\ndefault           Current DOCKER_HOST based configuration   unix:///var/run/docker.sock                    \ndesktop-linux *   Docker Desktop                            unix:///Users/Jer_ry/.docker/run/docker.sock   \n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/usr/local/bin/docker",
+        "info",
+        "--format",
+        "server={{.ServerVersion}} os={{.OperatingSystem}} arch={{.Architecture}}"
+      ],
+      "exit_code": 1,
+      "stdout": "server= os= arch=\n",
+      "stderr": "Cannot connect to the Docker daemon at unix:///Users/Jer_ry/.docker/run/docker.sock. Is the docker daemon running?\n"
+    }
+  ],
+  "pypi_releases": [
+    {
+      "url": "https://pypi.org/pypi/PyQt5/5.15.11/json",
+      "version": "5.15.11",
+      "requires_python": ">=3.8",
+      "requires_dist": [
+        "PyQt5-sip<13,>=12.15",
+        "PyQt5-Qt5<5.16.0,>=5.15.2"
+      ],
+      "release_files": [
+        {
+          "filename": "PyQt5-5.15.11-cp38-abi3-macosx_11_0_arm64.whl",
+          "packagetype": "bdist_wheel",
+          "url": "https://files.pythonhosted.org/packages/11/64/42ec1b0bd72d87f87bde6ceb6869f444d91a2d601f2e67cd05febc0346a1/PyQt5-5.15.11-cp38-abi3-macosx_11_0_arm64.whl",
+          "digests": {
+            "blake2b_256": "116442ec1b0bd72d87f87bde6ceb6869f444d91a2d601f2e67cd05febc0346a1",
+            "md5": "caa62459f20ff1dd9fec4bea6ff34478",
+            "sha256": "c8b03dd9380bb13c804f0bdb0f4956067f281785b5e12303d529f0462f9afdc2"
+          }
+        },
+        {
+          "filename": "PyQt5-5.15.11-cp38-abi3-macosx_11_0_x86_64.whl",
+          "packagetype": "bdist_wheel",
+          "url": "https://files.pythonhosted.org/packages/49/f5/3fb696f4683ea45d68b7e77302eff173493ac81e43d63adb60fa760b9f91/PyQt5-5.15.11-cp38-abi3-macosx_11_0_x86_64.whl",
+          "digests": {
+            "blake2b_256": "49f53fb696f4683ea45d68b7e77302eff173493ac81e43d63adb60fa760b9f91",
+            "md5": "0ca3747a3040a183b53a35d5ddc5f400",
+            "sha256": "6cd75628f6e732b1ffcfe709ab833a0716c0445d7aec8046a48d5843352becb6"
+          }
+        },
+        {
+          "filename": "PyQt5-5.15.11-cp38-abi3-manylinux_2_17_x86_64.whl",
+          "packagetype": "bdist_wheel",
+          "url": "https://files.pythonhosted.org/packages/b4/8c/4065950f9d013c4b2e588fe33cf04e564c2322842d84dbcbce5ba1dc28b0/PyQt5-5.15.11-cp38-abi3-manylinux_2_17_x86_64.whl",
+          "digests": {
+            "blake2b_256": "b48c4065950f9d013c4b2e588fe33cf04e564c2322842d84dbcbce5ba1dc28b0",
+            "md5": "7265e540dc1cf21ad564286cc293a021",
+            "sha256": "cd672a6738d1ae33ef7d9efa8e6cb0a1525ecf53ec86da80a9e1b6ec38c8d0f1"
+          }
+        },
+        {
+          "filename": "PyQt5-5.15.11-cp38-abi3-win32.whl",
+          "packagetype": "bdist_wheel",
+          "url": "https://files.pythonhosted.org/packages/f3/f0/ae5a5b4f9b826b29ea4be841b2f2d951bcf5ae1d802f3732b145b57c5355/PyQt5-5.15.11-cp38-abi3-win32.whl",
+          "digests": {
+            "blake2b_256": "f3f0ae5a5b4f9b826b29ea4be841b2f2d951bcf5ae1d802f3732b145b57c5355",
+            "md5": "342f126076df20f52010a6702e842756",
+            "sha256": "76be0322ceda5deecd1708a8d628e698089a1cea80d1a49d242a6d579a40babd"
+          }
+        },
+        {
+          "filename": "PyQt5-5.15.11-cp38-abi3-win_amd64.whl",
+          "packagetype": "bdist_wheel",
+          "url": "https://files.pythonhosted.org/packages/56/d5/68eb9f3d19ce65df01b6c7b7a577ad3bbc9ab3a5dd3491a4756e71838ec9/PyQt5-5.15.11-cp38-abi3-win_amd64.whl",
+          "digests": {
+            "blake2b_256": "56d568eb9f3d19ce65df01b6c7b7a577ad3bbc9ab3a5dd3491a4756e71838ec9",
+            "md5": "00472a1ff018ade8149ba94de90ce5f7",
+            "sha256": "bdde598a3bb95022131a5c9ea62e0a96bd6fb28932cc1619fd7ba211531b7517"
+          }
+        },
+        {
+          "filename": "PyQt5-5.15.11.tar.gz",
+          "packagetype": "sdist",
+          "url": "https://files.pythonhosted.org/packages/0e/07/c9ed0bd428df6f87183fca565a79fee19fa7c88c7f00a7f011ab4379e77a/PyQt5-5.15.11.tar.gz",
+          "digests": {
+            "blake2b_256": "0e07c9ed0bd428df6f87183fca565a79fee19fa7c88c7f00a7f011ab4379e77a",
+            "md5": "51ff7c7ccec76a5de36db3ff88140eaf",
+            "sha256": "fda45743ebb4a27b4b1a51c6d8ef455c4c1b5d610c90d2934c7802b5c1557c52"
+          }
+        }
+      ]
+    },
+    {
+      "url": "https://pypi.org/pypi/PyQt5-Qt5/json",
+      "version": "5.15.19",
+      "requires_python": null,
+      "requires_dist": null,
+      "release_files": [
+        {
+          "filename": "pyqt5_qt5-5.15.19-py3-none-macosx_10_13_x86_64.whl",
+          "packagetype": "bdist_wheel",
+          "url": "https://files.pythonhosted.org/packages/06/af/c0e00d353cad261ee9ccd5f6039b7ef4e09a1cb9a22c6a4b233854f6fa30/pyqt5_qt5-5.15.19-py3-none-macosx_10_13_x86_64.whl",
+          "digests": {
+            "blake2b_256": "06afc0e00d353cad261ee9ccd5f6039b7ef4e09a1cb9a22c6a4b233854f6fa30",
+            "md5": "a9e7afa01db0711d4e467348a9df1f30",
+            "sha256": "cac6b78e4805848c25979a0622660251070781b6b4f810688a960cb44d1ae5a2"
+          }
+        },
+        {
+          "filename": "pyqt5_qt5-5.15.19-py3-none-macosx_11_0_arm64.whl",
+          "packagetype": "bdist_wheel",
+          "url": "https://files.pythonhosted.org/packages/1c/d0/fd4876b90bbadaa92444ff452ab78d9ba839014a6d303e77d29c0c591631/pyqt5_qt5-5.15.19-py3-none-macosx_11_0_arm64.whl",
+          "digests": {
+            "blake2b_256": "1cd0fd4876b90bbadaa92444ff452ab78d9ba839014a6d303e77d29c0c591631",
+            "md5": "c533f40934db4f5a5f3bed8969be83c4",
+            "sha256": "66fa299dcdea1f430edbd6f6ca3dcb20430f19c508d13e3aa851d19034b7be7e"
+          }
+        },
+        {
+          "filename": "pyqt5_qt5-5.15.19-py3-none-manylinux2014_x86_64.whl",
+          "packagetype": "bdist_wheel",
+          "url": "https://files.pythonhosted.org/packages/de/a0/dd9889ed9bf100d6d8b9d608b2689dc2a7f871f9489a0c563a8cf78c329f/pyqt5_qt5-5.15.19-py3-none-manylinux2014_x86_64.whl",
+          "digests": {
+            "blake2b_256": "dea0dd9889ed9bf100d6d8b9d608b2689dc2a7f871f9489a0c563a8cf78c329f",
+            "md5": "2dd14131a66f45b113ad39b388ea2a03",
+            "sha256": "31421d9c31fb29a8faee4b8b3c32658fb51a9e8c4c708075121162fa44faf80e"
+          }
+        }
+      ]
+    }
+  ],
+  "linux_install_executed": false,
+  "linux_gui_executed": false,
+  "linux_headless_executed": false
+}

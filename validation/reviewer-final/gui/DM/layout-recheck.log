@@ -1,0 +1,39 @@
+2026-11-30 23:41:32.220 Python[20397:3881146] XType: Using static font registry.
+{
+  "status": "pass",
+  "source_sha256": {
+    "src/dessine/apps/DESSiNe_DM.py": "8b1696676f38d964c823ca23caba0945939c2a4f730799358b0e31dd237974bf",
+    "src/dessine/core/plot_func.py": "93ec763d65b2bac21d4e9e359ebf2ca1704d425a4d8c39a1e8d5659cc943aa59",
+    "tests/test_dm_annotations.py": "6b0f1d1edd4f5d66d83622293855797ffb0815745310942ddd5acec1639a05d0"
+  },
+  "actual_record_source_sha256": {
+    "src/dessine/apps/DESSiNe_DM.py": "9be152bb05e4b659eb901a3eaa459c9cd4471b49b3d13f05ee73912364037fd8",
+    "src/dessine/core/plot_func.py": "93ec763d65b2bac21d4e9e359ebf2ca1704d425a4d8c39a1e8d5659cc943aa59",
+    "src/dessine/core/network_set.py": "ec895ae7d093682751f8116efb89db329d3086ec354d3181cc32c1ff65f1efee",
+    "src/dessine/__init__.py": "4019495e063b1f4f0c4d286801c4862f419feead9cb43e1d49e20c891025ab52"
+  },
+  "only_layout_changed_since_actual_trial": true,
+  "simulation_rerun": false,
+  "saved_monitor_sha256": "5c071def51efae9a0174f96d799d4962a07453fa79e72308c0f13d483f157347",
+  "window_title": "Running Trial - DESSiNe v1.2.4",
+  "window_size": [
+    800,
+    600
+  ],
+  "available_screen": [
+    800,
+    600
+  ],
+  "vertical_scroll_max": 300,
+  "entire_event_legend_visible_at_scroll_bottom": true,
+  "event_legend_viewport_corners": [
+    [
+      102,
+      283
+    ],
+    [
+      698,
+      233
+    ]
+  ]
+}

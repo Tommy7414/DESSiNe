@@ -1,0 +1,15 @@
+{
+  "prefix": "/private/var/folders/hy/wjct6sqs2wn5jw6zc8t5fh5h0000gn/T/dessine-final-wheel-kyx4grxi/venv",
+  "base_prefix": "/opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11",
+  "user_site_enabled": false,
+  "distributions": [
+    [
+      "pip",
+      "25.1.1"
+    ],
+    [
+      "setuptools",
+      "80.9.0"
+    ]
+  ]
+}

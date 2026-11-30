@@ -1,0 +1,195 @@
+{
+  "created_utc": "2026-11-29T20:09:46.467050+00:00",
+  "files": [
+    {
+      "path": ".github/workflows/build.yml",
+      "sha256": "5681f54b80c1f31c19b9439480ad4526a064adb660b1520f762503c0d8d53576",
+      "size_bytes": 2300
+    },
+    {
+      "path": "pyinstaller/DESSiNe_DMApp.spec",
+      "sha256": "9ce23ebe5f82453497780ed356caef87763bf573c4ab9244c2e5578c77f2ecf2",
+      "size_bytes": 1583
+    },
+    {
+      "path": "pyinstaller/DESSiNe_ELApp.spec",
+      "sha256": "aa22da2ca53503c990025c939a283a3ff3df8fa3bde5983c9101bc31a9e0c9ef",
+      "size_bytes": 1583
+    },
+    {
+      "path": "pyinstaller/requirements-build.txt",
+      "sha256": "beb7091c306a7b3351f87d9ccf073110d3f0a10a1cadfed2c50fe22800b4a9a7",
+      "size_bytes": 127
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "872b054d5b7f3173b51001f810138130ba2aa91562d9476fdc170a0519ef01dc",
+      "size_bytes": 420
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "5f3252ecb093ace8ef5a4022746f84e098b06e9f186c0a6d5c2fea9437c24ff6",
+      "size_bytes": 255
+    },
+    {
+      "path": "src/.DS_Store",
+      "sha256": "3df999d8df3863be49f6857a79175a80e1faa5dde63b22a589196315516af417",
+      "size_bytes": 6148
+    },
+    {
+      "path": "src/dessine/.DS_Store",
+      "sha256": "5860ccb91f51a0b116ed30b5bb0f141c98be8237c8ea42e9ac43cce8a09acf3e",
+      "size_bytes": 6148
+    },
+    {
+      "path": "src/dessine/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "src/dessine/apps/DESSiNe_DM.py",
+      "sha256": "86d29970f46c343f2aa9929cca82aaf277191df6cac5e6029eabb84d53bd701a",
+      "size_bytes": 19033
+    },
+    {
+      "path": "src/dessine/apps/DESSiNe_EL.py",
+      "sha256": "4586762273338a9888d570bbb3689b587433c0438fd812df9a247c7a3bd76a64",
+      "size_bytes": 56685
+    },
+    {
+      "path": "src/dessine/apps/__init__.py",
+      "sha256": "f087e5702a1cdb18f27c56bff061f531aecde20ca2d6452231e4846d6c10b3ea",
+      "size_bytes": 75
+    },
+    {
+      "path": "src/dessine/assets/.DS_Store",
+      "sha256": "93db97d17a1bb03570a06587cba635d0f96cc2ae3410bd808f284905dd3133cf",
+      "size_bytes": 6148
+    },
+    {
+      "path": "src/dessine/assets/ico/dessine_dm.ico",
+      "sha256": "4cc0a913df68eb918d48a1cbbcbec7064dc5aa9026a28ac48318569b6231a646",
+      "size_bytes": 1025100
+    },
+    {
+      "path": "src/dessine/assets/ico/dessine_el.ico",
+      "sha256": "58fd39ca296a767de4ea801eeede04e062f5dd747728dc31446db48bc4f4ff0e",
+      "size_bytes": 696776
+    },
+    {
+      "path": "src/dessine/assets/icons/dessine_dm.icns",
+      "sha256": "4cc0a913df68eb918d48a1cbbcbec7064dc5aa9026a28ac48318569b6231a646",
+      "size_bytes": 1025100
+    },
+    {
+      "path": "src/dessine/assets/icons/dessine_el.icns",
+      "sha256": "58fd39ca296a767de4ea801eeede04e062f5dd747728dc31446db48bc4f4ff0e",
+      "size_bytes": 696776
+    },
+    {
+      "path": "src/dessine/assets/images/DESSiNe_DM.PNG",
+      "sha256": "4cc0a913df68eb918d48a1cbbcbec7064dc5aa9026a28ac48318569b6231a646",
+      "size_bytes": 1025100
+    },
+    {
+      "path": "src/dessine/assets/images/DESSiNe_EL.PNG",
+      "sha256": "58fd39ca296a767de4ea801eeede04e062f5dd747728dc31446db48bc4f4ff0e",
+      "size_bytes": 696776
+    },
+    {
+      "path": "src/dessine/core/__init__.py",
+      "sha256": "6e453882704d0fceab683fa4905ca2a9955723c27dab54de85f680dd04b7475a",
+      "size_bytes": 67
+    },
+    {
+      "path": "src/dessine/core/data_generator.py",
+      "sha256": "867a7465404f0e3a72f94a5df0a4aef607c995154820d79b27d508e5d25da781",
+      "size_bytes": 7935
+    },
+    {
+      "path": "src/dessine/core/functions.py",
+      "sha256": "4a7a1b4b7c491e7af144fea18c6cdd7a7fbe2d4b504501f2e770b444653b6d40",
+      "size_bytes": 30630
+    },
+    {
+      "path": "src/dessine/core/network_set.py",
+      "sha256": "ec895ae7d093682751f8116efb89db329d3086ec354d3181cc32c1ff65f1efee",
+      "size_bytes": 50330
+    },
+    {
+      "path": "src/dessine/core/plot_func.py",
+      "sha256": "7bda0bdeca532718973606211f1171ddc17d3cd77a6a0033c23e615cd88e8f9f",
+      "size_bytes": 9126
+    },
+    {
+      "path": "src/dessine/core/validation_analysis.py",
+      "sha256": "afb9c7e2cf33d0ccb1fa91decc393d3bc72db5bcc5b0afd092383b4cae790c81",
+      "size_bytes": 11298
+    },
+    {
+      "path": "src/dessine/validation/__init__.py",
+      "sha256": "17fe0ca797134df0dfb9709beb333e3770379de00d9e9e7100f8e57fa16b5b71",
+      "size_bytes": 67
+    },
+    {
+      "path": "src/dessine/validation/__main__.py",
+      "sha256": "6bc5a5146a0fac84a7715e98eb03714899876ba2da632ba97fab2418d52aeed1",
+      "size_bytes": 1453
+    },
+    {
+      "path": "src/dessine/validation/alignment_audit.py",
+      "sha256": "189507802968d0ede07ee32906528d7e648a214102916cae6b0bb310a00e3509",
+      "size_bytes": 4851
+    },
+    {
+      "path": "src/dessine/validation/audit.py",
+      "sha256": "cb6ed32f9dcefc94d70a018a7a416a7b092c96ae54db96e89b9e32abc6cc6f76",
+      "size_bytes": 4671
+    },
+    {
+      "path": "src/dessine/validation/data_io.py",
+      "sha256": "828711205a023d3c8a7ba91c36de9ee56477a3fee18b7ed2acba77bff5307d59",
+      "size_bytes": 5439
+    },
+    {
+      "path": "src/dessine/validation/experiment.py",
+      "sha256": "57d296c65a5e53cc1b30e240bf37d2c2109fe4c646e944591889c8d88289dfa9",
+      "size_bytes": 9588
+    },
+    {
+      "path": "src/dessine/validation/report.py",
+      "sha256": "3fce8fc48c58484065883fadfc519c7d8773479cadd0788c2fd5b8422ade7e1c",
+      "size_bytes": 28930
+    },
+    {
+      "path": "src/dessine/validation/report_documents.py",
+      "sha256": "fa6239dadefc6d98d835c9790e1d5894a264005ece0467495f79ff078035c10c",
+      "size_bytes": 26886
+    },
+    {
+      "path": "src/dessine/validation/simulation.py",
+      "sha256": "06dc3804a37a15b9a1facb7b636d73d8cf8ecf76870d1b9236e82b1727145ff5",
+      "size_bytes": 4164
+    },
+    {
+      "path": "src/dessine.egg-info/PKG-INFO",
+      "sha256": "b66a962642909078a757dabadea7c5cc441ed983d8680e3b2fa6050dcf0a22c4",
+      "size_bytes": 164
+    },
+    {
+      "path": "src/dessine.egg-info/SOURCES.txt",
+      "sha256": "fe63b6a27061e7b66991ed1d432830024e41dfdde4f42e55b4b0fc9aef82636f",
+      "size_bytes": 206
+    },
+    {
+      "path": "src/dessine.egg-info/dependency_links.txt",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "size_bytes": 1
+    },
+    {
+      "path": "src/dessine.egg-info/top_level.txt",
+      "sha256": "f0b426184f9b933cbefca794dc23e8b1811714cde70dbd8d7d3dfa2abf71316b",
+      "size_bytes": 8
+    }
+  ]
+}

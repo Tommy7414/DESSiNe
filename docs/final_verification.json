@@ -1,0 +1,132 @@
+{
+  "status": "verified_local_source_and_apps",
+  "version": "1.2.4",
+  "source_tag": "reviewer-v1.2.4",
+  "verified_utc": "2026-11-30T16:06:22.145354+00:00",
+  "source_sha256": {
+    "src/dessine/__init__.py": "4019495e063b1f4f0c4d286801c4862f419feead9cb43e1d49e20c891025ab52",
+    "src/dessine/apps/DESSiNe_DM.py": "d687599268502b127bac84df20f71746255197fe1ef5f82d008bec94e0af1fe0",
+    "src/dessine/apps/DESSiNe_EL.py": "537159c16a59815dd79de2d47ae57c74a063909bfecfbe7969547fa79cdaf305",
+    "src/dessine/apps/__init__.py": "f087e5702a1cdb18f27c56bff061f531aecde20ca2d6452231e4846d6c10b3ea",
+    "src/dessine/core/__init__.py": "6e453882704d0fceab683fa4905ca2a9955723c27dab54de85f680dd04b7475a",
+    "src/dessine/core/data_generator.py": "867a7465404f0e3a72f94a5df0a4aef607c995154820d79b27d508e5d25da781",
+    "src/dessine/core/functions.py": "e82b68f6a5d76992489eb6a9f9200af29eb0acffb69a72ac15ca80996de57ab4",
+    "src/dessine/core/network_set.py": "ec895ae7d093682751f8116efb89db329d3086ec354d3181cc32c1ff65f1efee",
+    "src/dessine/core/plot_func.py": "93ec763d65b2bac21d4e9e359ebf2ca1704d425a4d8c39a1e8d5659cc943aa59",
+    "src/dessine/core/validation_analysis.py": "6d655e73c896fde0577a958476b583ada3586e3874e2590c00b8deaa6a609f17",
+    "src/dessine/validation/__init__.py": "17fe0ca797134df0dfb9709beb333e3770379de00d9e9e7100f8e57fa16b5b71",
+    "src/dessine/validation/__main__.py": "62300daae518af28e17f9b57c51e02512138d849787adcffb9521a03252bb00b",
+    "src/dessine/validation/alignment_audit.py": "189507802968d0ede07ee32906528d7e648a214102916cae6b0bb310a00e3509",
+    "src/dessine/validation/audit.py": "cb6ed32f9dcefc94d70a018a7a416a7b092c96ae54db96e89b9e32abc6cc6f76",
+    "src/dessine/validation/data_io.py": "bfa7e08587a38730f648f19daaf79b345eee266910e3af016fd89279301c0b23",
+    "src/dessine/validation/experiment.py": "57d296c65a5e53cc1b30e240bf37d2c2109fe4c646e944591889c8d88289dfa9",
+    "src/dessine/validation/report.py": "3fce8fc48c58484065883fadfc519c7d8773479cadd0788c2fd5b8422ade7e1c",
+    "src/dessine/validation/report_documents.py": "fa6239dadefc6d98d835c9790e1d5894a264005ece0467495f79ff078035c10c",
+    "src/dessine/validation/simulation.py": "06dc3804a37a15b9a1facb7b636d73d8cf8ecf76870d1b9236e82b1727145ff5",
+    "tests/test_cli.py": "0c15a56dfd7c61de9afaed4c0f56c266a39b8961aa68d43af8d75dc9aa1a4633",
+    "tests/test_csv_and_figure_mapping.py": "22a713060b229bc5d96c371e1a4d4b48ab88d8cf0a2ab94b5ce2a6c04851ea25",
+    "tests/test_dm_annotations.py": "1240924b43421d082ee0491e7285f9d7e3c57ed529d2dd9484b873df4499858a",
+    "tests/test_experiment.py": "ed6ae14b5be183bed5a638befc342778ef240b93ef489e73562441750cf6a585",
+    "tests/test_gui_analysis_controls.py": "2847396913082a1dc314bd0ed50e176087292d322d50940f22bd8ba2a96b7116",
+    "tests/test_legacy_alignment.py": "142828f90f5e944a612a1c07f25fc746ffc71d9b7048d12737ede32421e18845",
+    "tests/test_missing_summaries.py": "853cd72dbd5bd8ee83a2b51ddb3bde1a5d5b31843ac1611556ed74840615e98f",
+    "tests/test_numerical_analysis.py": "5f95ca786f2d4ea878f24a3c7c6e4daf1420a7226a7621862c4d93983a8d513e",
+    "tests/test_pipeline_io.py": "6e30edd94095ffb49fdaf5b7a4476c89009360c2e153c0703257460c051456aa",
+    "tests/test_production_adapters.py": "df0437695a40db47b35d0a07cc338e6dab03cd52b4f5544a72f4710bcc2a72e6",
+    "tests/test_publication_example.py": "f123c5168c3e812305add0e78d8c9b92d131b11d4ae93a21f3810f0f83a7d0fa",
+    "tests/test_reuse_workflow.py": "00602a980b7867632a355613fc556f029252d1c049eebb7cb874552c7ee3167a",
+    "tests/test_scientific_reporting.py": "43857a1bf28cdf19e2da274a1be337372508838e0601a281aadd610bd608be09",
+    "tests/test_simulation.py": "6d52953a37e16b1458750f68b809687deb00b169cbec45b02ba455a2a0332274",
+    "examples/batch_simulation.py": "6ae75df4d61610c3f38592d7f4a06cf76cc84b35862e4992847efcc742cf5e1d",
+    "examples/publication_figures.py": "f994a414a278bf8eef43700bb4a5e5bbedb36c791d519cdce3be19729fc80c57",
+    "examples/recompute_validation_scalars.py": "ada1476999eb70b85fd34a325f7f3bd5972d7d382079e27ec9baac2a481deeb2",
+    "scripts/build_macos_apps.py": "9c5a6c6ae9f2f4a937199a94ad00979bf33bd13a30f7b23d4837474bcf088bf3",
+    "scripts/run_qc_tests.py": "f34d3f1d9a14cc98d7d38c98b6e07ee627ae7a7da7d0c1bf36aa24380f1ff746",
+    "scripts/verify_frozen_source.py": "633609d89e2517771bbad832b0e77221db0b1e3954e8159121f913198673628f",
+    "scripts/verify_negative_controls.py": "6a57cfa4db62331f28a0b3ef16df9819d529cf3168373ee4c3553a5613b759be"
+  },
+  "tests": {
+    "passed": 118,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 133.433,
+    "source_unchanged_during_tests": true,
+    "recorded_python_inputs": 40
+  },
+  "coverage": {
+    "scope": [
+      "dessine.core",
+      "dessine.validation"
+    ],
+    "full_gui_coverage": false,
+    "lines_covered": 1440,
+    "lines_valid": 2254,
+    "line_rate": 0.6389,
+    "branches_covered": 297,
+    "branches_valid": 646,
+    "branch_rate": 0.4598
+  },
+  "gui": {
+    "DM": "gui/DM/verification.json; layout-verification.json; lifecycle-verification.json",
+    "DM_scope": "one bounded real trial plus current-layout and deterministic lifecycle regression checks; classifier unchanged",
+    "EL": "gui/EL/gui_routes.json; live-activity/live_activity.json",
+    "EL_scope": "actual GUI routes and controlled real-method ER/EL/timeout replays; not new scientific stochastic EL trials",
+    "energy_unit": "Hz^2/ms",
+    "phase_markers": true,
+    "versioned_window_titles": true
+  },
+  "wheel": {
+    "status": "pass",
+    "version": "1.2.4",
+    "sha256": "4990af53bcbe42e3b2fae8de01528a98e4fdc9fa7087416a34acb341cccdc26f",
+    "fresh_isolated_install": true,
+    "runtime_files_verified": 25,
+    "imports_verified": 28,
+    "pip_check_exit_code": 0
+  },
+  "apps": {
+    "status": "pass",
+    "native_windows": [
+      "DM",
+      "EL"
+    ],
+    "packaged_source_matches": true,
+    "strict_signatures": true,
+    "symlink_preserving_zip_roundtrip": true,
+    "current_directory": "dist",
+    "archive_directory": "dist/releases/1.2.4",
+    "archives": {
+      "DESSiNe_ELApp-macos-arm64-adhoc.zip": "4ed4a24e31530c7f33ade53e4bfc4c7abbacf96b07b87c1d5ed4f0f5032976bd",
+      "DESSiNe_DMApp-macos-arm64-adhoc.zip": "edead8967b0797e6f8319b7e02669af8ea3f5b6ffab23279514c9c8ffd561c73"
+    },
+    "architecture": "arm64",
+    "platform": "macOS-14.4.1-arm64-arm-64bit",
+    "developer_id_identities": 0,
+    "notarized": false,
+    "build_inputs_unchanged": true
+  },
+  "manuscript": {
+    "source": "paper/main.tex",
+    "pdf": "paper/main.pdf",
+    "pages": 26,
+    "figures": 11,
+    "source_sha256": "c24c96976ac652561af975d16875673e2c841d6ac9b138074480d1ed90c269ec",
+    "pdf_sha256": "cb4f6572d6bfd920a7206d650906c7e6a08d9dca663b7c248d388efaaa8d9456",
+    "original_templates_preserved": true
+  },
+  "science": {
+    "scalar_confirmation_trials": 360,
+    "fine_timestep_trials": 82,
+    "recomputed_cells": 16,
+    "raw_trajectories_redistributed": false,
+    "numerical_convergence_established": false,
+    "BSI_behavior_verified": false,
+    "full_external_quantitative_replication": false
+  },
+  "remote_ci": {
+    "workflow": ".github/workflows/numerical-tests.yml",
+    "pinned_tag_results": "https://github.com/Tommy7414/DESSiNe/actions/workflows/numerical-tests.yml?query=branch%3Areviewer-v1.2.4",
+    "scope": "Remote execution follows the source/tag push; consult the pinned workflow run. Local tests are not a claim of remote success."
+  }
+}

@@ -1,0 +1,105 @@
+FFF                                                                      [100%]
+=================================== FAILURES ===================================
+___ test_second_start_waits_for_manual_reset_before_reusing_monitor_history ____
+
+app = <PyQt5.QtWidgets.QApplication object at 0x1085e53f0>
+
+    def test_second_start_waits_for_manual_reset_before_reusing_monitor_history(app):
+        network = RecordedNetwork({'ER': 30.}, {'ER': 25.})
+        dialog = dialog_for(network)
+        try:
+            dialog.run_trial()
+            first_events = dict(dialog.trial_events)
+            calls = len(network.inputs)
+            dialog.run_trial()  # Direct invocation must obey the same gate as the button.
+>           assert float(network.t/ms) == pytest.approx(550.)
+E           assert 1080.0000000000002 == 550.0 ± 5.5e-04
+E             
+E             comparison failed
+E             Obtained: 1080.0000000000002
+E             Expected: 550.0 ± 5.5e-04
+
+tests/test_dm_annotations.py:227: AssertionError
+----------------------------- Captured stdout call -----------------------------
+Threshold reached at t (after sensory)= 30.0 ms
+high EL: 0
+low EL: 0
+high ER: 5250
+low ER: 5250
+ER firing 25.0
+Threshold reached at t (after sensory)= 10.0 ms
+high EL: 0
+low EL: 0
+high ER: 10550
+low ER: 10550
+ER firing 25.0
+----------------------------- Captured stderr call -----------------------------
+2026-11-30 23:47:48.403 Python[22497:3892329] XType: Using static font registry.
+___________ test_process_events_cannot_reset_or_start_a_nested_trial ___________
+
+app = <PyQt5.QtWidgets.QApplication object at 0x1085e53f0>
+
+    def test_process_events_cannot_reset_or_start_a_nested_trial(app):
+        from PyQt5.QtCore import QTimer
+        network = RecordedNetwork()
+        dialog = dialog_for(network)
+        observed = []
+        def user_action():
+            row = dict(start_enabled=dialog.run_button.isEnabled(),
+                       reset_enabled=dialog.reset_button.isEnabled(),
+                       before_ms=float(network.t/ms))
+            try:
+                dialog.reset_network()
+                dialog.run_trial()
+            except Exception as exc:
+                row['error'] = repr(exc)
+            row['after_ms'] = float(network.t/ms)
+            observed.append(row)
+        try:
+            QTimer.singleShot(0, user_action)
+            dialog.run_trial()
+            assert len(observed) == 1
+>           assert observed[0]['start_enabled'] is False
+E           assert True is False
+
+tests/test_dm_annotations.py:263: AssertionError
+----------------------------- Captured stdout call -----------------------------
+Network is restored to default.
+No decision by the end of max_duration = 60. ms
+high EL: 0
+low EL: 0
+high ER: 0
+low ER: 0
+No decision.
+No decision by the end of max_duration = 60. ms
+high EL: 0
+low EL: 0
+high ER: 0
+low ER: 0
+No decision.
+__ test_trial_exception_restores_reset_but_requires_successful_reset_to_start __
+
+app = <PyQt5.QtWidgets.QApplication object at 0x1085e53f0>
+
+    def test_trial_exception_restores_reset_but_requires_successful_reset_to_start(app):
+        network = RecordedNetwork()
+        original_run = network.run
+        dialog = dialog_for(network)
+        def fail_run(duration):
+            raise RuntimeError('controlled simulation failure')
+        network.run = fail_run
+        try:
+            with pytest.raises(RuntimeError, match='controlled simulation failure'):
+                dialog.run_trial()
+>           assert not dialog.run_button.isEnabled()
+E           assert not True
+E            +  where True = <built-in method isEnabled of QPushButton object at 0x113c13250>()
+E            +    where <built-in method isEnabled of QPushButton object at 0x113c13250> = <PyQt5.QtWidgets.QPushButton object at 0x113c13250>.isEnabled
+E            +      where <PyQt5.QtWidgets.QPushButton object at 0x113c13250> = <dessine.apps.DESSiNe_DM.RunningTrialDialog object at 0x113a53130>.run_button
+
+tests/test_dm_annotations.py:285: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_dm_annotations.py::test_second_start_waits_for_manual_reset_before_reusing_monitor_history
+FAILED tests/test_dm_annotations.py::test_process_events_cannot_reset_or_start_a_nested_trial
+FAILED tests/test_dm_annotations.py::test_trial_exception_restores_reset_but_requires_successful_reset_to_start
+3 failed, 6 deselected in 8.48s

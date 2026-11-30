@@ -1,0 +1,99 @@
+{
+  "bundle": "/Users/Jer_ry/Desktop/DESSiNe test for Codex/validation/2026-11-30/reviewer23/macos/local-build617/dist/DESSiNe_ELApp.app",
+  "source_root": "/Users/Jer_ry/Desktop/DESSiNe test for Codex",
+  "python": "3.11.13 (main, Jun  3 2025, 18:38:25) [Clang 16.0.0 (clang-1600.0.26.6)]",
+  "project_modules": [
+    {
+      "module": "dessine",
+      "source": "src/dessine/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compiled_code_matches": true
+    },
+    {
+      "module": "dessine.core",
+      "source": "src/dessine/core/__init__.py",
+      "source_sha256": "6e453882704d0fceab683fa4905ca2a9955723c27dab54de85f680dd04b7475a",
+      "compiled_code_matches": true
+    },
+    {
+      "module": "dessine.core.functions",
+      "source": "src/dessine/core/functions.py",
+      "source_sha256": "4a7a1b4b7c491e7af144fea18c6cdd7a7fbe2d4b504501f2e770b444653b6d40",
+      "compiled_code_matches": true
+    },
+    {
+      "module": "dessine.core.network_set",
+      "source": "src/dessine/core/network_set.py",
+      "source_sha256": "ec895ae7d093682751f8116efb89db329d3086ec354d3181cc32c1ff65f1efee",
+      "compiled_code_matches": true
+    },
+    {
+      "module": "dessine.core.validation_analysis",
+      "source": "src/dessine/core/validation_analysis.py",
+      "source_sha256": "afb9c7e2cf33d0ccb1fa91decc393d3bc72db5bcc5b0afd092383b4cae790c81",
+      "compiled_code_matches": true
+    },
+    {
+      "module": "dessine.validation",
+      "source": "src/dessine/validation/__init__.py",
+      "source_sha256": "17fe0ca797134df0dfb9709beb333e3770379de00d9e9e7100f8e57fa16b5b71",
+      "compiled_code_matches": true
+    },
+    {
+      "module": "dessine.validation.data_io",
+      "source": "src/dessine/validation/data_io.py",
+      "source_sha256": "828711205a023d3c8a7ba91c36de9ee56477a3fee18b7ed2acba77bff5307d59",
+      "compiled_code_matches": true
+    },
+    {
+      "module": "DESSiNe_EL",
+      "source": "src/dessine/apps/DESSiNe_EL.py",
+      "source_sha256": "4586762273338a9888d570bbb3689b587433c0438fd812df9a247c7a3bd76a64",
+      "compiled_code_matches": true
+    }
+  ],
+  "assets": [
+    {
+      "source": "src/dessine/assets/.DS_Store",
+      "bundle_path": "Contents/Resources/dessine/assets/.DS_Store",
+      "matches": false
+    },
+    {
+      "source": "src/dessine/assets/ico/dessine_dm.ico",
+      "bundle_path": "Contents/Resources/dessine/assets/ico/dessine_dm.ico",
+      "matches": true
+    },
+    {
+      "source": "src/dessine/assets/ico/dessine_el.ico",
+      "bundle_path": "Contents/Resources/dessine/assets/ico/dessine_el.ico",
+      "matches": true
+    },
+    {
+      "source": "src/dessine/assets/icons/dessine_dm.icns",
+      "bundle_path": "Contents/Resources/dessine/assets/icons/dessine_dm.icns",
+      "matches": true
+    },
+    {
+      "source": "src/dessine/assets/icons/dessine_el.icns",
+      "bundle_path": "Contents/Resources/dessine/assets/icons/dessine_el.icns",
+      "matches": true
+    },
+    {
+      "source": "src/dessine/assets/images/DESSiNe_DM.PNG",
+      "bundle_path": "Contents/Resources/dessine/assets/images/DESSiNe_DM.PNG",
+      "matches": true
+    },
+    {
+      "source": "src/dessine/assets/images/DESSiNe_EL.PNG",
+      "bundle_path": "Contents/Resources/dessine/assets/images/DESSiNe_EL.PNG",
+      "matches": true
+    }
+  ],
+  "resources": {
+    "native_qt_plugin": true,
+    "brian_numpy_template": true,
+    "torch_absent": true
+  },
+  "pass": false,
+  "scope": "All project modules present in archive, entry point and all source assets; external package bytecode is not compared. Code filenames are normalized because PyInstaller strips build paths."
+}

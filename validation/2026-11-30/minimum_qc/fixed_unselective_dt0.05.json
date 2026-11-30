@@ -1,0 +1,35 @@
+{
+  "condition": "unselective",
+  "dt_ms": 0.05,
+  "seed": 20261130,
+  "choice": -1,
+  "rt_ms": 471.4000000000001,
+  "observed_at_ms": 790.0,
+  "finite_state": true,
+  "input_sha256": {
+    "E_L": "a5d03abb44664429ba59805e50cb3d62cd311fa1273ba44fc902378fb196703e",
+    "E_R": "7f135da889af0ea801d46354a86ed830babb540a345c4e81f787acc75bb45a82",
+    "NSE": "5e885a8e26bc48b76b7140cd34993f11ef8476f6b8470461055e8efcd876f740",
+    "Inh_L": "0be352954cf2a58a88f2bbc4041fe774981441306c304f31932dbd9de040e585",
+    "Inh_R": "23f8b4163bee6ad946fe0ad5b473d157f7d2fec4993b1ca8dc347ea8648ef915"
+  },
+  "input_count": {
+    "E_L": 180480,
+    "E_R": 179795,
+    "NSE": 838256,
+    "Inh_L": 299953,
+    "Inh_R": 300709
+  },
+  "runtime_identity": {
+    "core/network_set.py": "ec895ae7d093682751f8116efb89db329d3086ec354d3181cc32c1ff65f1efee",
+    "core/validation_analysis.py": "afb9c7e2cf33d0ccb1fa91decc393d3bc72db5bcc5b0afd092383b4cae790c81",
+    "validation/simulation.py": "06dc3804a37a15b9a1facb7b636d73d8cf8ecf76870d1b9236e82b1727145ff5"
+  },
+  "input_delivery_dt_ms": 0.1,
+  "bg_ms": 300,
+  "stimulus_ms": 2000,
+  "post_ms": 200,
+  "threshold_hz": 60,
+  "wall_seconds": 332.40618070799974,
+  "interpretation": "One matched seed only; neither a convergence test nor causal attribution of the earlier population-mean difference."
+}

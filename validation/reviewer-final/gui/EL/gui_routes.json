@@ -1,0 +1,287 @@
+{
+  "version": "1.2.4",
+  "kind": "controlled real GUI route and physical-unit validation",
+  "source_sha256_before": {
+    "src/dessine/apps/DESSiNe_EL.py": "537159c16a59815dd79de2d47ae57c74a063909bfecfbe7969547fa79cdaf305",
+    "src/dessine/core/functions.py": "e82b68f6a5d76992489eb6a9f9200af29eb0acffb69a72ac15ca80996de57ab4",
+    "tests/test_gui_analysis_controls.py": "2847396913082a1dc314bd0ed50e176087292d322d50940f22bd8ba2a96b7116",
+    "src/dessine/core/validation_analysis.py": "6d655e73c896fde0577a958476b583ada3586e3874e2590c00b8deaa6a609f17",
+    "src/dessine/__init__.py": "4019495e063b1f4f0c4d286801c4862f419feead9cb43e1d49e20c891025ab52"
+  },
+  "routes": {
+    "compat_full": {
+      "window_title": "DESSiNe_EL v1.2.4 \u2014 Plot Window",
+      "axis_titles": [
+        "Energy landscape\n\u03b3EE=1.1, \u03b3EI=0.25, \u03b3IE=0.75, \u03b3II=0.4\nEvidence=3.2%; Top-down on (S=0.3, R=1)"
+      ],
+      "axis_ylabels": [
+        "Effective potential (Hz\u00b2/ms); U(0)=0"
+      ],
+      "axes": 1,
+      "lines": 1,
+      "max_analytic_potential_error": 2.220446049250313e-16,
+      "x_limits": [
+        -40.0,
+        40.0
+      ]
+    },
+    "compat_window": {
+      "window_title": "DESSiNe_EL v1.2.4 \u2014 Plot Window",
+      "axis_titles": [
+        "Energy landscape\n\u03b3EE=1.1, \u03b3EI=0.25, \u03b3IE=0.75, \u03b3II=0.4\nEvidence=3.2%; Top-down on (S=0.3, R=1)"
+      ],
+      "axis_ylabels": [
+        "Effective potential (Hz\u00b2/ms); U(0)=0"
+      ],
+      "axes": 1,
+      "lines": 1,
+      "max_analytic_potential_error": 1.6653345369377348e-16,
+      "x_limits": [
+        -40.0,
+        40.0
+      ]
+    },
+    "compat_inhibitory": {
+      "window_title": "DESSiNe_EL v1.2.4 \u2014 Plot Window",
+      "axis_titles": [
+        "Energy landscape\n\u03b3EE=1.1, \u03b3EI=0.25, \u03b3IE=0.75, \u03b3II=0.4\nEvidence=3.2%; Top-down on (S=0.3, R=1)"
+      ],
+      "axis_ylabels": [
+        "Effective potential (Hz\u00b2/ms); U(0)=0"
+      ],
+      "axes": 1,
+      "lines": 1,
+      "max_analytic_potential_error": 5.551115123125783e-17,
+      "x_limits": [
+        -40.0,
+        40.0
+      ]
+    },
+    "loaded_full_single": {
+      "window_title": "DESSiNe_EL v1.2.4 \u2014 Energy landscape comparison (full scale)",
+      "axis_titles": [
+        "DESSiNe_EL v1.2.4 \u2014 Energy landscape comparison (full scale)\n\u03b3EE=1.1, \u03b3EI=0.25, \u03b3IE=0.75, \u03b3II=0.4\nEvidence=3.2%; Top-down on (S=0.3, R=1)"
+      ],
+      "axis_ylabels": [
+        "Effective potential (Hz\u00b2/ms); U(0)=0"
+      ],
+      "axes": 1,
+      "lines": 1,
+      "max_analytic_potential_error": 3.885780586188048e-16,
+      "x_limits": [
+        -40.0,
+        40.0
+      ],
+      "controls": {
+        "bound_hz": 40.0,
+        "alignment": "absolute",
+        "bin_width_hz": 0.1,
+        "min_distinct_trials": 10,
+        "lag_ms": 20.0,
+        "pre_decision_only": true
+      }
+    },
+    "loaded_full_multi": {
+      "window_title": "DESSiNe_EL v1.2.4 \u2014 Energy landscape comparison (full scale)",
+      "axis_titles": [
+        "DESSiNe_EL v1.2.4 \u2014 Energy landscape comparison (full scale)"
+      ],
+      "axis_ylabels": [
+        "Effective potential (Hz\u00b2/ms); U(0)=0"
+      ],
+      "axes": 1,
+      "lines": 2,
+      "max_analytic_potential_error": 3.885780586188048e-16,
+      "x_limits": [
+        -40.0,
+        40.0
+      ],
+      "controls": {
+        "bound_hz": 40.0,
+        "alignment": "absolute",
+        "bin_width_hz": 0.1,
+        "min_distinct_trials": 10,
+        "lag_ms": 20.0,
+        "pre_decision_only": true
+      }
+    },
+    "loaded_windows": {
+      "window_title": "DESSiNe_EL v1.2.4 \u2014 Energy landscape (time-window)",
+      "axis_titles": [
+        "DESSiNe_EL v1.2.4 \u2014 Energy landscape (time-window)\n\u03b3EE=1.1, \u03b3EI=0.25, \u03b3IE=0.75, \u03b3II=0.4\nEvidence=3.2%; Top-down on (S=0.3, R=1)"
+      ],
+      "axis_ylabels": [
+        "Effective potential (Hz\u00b2/ms); U(0)=0"
+      ],
+      "axes": 1,
+      "lines": 2,
+      "max_analytic_potential_error": 3.885780586188048e-16,
+      "x_limits": [
+        -40.0,
+        40.0
+      ],
+      "controls": {
+        "bound_hz": 40.0,
+        "alignment": "absolute",
+        "bin_width_hz": 0.1,
+        "min_distinct_trials": 10,
+        "lag_ms": 20.0,
+        "pre_decision_only": true
+      }
+    },
+    "behavior_loaded_single": {
+      "window_title": "DESSiNe_EL v1.2.4 \u2014 Performance / RT",
+      "axis_titles": [
+        "\u03b3EE=1.1,\u03b3EI=0.25,\u03b3IE=0.75,\u03b3II=0.4/S=0.3,R=1.0",
+        ""
+      ],
+      "axis_ylabels": [
+        "$P(E_R\\mid\\mathrm{decision})$",
+        "Decision time (ms)"
+      ],
+      "axes": 2,
+      "groups": 1,
+      "zero_visible": true,
+      "rt_mean_ms": 100.0,
+      "rt_sd_ms": 50.0,
+      "automatic_fit": false
+    },
+    "behavior_loaded_multi": {
+      "window_title": "DESSiNe_EL v1.2.4 \u2014 Performance / RT comparison",
+      "axis_titles": [
+        "",
+        ""
+      ],
+      "axis_ylabels": [
+        "$P(E_R\\mid\\mathrm{decision})$",
+        "Decision time (ms)"
+      ],
+      "axes": 2,
+      "groups": 2,
+      "zero_visible": true,
+      "rt_mean_ms": 100.0,
+      "rt_sd_ms": 50.0,
+      "automatic_fit": false
+    },
+    "live_full": {
+      "window_title": "DESSiNe_EL v1.2.4 \u2014 Energy landscape (full scale)",
+      "axis_titles": [
+        "DESSiNe_EL v1.2.4 \u2014 Energy landscape (full scale)\n\u03b3EE=1.1, \u03b3EI=0.25, \u03b3IE=0.75, \u03b3II=0.4\nEvidence=3.2%; Top-down on (S=0.3, R=1)"
+      ],
+      "axis_ylabels": [
+        "Effective potential (Hz\u00b2/ms); U(0)=0"
+      ],
+      "axes": 1,
+      "lines": 1,
+      "max_analytic_potential_error": 3.885780586188048e-16,
+      "x_limits": [
+        -40.0,
+        40.0
+      ],
+      "controls": {
+        "bound_hz": 40.0,
+        "alignment": "absolute",
+        "bin_width_hz": 0.1,
+        "min_distinct_trials": 10,
+        "lag_ms": 20.0,
+        "pre_decision_only": true
+      }
+    },
+    "live_windows": {
+      "window_title": "DESSiNe_EL v1.2.4 \u2014 Energy landscape (time-window)",
+      "axis_titles": [
+        "DESSiNe_EL v1.2.4 \u2014 Energy landscape (time-window)\n\u03b3EE=1.1, \u03b3EI=0.25, \u03b3IE=0.75, \u03b3II=0.4\nEvidence=3.2%; Top-down on (S=0.3, R=1)"
+      ],
+      "axis_ylabels": [
+        "Effective potential (Hz\u00b2/ms); U(0)=0"
+      ],
+      "axes": 1,
+      "lines": 2,
+      "max_analytic_potential_error": 3.885780586188048e-16,
+      "x_limits": [
+        -40.0,
+        40.0
+      ],
+      "controls": {
+        "bound_hz": 40.0,
+        "alignment": "absolute",
+        "bin_width_hz": 0.1,
+        "min_distinct_trials": 10,
+        "lag_ms": 20.0,
+        "pre_decision_only": true
+      }
+    },
+    "behavior_live": {
+      "window_title": "DESSiNe_EL v1.2.4 \u2014 Performance / RT",
+      "axis_titles": [
+        "Controlled actual condition",
+        ""
+      ],
+      "axis_ylabels": [
+        "$P(E_R\\mid\\mathrm{decision})$",
+        "Decision time (ms)"
+      ],
+      "axes": 2,
+      "groups": 1,
+      "zero_visible": true,
+      "rt_mean_ms": 100.0,
+      "rt_sd_ms": 50.0,
+      "automatic_fit": false
+    },
+    "main": {
+      "window_title": "DESSiNe_EL v1.2.4 \u2014 MainWindow"
+    },
+    "start": {
+      "window_title": "DESSiNe_EL v1.2.4 \u2014 Mode Selection"
+    }
+  },
+  "simulation_run": false,
+  "bypasses": [
+    "modal exec/user choices",
+    "trial generator returns declared independent fixtures"
+  ],
+  "energy_reference": "delta(t)=0.1*(t-80) Hz, so v=0.1 Hz/ms and U(x)=-0.1*x Hz^2/ms",
+  "behavior_reference": {
+    "BG_len_ms": 30.0,
+    "right_crossing_absolute_ms": 80.0,
+    "left_crossing_absolute_ms": 180.0,
+    "p_right_given_decision": 0.5,
+    "mean_rt_ms": 100.0,
+    "population_sd_ms": 50.0
+  },
+  "legacy_energy_units_label_present": false,
+  "legacy_energy_cumsum_present": false,
+  "source_sha256_after": {
+    "src/dessine/apps/DESSiNe_EL.py": "537159c16a59815dd79de2d47ae57c74a063909bfecfbe7969547fa79cdaf305",
+    "src/dessine/core/functions.py": "e82b68f6a5d76992489eb6a9f9200af29eb0acffb69a72ac15ca80996de57ab4",
+    "tests/test_gui_analysis_controls.py": "2847396913082a1dc314bd0ed50e176087292d322d50940f22bd8ba2a96b7116",
+    "src/dessine/core/validation_analysis.py": "6d655e73c896fde0577a958476b583ada3586e3874e2590c00b8deaa6a609f17",
+    "src/dessine/__init__.py": "4019495e063b1f4f0c4d286801c4862f419feead9cb43e1d49e20c891025ab52"
+  },
+  "source_unchanged_during_replay": true,
+  "output_sha256": {
+    "compat_inhibitory_window.png": "1be1afd978536b68a6a1a965c0c8237a2c465050b495eff2ce23670a9a92891e",
+    "live_full.png": "2ce6f35829614f5e9e22d2da4bfa4306a893cbbea2fbeb8f2498002c34e4918d",
+    "compat_inhibitory.png": "1aa015a9edb108e245ed9c6098a53cd0066f0e705120c38e66651fc295993049",
+    "live_windows_window.png": "9da2d6d8e7a9f4c49bd184e6e48f207fc2f9c36d4ee8f3eb04307cff2b0ef1ef",
+    "loaded_windows.png": "09d47b64e9aef7554378fa4bf8f2434703ce8096134bcd7087cef68e5dc31fad",
+    "behavior_loaded_multi.png": "29d85cf4216a83faf0b5b3f151152887d61da6a53f7ab0620ae9c28b683cfc0a",
+    "compat_full_window.png": "110d22bc808583716745a164882f7b7c97b5de6a5daf12a6a1f1fe71086075d7",
+    "loaded_full_multi.png": "b088c044e5eae8c99525058a6f5da12ef9cb94c0ad9d2c4d1a888e98b87ba080",
+    "compat_full.png": "5c89d63915c4f6822bf62a3035a906e88074068efc630033aa6714416da4464c",
+    "compat_window_window.png": "fdc642d185ed574d0b0a68dc0bea53d2429673300e3b9885eb62f28c2e3c5066",
+    "compat_window.png": "3b37ef359c420b479ed2d88d1d1138d122496d7b2029bfc344c3635c9c4cdf47",
+    "behavior_loaded_single_window.png": "95acbfd33ff07be55f717c84bfdc55cf2667c7adc3e9e6873a8d4f2e1793d4c8",
+    "live_windows.png": "09d47b64e9aef7554378fa4bf8f2434703ce8096134bcd7087cef68e5dc31fad",
+    "behavior_live.png": "826156f0146a28eb10fb34297d73918628ec703201680059130c159a20814b60",
+    "behavior_live_window.png": "963e78a348c6fa3c3725e39cb9689f3304af6d2e5918348d38072d904c791017",
+    "loaded_windows_window.png": "9da2d6d8e7a9f4c49bd184e6e48f207fc2f9c36d4ee8f3eb04307cff2b0ef1ef",
+    "live_full_window.png": "b7e902fe85d8cb52545c326fa5cebac51841547419a99e2330e1382836f95e3a",
+    "loaded_full_single.png": "29c6a9f234a093f6938fc4f4a6d025cb485ff73a599bbddc5e9eac5f35437cea",
+    "behavior_loaded_multi_window.png": "773b4210efee5bc50c33d4003a0f5ec9b8c31827cb177a4014ad7f02ff6a30ec",
+    "behavior_loaded_single.png": "feb156009e9d42035c2cb3a4ee9a6246e62a853c2e70089ea27c9454b8f6b25a",
+    "loaded_full_single_window.png": "958fa7ede18ebada69a1562789fde71d18a650554a354c4ad5f6f2617eed54fd",
+    "loaded_full_multi_window.png": "ceea0d1c43da463e4e432498dbf8b2faea0c563ff03f020067d4c22998ecb561"
+  },
+  "status": "pass"
+}

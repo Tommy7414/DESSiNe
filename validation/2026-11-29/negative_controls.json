@@ -1,0 +1,20 @@
+[
+  {
+    "defect": "omit_state_bin_width",
+    "exit_code": 1,
+    "rejected_by_assertion": true,
+    "test": "test_harmonic_potential_has_correct_sign_and_scale"
+  },
+  {
+    "defect": "reverse_potential_sign",
+    "exit_code": 1,
+    "rejected_by_assertion": true,
+    "test": "test_harmonic_potential_has_correct_sign_and_scale"
+  },
+  {
+    "defect": "omit_background_subtraction",
+    "exit_code": 1,
+    "rejected_by_assertion": true,
+    "test": "test_decision_uses_times_and_excludes_background"
+  }
+]

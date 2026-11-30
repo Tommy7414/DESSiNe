@@ -1,0 +1,12 @@
+{
+  "mode": "replot supplied estimates",
+  "figures": [
+    8,
+    9,
+    10,
+    11
+  ],
+  "manifest_sha256": "c8d23f7693439b61c5829511f1864293aa73dd74ad9364d7a24040208cb3efe6",
+  "source_sha256": "f994a414a278bf8eef43700bb4a5e5bbedb36c791d519cdce3be19729fc80c57",
+  "simulation_run": false
+}

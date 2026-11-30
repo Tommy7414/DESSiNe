@@ -1,0 +1,794 @@
+[
+  {
+    "cohort": "EI=0.0, IE=0.0, BG=300",
+    "lag_ms": 10.0,
+    "bin_width": 0.1,
+    "supported_domain_hz": [
+      -37.05,
+      37.95
+    ],
+    "comparison_domain_hz": [
+      -34.35,
+      34.45
+    ],
+    "reference_domain_coverage": 0.9542936288088643,
+    "potential_scale_vs_reference": -0.2448929047229468,
+    "shape_nrmse_after_unconstrained_scale_fit": 0.3356895062026267,
+    "drift_sign_agreement": 0.7169811320754716,
+    "central_drift_slopes_per_ms": {
+      "2.0": -0.004302060533285501,
+      "5.0": -0.0032967605339556433
+    },
+    "interpretation": "Descriptive common-domain comparison. No new acceptance threshold. Positive slope locally repels; negative slope locally restores; projection is not proven autonomous."
+  },
+  {
+    "cohort": "EI=0.0, IE=0.0, BG=300",
+    "lag_ms": 10.0,
+    "bin_width": 0.2,
+    "supported_domain_hz": [
+      -38.3,
+      38.7
+    ],
+    "comparison_domain_hz": [
+      -34.35,
+      34.45
+    ],
+    "reference_domain_coverage": 0.9542936288088643,
+    "potential_scale_vs_reference": -0.24469743212537748,
+    "shape_nrmse_after_unconstrained_scale_fit": 0.33624539483817334,
+    "drift_sign_agreement": 0.7024673439767779,
+    "central_drift_slopes_per_ms": {
+      "2.0": -0.0042720012581111385,
+      "5.0": -0.003294379314134069
+    },
+    "interpretation": "Descriptive common-domain comparison. No new acceptance threshold. Positive slope locally repels; negative slope locally restores; projection is not proven autonomous."
+  },
+  {
+    "cohort": "EI=0.0, IE=0.0, BG=300",
+    "lag_ms": 10.0,
+    "bin_width": 0.4,
+    "supported_domain_hz": [
+      -38.2,
+      38.60000000000001
+    ],
+    "comparison_domain_hz": [
+      -34.35,
+      34.45
+    ],
+    "reference_domain_coverage": 0.9542936288088643,
+    "potential_scale_vs_reference": -0.24667701904569714,
+    "shape_nrmse_after_unconstrained_scale_fit": 0.3364009468858803,
+    "drift_sign_agreement": 0.6937590711175616,
+    "central_drift_slopes_per_ms": {
+      "2.0": -0.004173950135012211,
+      "5.0": -0.003268045826708662
+    },
+    "interpretation": "Descriptive common-domain comparison. No new acceptance threshold. Positive slope locally repels; negative slope locally restores; projection is not proven autonomous."
+  },
+  {
+    "cohort": "EI=0.0, IE=0.0, BG=300",
+    "lag_ms": 20.0,
+    "bin_width": 0.1,
+    "supported_domain_hz": [
+      -36.15,
+      35.95
+    ],
+    "comparison_domain_hz": [
+      -34.35,
+      34.45
+    ],
+    "reference_domain_coverage": 0.9542936288088643,
+    "potential_scale_vs_reference": 1.0,
+    "shape_nrmse_after_unconstrained_scale_fit": 0.0,
+    "drift_sign_agreement": 1.0,
+    "central_drift_slopes_per_ms": {
+      "2.0": -0.008216843824845317,
+      "5.0": -0.006778969338646172
+    },
+    "interpretation": "Descriptive common-domain comparison. No new acceptance threshold. Positive slope locally repels; negative slope locally restores; projection is not proven autonomous."
+  },
+  {
+    "cohort": "EI=0.0, IE=0.0, BG=300",
+    "lag_ms": 20.0,
+    "bin_width": 0.2,
+    "supported_domain_hz": [
+      -36.3,
+      37.10000000000001
+    ],
+    "comparison_domain_hz": [
+      -34.35,
+      34.45
+    ],
+    "reference_domain_coverage": 0.9542936288088643,
+    "potential_scale_vs_reference": 0.9997079430346301,
+    "shape_nrmse_after_unconstrained_scale_fit": 0.0015657868850455477,
+    "drift_sign_agreement": 0.9375907111756169,
+    "central_drift_slopes_per_ms": {
+      "2.0": -0.008161677891530921,
+      "5.0": -0.006779569151105821
+    },
+    "interpretation": "Descriptive common-domain comparison. No new acceptance threshold. Positive slope locally repels; negative slope locally restores; projection is not proven autonomous."
+  },
+  {
+    "cohort": "EI=0.0, IE=0.0, BG=300",
+    "lag_ms": 20.0,
+    "bin_width": 0.4,
+    "supported_domain_hz": [
+      -36.2,
+      37.0
+    ],
+    "comparison_domain_hz": [
+      -34.35,
+      34.45
+    ],
+    "reference_domain_coverage": 0.9542936288088643,
+    "potential_scale_vs_reference": 0.9972075596949999,
+    "shape_nrmse_after_unconstrained_scale_fit": 0.004058081944772546,
+    "drift_sign_agreement": 0.9216255442670537,
+    "central_drift_slopes_per_ms": {
+      "2.0": -0.00806855254589266,
+      "5.0": -0.006765695490170415
+    },
+    "interpretation": "Descriptive common-domain comparison. No new acceptance threshold. Positive slope locally repels; negative slope locally restores; projection is not proven autonomous."
+  },
+  {
+    "cohort": "EI=0.0, IE=0.0, BG=300",
+    "lag_ms": 40.0,
+    "bin_width": 0.1,
+    "supported_domain_hz": [
+      -34.35,
+      34.45
+    ],
+    "comparison_domain_hz": [
+      -34.35,
+      34.45
+    ],
+    "reference_domain_coverage": 0.9542936288088643,
+    "potential_scale_vs_reference": -0.010609402019662055,
+    "shape_nrmse_after_unconstrained_scale_fit": 0.29129622340510625,
+    "drift_sign_agreement": 0.7576197387518142,
+    "central_drift_slopes_per_ms": {
+      "2.0": -0.004585145666893233,
+      "5.0": -0.003937019860258403
+    },
+    "interpretation": "Descriptive common-domain comparison. No new acceptance threshold. Positive slope locally repels; negative slope locally restores; projection is not proven autonomous."
+  },
+  {
+    "cohort": "EI=0.0, IE=0.0, BG=300",
+    "lag_ms": 40.0,
+    "bin_width": 0.2,
+    "supported_domain_hz": [
+      -34.7,
+      34.7
+    ],
+    "comparison_domain_hz": [
+      -34.35,
+      34.45
+    ],
+    "reference_domain_coverage": 0.9542936288088643,
+    "potential_scale_vs_reference": -0.010809405486846193,
+    "shape_nrmse_after_unconstrained_scale_fit": 0.29179012351334727,
+    "drift_sign_agreement": 0.7503628447024674,
+    "central_drift_slopes_per_ms": {
+      "2.0": -0.004565142666944853,
+      "5.0": -0.0039447186571409335
+    },
+    "interpretation": "Descriptive common-domain comparison. No new acceptance threshold. Positive slope locally repels; negative slope locally restores; projection is not proven autonomous."
+  },
+  {
+    "cohort": "EI=0.0, IE=0.0, BG=300",
+    "lag_ms": 40.0,
+    "bin_width": 0.4,
+    "supported_domain_hz": [
+      -34.6,
+      34.60000000000001
+    ],
+    "comparison_domain_hz": [
+      -34.35,
+      34.45
+    ],
+    "reference_domain_coverage": 0.9542936288088643,
+    "potential_scale_vs_reference": -0.012758786699880429,
+    "shape_nrmse_after_unconstrained_scale_fit": 0.29236212137455303,
+    "drift_sign_agreement": 0.7503628447024674,
+    "central_drift_slopes_per_ms": {
+      "2.0": -0.004572130522333165,
+      "5.0": -0.00396378963392217
+    },
+    "interpretation": "Descriptive common-domain comparison. No new acceptance threshold. Positive slope locally repels; negative slope locally restores; projection is not proven autonomous."
+  },
+  {
+    "cohort": "EI=0.5, IE=0.5, BG=300",
+    "lag_ms": 10.0,
+    "bin_width": 0.1,
+    "supported_domain_hz": [
+      -39.95,
+      39.95
+    ],
+    "comparison_domain_hz": [
+      -39.75,
+      39.75
+    ],
+    "reference_domain_coverage": 0.995,
+    "potential_scale_vs_reference": 1.1471926980980647,
+    "shape_nrmse_after_unconstrained_scale_fit": 0.04563388066806373,
+    "drift_sign_agreement": 0.9434673366834171,
+    "central_drift_slopes_per_ms": {
+      "2.0": -0.01083275858443111,
+      "5.0": -0.004914357603522583
+    },
+    "interpretation": "Descriptive common-domain comparison. No new acceptance threshold. Positive slope locally repels; negative slope locally restores; projection is not proven autonomous."
+  },
+  {
+    "cohort": "EI=0.5, IE=0.5, BG=300",
+    "lag_ms": 10.0,
+    "bin_width": 0.2,
+    "supported_domain_hz": [
+      -39.9,
+      39.900000000000006
+    ],
+    "comparison_domain_hz": [
+      -39.75,
+      39.75
+    ],
+    "reference_domain_coverage": 0.995,
+    "potential_scale_vs_reference": 1.1465951231809046,
+    "shape_nrmse_after_unconstrained_scale_fit": 0.04567611109179118,
+    "drift_sign_agreement": 0.9422110552763819,
+    "central_drift_slopes_per_ms": {
+      "2.0": -0.010860723672379164,
+      "5.0": -0.004900521165954823
+    },
+    "interpretation": "Descriptive common-domain comparison. No new acceptance threshold. Positive slope locally repels; negative slope locally restores; projection is not proven autonomous."
+  },
+  {
+    "cohort": "EI=0.5, IE=0.5, BG=300",
+    "lag_ms": 10.0,
+    "bin_width": 0.4,
+    "supported_domain_hz": [
+      -39.8,
+      39.80000000000001
+    ],
+    "comparison_domain_hz": [
+      -39.75,
+      39.75
+    ],
+    "reference_domain_coverage": 0.995,
+    "potential_scale_vs_reference": 1.1457763957854779,
+    "shape_nrmse_after_unconstrained_scale_fit": 0.04578605088389213,
+    "drift_sign_agreement": 0.9447236180904522,
+    "central_drift_slopes_per_ms": {
+      "2.0": -0.010743685026427856,
+      "5.0": -0.004871438771718157
+    },
+    "interpretation": "Descriptive common-domain comparison. No new acceptance threshold. Positive slope locally repels; negative slope locally restores; projection is not proven autonomous."
+  },
+  {
+    "cohort": "EI=0.5, IE=0.5, BG=300",
+    "lag_ms": 20.0,
+    "bin_width": 0.1,
+    "supported_domain_hz": [
+      -39.95,
+      39.95
+    ],
+    "comparison_domain_hz": [
+      -39.75,
+      39.75
+    ],
+    "reference_domain_coverage": 0.995,
+    "potential_scale_vs_reference": 1.0,
+    "shape_nrmse_after_unconstrained_scale_fit": 0.0,
+    "drift_sign_agreement": 1.0,
+    "central_drift_slopes_per_ms": {
+      "2.0": -0.016897161318364214,
+      "5.0": -0.008953611873551296
+    },
+    "interpretation": "Descriptive common-domain comparison. No new acceptance threshold. Positive slope locally repels; negative slope locally restores; projection is not proven autonomous."
+  },
+  {
+    "cohort": "EI=0.5, IE=0.5, BG=300",
+    "lag_ms": 20.0,
+    "bin_width": 0.2,
+    "supported_domain_hz": [
+      -39.9,
+      39.900000000000006
+    ],
+    "comparison_domain_hz": [
+      -39.75,
+      39.75
+    ],
+    "reference_domain_coverage": 0.995,
+    "potential_scale_vs_reference": 0.9994135393157079,
+    "shape_nrmse_after_unconstrained_scale_fit": 0.0002029054381509603,
+    "drift_sign_agreement": 0.9824120603015075,
+    "central_drift_slopes_per_ms": {
+      "2.0": -0.016880448045320684,
+      "5.0": -0.008934720186150774
+    },
+    "interpretation": "Descriptive common-domain comparison. No new acceptance threshold. Positive slope locally repels; negative slope locally restores; projection is not proven autonomous."
+  },
+  {
+    "cohort": "EI=0.5, IE=0.5, BG=300",
+    "lag_ms": 20.0,
+    "bin_width": 0.4,
+    "supported_domain_hz": [
+      -39.8,
+      39.80000000000001
+    ],
+    "comparison_domain_hz": [
+      -39.75,
+      39.75
+    ],
+    "reference_domain_coverage": 0.995,
+    "potential_scale_vs_reference": 0.9993851523545157,
+    "shape_nrmse_after_unconstrained_scale_fit": 0.0005407173121117126,
+    "drift_sign_agreement": 0.9798994974874372,
+    "central_drift_slopes_per_ms": {
+      "2.0": -0.016749080245131574,
+      "5.0": -0.008888322950108541
+    },
+    "interpretation": "Descriptive common-domain comparison. No new acceptance threshold. Positive slope locally repels; negative slope locally restores; projection is not proven autonomous."
+  },
+  {
+    "cohort": "EI=0.5, IE=0.5, BG=300",
+    "lag_ms": 40.0,
+    "bin_width": 0.1,
+    "supported_domain_hz": [
+      -39.95,
+      39.95
+    ],
+    "comparison_domain_hz": [
+      -39.75,
+      39.75
+    ],
+    "reference_domain_coverage": 0.995,
+    "potential_scale_vs_reference": 1.2181064459944162,
+    "shape_nrmse_after_unconstrained_scale_fit": 0.052491810126472666,
+    "drift_sign_agreement": 0.9384422110552764,
+    "central_drift_slopes_per_ms": {
+      "2.0": -0.009068179748442201,
+      "5.0": -0.005327427538387547
+    },
+    "interpretation": "Descriptive common-domain comparison. No new acceptance threshold. Positive slope locally repels; negative slope locally restores; projection is not proven autonomous."
+  },
+  {
+    "cohort": "EI=0.5, IE=0.5, BG=300",
+    "lag_ms": 40.0,
+    "bin_width": 0.2,
+    "supported_domain_hz": [
+      -39.9,
+      39.900000000000006
+    ],
+    "comparison_domain_hz": [
+      -39.75,
+      39.75
+    ],
+    "reference_domain_coverage": 0.995,
+    "potential_scale_vs_reference": 1.2178873092885867,
+    "shape_nrmse_after_unconstrained_scale_fit": 0.052487037404537286,
+    "drift_sign_agreement": 0.9334170854271356,
+    "central_drift_slopes_per_ms": {
+      "2.0": -0.008992822844006019,
+      "5.0": -0.005309353197144082
+    },
+    "interpretation": "Descriptive common-domain comparison. No new acceptance threshold. Positive slope locally repels; negative slope locally restores; projection is not proven autonomous."
+  },
+  {
+    "cohort": "EI=0.5, IE=0.5, BG=300",
+    "lag_ms": 40.0,
+    "bin_width": 0.4,
+    "supported_domain_hz": [
+      -39.8,
+      39.80000000000001
+    ],
+    "comparison_domain_hz": [
+      -39.75,
+      39.75
+    ],
+    "reference_domain_coverage": 0.995,
+    "potential_scale_vs_reference": 1.218047980432486,
+    "shape_nrmse_after_unconstrained_scale_fit": 0.05254587695645747,
+    "drift_sign_agreement": 0.9359296482412061,
+    "central_drift_slopes_per_ms": {
+      "2.0": -0.008957440177206266,
+      "5.0": -0.005259004204790547
+    },
+    "interpretation": "Descriptive common-domain comparison. No new acceptance threshold. Positive slope locally repels; negative slope locally restores; projection is not proven autonomous."
+  },
+  {
+    "cohort": "EI=1.25, IE=0, BG=300",
+    "lag_ms": 10.0,
+    "bin_width": 0.1,
+    "supported_domain_hz": [
+      -39.95,
+      39.95
+    ],
+    "comparison_domain_hz": [
+      -39.75,
+      39.75
+    ],
+    "reference_domain_coverage": 0.995,
+    "potential_scale_vs_reference": 1.1938698110890493,
+    "shape_nrmse_after_unconstrained_scale_fit": 0.04799614508438521,
+    "drift_sign_agreement": 0.8994974874371859,
+    "central_drift_slopes_per_ms": {
+      "2.0": 0.0002090558343769238,
+      "5.0": -0.0019366006445728611
+    },
+    "interpretation": "Descriptive common-domain comparison. No new acceptance threshold. Positive slope locally repels; negative slope locally restores; projection is not proven autonomous."
+  },
+  {
+    "cohort": "EI=1.25, IE=0, BG=300",
+    "lag_ms": 10.0,
+    "bin_width": 0.2,
+    "supported_domain_hz": [
+      -39.9,
+      39.900000000000006
+    ],
+    "comparison_domain_hz": [
+      -39.75,
+      39.75
+    ],
+    "reference_domain_coverage": 0.995,
+    "potential_scale_vs_reference": 1.1934160939778895,
+    "shape_nrmse_after_unconstrained_scale_fit": 0.04810087304454261,
+    "drift_sign_agreement": 0.8932160804020101,
+    "central_drift_slopes_per_ms": {
+      "2.0": 0.0004001622568693622,
+      "5.0": -0.0019205891190262085
+    },
+    "interpretation": "Descriptive common-domain comparison. No new acceptance threshold. Positive slope locally repels; negative slope locally restores; projection is not proven autonomous."
+  },
+  {
+    "cohort": "EI=1.25, IE=0, BG=300",
+    "lag_ms": 10.0,
+    "bin_width": 0.4,
+    "supported_domain_hz": [
+      -39.8,
+      39.80000000000001
+    ],
+    "comparison_domain_hz": [
+      -39.75,
+      39.75
+    ],
+    "reference_domain_coverage": 0.995,
+    "potential_scale_vs_reference": 1.1899895536924305,
+    "shape_nrmse_after_unconstrained_scale_fit": 0.04774689787948935,
+    "drift_sign_agreement": 0.8756281407035176,
+    "central_drift_slopes_per_ms": {
+      "2.0": 0.0002414872475750518,
+      "5.0": -0.0019173386848460915
+    },
+    "interpretation": "Descriptive common-domain comparison. No new acceptance threshold. Positive slope locally repels; negative slope locally restores; projection is not proven autonomous."
+  },
+  {
+    "cohort": "EI=1.25, IE=0, BG=300",
+    "lag_ms": 20.0,
+    "bin_width": 0.1,
+    "supported_domain_hz": [
+      -39.95,
+      39.95
+    ],
+    "comparison_domain_hz": [
+      -39.75,
+      39.75
+    ],
+    "reference_domain_coverage": 0.995,
+    "potential_scale_vs_reference": 1.0,
+    "shape_nrmse_after_unconstrained_scale_fit": 0.0,
+    "drift_sign_agreement": 1.0,
+    "central_drift_slopes_per_ms": {
+      "2.0": 0.0010108376322710295,
+      "5.0": -0.004083020325445432
+    },
+    "interpretation": "Descriptive common-domain comparison. No new acceptance threshold. Positive slope locally repels; negative slope locally restores; projection is not proven autonomous."
+  },
+  {
+    "cohort": "EI=1.25, IE=0, BG=300",
+    "lag_ms": 20.0,
+    "bin_width": 0.2,
+    "supported_domain_hz": [
+      -39.9,
+      39.900000000000006
+    ],
+    "comparison_domain_hz": [
+      -39.75,
+      39.75
+    ],
+    "reference_domain_coverage": 0.995,
+    "potential_scale_vs_reference": 0.9990755497719271,
+    "shape_nrmse_after_unconstrained_scale_fit": 0.0008285728480537965,
+    "drift_sign_agreement": 0.9359296482412061,
+    "central_drift_slopes_per_ms": {
+      "2.0": 0.0012152603913066983,
+      "5.0": -0.004066284683132986
+    },
+    "interpretation": "Descriptive common-domain comparison. No new acceptance threshold. Positive slope locally repels; negative slope locally restores; projection is not proven autonomous."
+  },
+  {
+    "cohort": "EI=1.25, IE=0, BG=300",
+    "lag_ms": 20.0,
+    "bin_width": 0.4,
+    "supported_domain_hz": [
+      -39.8,
+      39.80000000000001
+    ],
+    "comparison_domain_hz": [
+      -39.75,
+      39.75
+    ],
+    "reference_domain_coverage": 0.995,
+    "potential_scale_vs_reference": 0.998491928963634,
+    "shape_nrmse_after_unconstrained_scale_fit": 0.0017289622152632787,
+    "drift_sign_agreement": 0.9183417085427136,
+    "central_drift_slopes_per_ms": {
+      "2.0": 0.0010590778915338327,
+      "5.0": -0.0040537239069897745
+    },
+    "interpretation": "Descriptive common-domain comparison. No new acceptance threshold. Positive slope locally repels; negative slope locally restores; projection is not proven autonomous."
+  },
+  {
+    "cohort": "EI=1.25, IE=0, BG=300",
+    "lag_ms": 40.0,
+    "bin_width": 0.1,
+    "supported_domain_hz": [
+      -39.95,
+      39.95
+    ],
+    "comparison_domain_hz": [
+      -39.75,
+      39.75
+    ],
+    "reference_domain_coverage": 0.995,
+    "potential_scale_vs_reference": 1.240954368256739,
+    "shape_nrmse_after_unconstrained_scale_fit": 0.06370809851942331,
+    "drift_sign_agreement": 0.8844221105527639,
+    "central_drift_slopes_per_ms": {
+      "2.0": -0.002977137142634953,
+      "5.0": -0.003078000074933968
+    },
+    "interpretation": "Descriptive common-domain comparison. No new acceptance threshold. Positive slope locally repels; negative slope locally restores; projection is not proven autonomous."
+  },
+  {
+    "cohort": "EI=1.25, IE=0, BG=300",
+    "lag_ms": 40.0,
+    "bin_width": 0.2,
+    "supported_domain_hz": [
+      -39.9,
+      39.900000000000006
+    ],
+    "comparison_domain_hz": [
+      -39.75,
+      39.75
+    ],
+    "reference_domain_coverage": 0.995,
+    "potential_scale_vs_reference": 1.241136527963828,
+    "shape_nrmse_after_unconstrained_scale_fit": 0.06407751436411392,
+    "drift_sign_agreement": 0.8605527638190955,
+    "central_drift_slopes_per_ms": {
+      "2.0": -0.0027992558845012163,
+      "5.0": -0.003062030047364449
+    },
+    "interpretation": "Descriptive common-domain comparison. No new acceptance threshold. Positive slope locally repels; negative slope locally restores; projection is not proven autonomous."
+  },
+  {
+    "cohort": "EI=1.25, IE=0, BG=300",
+    "lag_ms": 40.0,
+    "bin_width": 0.4,
+    "supported_domain_hz": [
+      -39.8,
+      39.80000000000001
+    ],
+    "comparison_domain_hz": [
+      -39.75,
+      39.75
+    ],
+    "reference_domain_coverage": 0.995,
+    "potential_scale_vs_reference": 1.2423906349794496,
+    "shape_nrmse_after_unconstrained_scale_fit": 0.06450986501706786,
+    "drift_sign_agreement": 0.8580402010050251,
+    "central_drift_slopes_per_ms": {
+      "2.0": -0.002922266117342171,
+      "5.0": -0.0030230762698018657
+    },
+    "interpretation": "Descriptive common-domain comparison. No new acceptance threshold. Positive slope locally repels; negative slope locally restores; projection is not proven autonomous."
+  },
+  {
+    "cohort": "EI=1.25, IE=1.25, BG=300",
+    "lag_ms": 10.0,
+    "bin_width": 0.1,
+    "supported_domain_hz": [
+      -39.95,
+      39.95
+    ],
+    "comparison_domain_hz": [
+      -39.75,
+      39.75
+    ],
+    "reference_domain_coverage": 0.995,
+    "potential_scale_vs_reference": 1.1164493071097623,
+    "shape_nrmse_after_unconstrained_scale_fit": 0.018171213770317444,
+    "drift_sign_agreement": 0.9296482412060302,
+    "central_drift_slopes_per_ms": {
+      "2.0": 0.0014267275457884741,
+      "5.0": 0.0016106295004463657
+    },
+    "interpretation": "Descriptive common-domain comparison. No new acceptance threshold. Positive slope locally repels; negative slope locally restores; projection is not proven autonomous."
+  },
+  {
+    "cohort": "EI=1.25, IE=1.25, BG=300",
+    "lag_ms": 10.0,
+    "bin_width": 0.2,
+    "supported_domain_hz": [
+      -39.9,
+      39.900000000000006
+    ],
+    "comparison_domain_hz": [
+      -39.75,
+      39.75
+    ],
+    "reference_domain_coverage": 0.995,
+    "potential_scale_vs_reference": 1.1161486331472816,
+    "shape_nrmse_after_unconstrained_scale_fit": 0.018183556557564533,
+    "drift_sign_agreement": 0.9221105527638191,
+    "central_drift_slopes_per_ms": {
+      "2.0": 0.001448860814434453,
+      "5.0": 0.0016105671267323078
+    },
+    "interpretation": "Descriptive common-domain comparison. No new acceptance threshold. Positive slope locally repels; negative slope locally restores; projection is not proven autonomous."
+  },
+  {
+    "cohort": "EI=1.25, IE=1.25, BG=300",
+    "lag_ms": 10.0,
+    "bin_width": 0.4,
+    "supported_domain_hz": [
+      -39.8,
+      39.80000000000001
+    ],
+    "comparison_domain_hz": [
+      -39.75,
+      39.75
+    ],
+    "reference_domain_coverage": 0.995,
+    "potential_scale_vs_reference": 1.1161179067195632,
+    "shape_nrmse_after_unconstrained_scale_fit": 0.018264504204540948,
+    "drift_sign_agreement": 0.9195979899497487,
+    "central_drift_slopes_per_ms": {
+      "2.0": 0.0014567718137883942,
+      "5.0": 0.0016110507272222015
+    },
+    "interpretation": "Descriptive common-domain comparison. No new acceptance threshold. Positive slope locally repels; negative slope locally restores; projection is not proven autonomous."
+  },
+  {
+    "cohort": "EI=1.25, IE=1.25, BG=300",
+    "lag_ms": 20.0,
+    "bin_width": 0.1,
+    "supported_domain_hz": [
+      -39.95,
+      39.95
+    ],
+    "comparison_domain_hz": [
+      -39.75,
+      39.75
+    ],
+    "reference_domain_coverage": 0.995,
+    "potential_scale_vs_reference": 1.0,
+    "shape_nrmse_after_unconstrained_scale_fit": 0.0,
+    "drift_sign_agreement": 1.0,
+    "central_drift_slopes_per_ms": {
+      "2.0": 0.0005162728674079337,
+      "5.0": 0.0010365616579229306
+    },
+    "interpretation": "Descriptive common-domain comparison. No new acceptance threshold. Positive slope locally repels; negative slope locally restores; projection is not proven autonomous."
+  },
+  {
+    "cohort": "EI=1.25, IE=1.25, BG=300",
+    "lag_ms": 20.0,
+    "bin_width": 0.2,
+    "supported_domain_hz": [
+      -39.9,
+      39.900000000000006
+    ],
+    "comparison_domain_hz": [
+      -39.75,
+      39.75
+    ],
+    "reference_domain_coverage": 0.995,
+    "potential_scale_vs_reference": 0.9999698648997384,
+    "shape_nrmse_after_unconstrained_scale_fit": 0.00018442737720219691,
+    "drift_sign_agreement": 0.957286432160804,
+    "central_drift_slopes_per_ms": {
+      "2.0": 0.0005405530488729392,
+      "5.0": 0.0010322637088883875
+    },
+    "interpretation": "Descriptive common-domain comparison. No new acceptance threshold. Positive slope locally repels; negative slope locally restores; projection is not proven autonomous."
+  },
+  {
+    "cohort": "EI=1.25, IE=1.25, BG=300",
+    "lag_ms": 20.0,
+    "bin_width": 0.4,
+    "supported_domain_hz": [
+      -39.8,
+      39.80000000000001
+    ],
+    "comparison_domain_hz": [
+      -39.75,
+      39.75
+    ],
+    "reference_domain_coverage": 0.995,
+    "potential_scale_vs_reference": 1.0002077999470478,
+    "shape_nrmse_after_unconstrained_scale_fit": 0.0004674293711013778,
+    "drift_sign_agreement": 0.949748743718593,
+    "central_drift_slopes_per_ms": {
+      "2.0": 0.0005289895137558604,
+      "5.0": 0.0010224102298538392
+    },
+    "interpretation": "Descriptive common-domain comparison. No new acceptance threshold. Positive slope locally repels; negative slope locally restores; projection is not proven autonomous."
+  },
+  {
+    "cohort": "EI=1.25, IE=1.25, BG=300",
+    "lag_ms": 40.0,
+    "bin_width": 0.1,
+    "supported_domain_hz": [
+      -39.95,
+      39.95
+    ],
+    "comparison_domain_hz": [
+      -39.75,
+      39.75
+    ],
+    "reference_domain_coverage": 0.995,
+    "potential_scale_vs_reference": 1.167562833521185,
+    "shape_nrmse_after_unconstrained_scale_fit": 0.014394561834162193,
+    "drift_sign_agreement": 0.9108040201005025,
+    "central_drift_slopes_per_ms": {
+      "2.0": 0.0005516670090097898,
+      "5.0": 0.001142373723689157
+    },
+    "interpretation": "Descriptive common-domain comparison. No new acceptance threshold. Positive slope locally repels; negative slope locally restores; projection is not proven autonomous."
+  },
+  {
+    "cohort": "EI=1.25, IE=1.25, BG=300",
+    "lag_ms": 40.0,
+    "bin_width": 0.2,
+    "supported_domain_hz": [
+      -39.9,
+      39.900000000000006
+    ],
+    "comparison_domain_hz": [
+      -39.75,
+      39.75
+    ],
+    "reference_domain_coverage": 0.995,
+    "potential_scale_vs_reference": 1.1675802439081193,
+    "shape_nrmse_after_unconstrained_scale_fit": 0.014407253159085228,
+    "drift_sign_agreement": 0.9082914572864321,
+    "central_drift_slopes_per_ms": {
+      "2.0": 0.0005839533608944929,
+      "5.0": 0.001132848031176915
+    },
+    "interpretation": "Descriptive common-domain comparison. No new acceptance threshold. Positive slope locally repels; negative slope locally restores; projection is not proven autonomous."
+  },
+  {
+    "cohort": "EI=1.25, IE=1.25, BG=300",
+    "lag_ms": 40.0,
+    "bin_width": 0.4,
+    "supported_domain_hz": [
+      -39.8,
+      39.80000000000001
+    ],
+    "comparison_domain_hz": [
+      -39.75,
+      39.75
+    ],
+    "reference_domain_coverage": 0.995,
+    "potential_scale_vs_reference": 1.1677627254341978,
+    "shape_nrmse_after_unconstrained_scale_fit": 0.01451158659082534,
+    "drift_sign_agreement": 0.9095477386934674,
+    "central_drift_slopes_per_ms": {
+      "2.0": 0.0005916117142130949,
+      "5.0": 0.0011092986231925838
+    },
+    "interpretation": "Descriptive common-domain comparison. No new acceptance threshold. Positive slope locally repels; negative slope locally restores; projection is not proven autonomous."
+  }
+]

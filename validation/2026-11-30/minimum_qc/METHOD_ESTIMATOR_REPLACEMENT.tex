@@ -1,0 +1,37 @@
+% Replace the outdated estimator/integration/alignment paragraphs, not the
+% complete Network Construction section. No model equation is changed.
+The decision variable is $x(t)=r_{ER}(t)-r_{EL}(t)$, using Gaussian-smoothed
+excitatory population rates (10-ms standard deviation). For lag
+$\Delta=20$ ms and state bins $B_k$ of width 0.1 Hz, the finite-lag drift is
+\[
+ \widehat v_\Delta(x_k)=\frac{1}{N_k\Delta}
+ \sum_{(i,t):x_i(t)\in B_k}
+ \left[x_i(t+\Delta)-x_i(t)\right].
+\]
+Here $N_k$ counts valid (trial,time) sample pairs; the number of distinct
+contributing trials is recorded separately. This is a finite-lag
+conditional-increment estimate, not an assertion that
+the projected process has an autonomous instantaneous drift. The effective
+potential is estimated by trapezoidal integration over the state coordinate,
+\[
+ \widehat U(x)=-\int_0^x\widehat v_\Delta(z)\,dz,
+ \qquad \widehat U(0)=0.
+\]
+Thus both lag normalization and state-bin spacing enter the calculation;
+with rates in Hz and time in ms, the potential has units Hz$^2$/ms.
+The validation analyses reported here require at least ten distinct
+contributing trials per bin. The exploratory GUI plotting adapter currently
+defaults to one contributing trial, so this stronger validation criterion
+must not be assumed for all GUI outputs. Unsupported bins remain missing,
+and integration is restricted to the contiguous supported component spanning
+zero. A custom state boundary restricts the domain without changing the
+zero reference.
+
+Time-window origin is specified explicitly as stimulus-relative,
+decision-relative, or absolute. An unavailable decision-relative window is
+not replaced by an absolute-time window. Historical batches did not retain
+no-decision trajectories; these missing trajectories cannot be reconstructed.
+The separate fixed-stimulus validation protocol retains complete trajectories,
+including no-decision trials, and is not pooled with the historical
+decision-triggered protocol. The estimated potential is a descriptive
+projection, not a verified Lyapunov function or proof of an attractor mechanism.

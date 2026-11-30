@@ -1,0 +1,655 @@
+{
+  "timestamp_utc": "2026-11-29T20:07:39.430377+00:00",
+  "python": "3.11.13 (main, Jun  3 2025, 18:38:25) [Clang 16.0.0 (clang-1600.0.26.6)]",
+  "source_path": "src/dessine/core/network_set.py",
+  "source_sha256": "ec895ae7d093682751f8116efb89db329d3086ec354d3181cc32c1ff65f1efee",
+  "functions": {
+    "init_parameters": [
+      {
+        "line": 45,
+        "end_line": 45,
+        "statement": "params = {}"
+      }
+    ],
+    "define_equations": [
+      {
+        "line": 81,
+        "end_line": 103,
+        "statement": "eqs_L = '''\n    dv/dt = (I + Ise + Isi + Isnse + Ibsi -(v-v0))/tau : 1 (unless refractory)\n    v_threshold : 1  (constant)\n    v_reset : 1    (constant)\n    v0 : 1\n    ref : second \n    I : 1 \n    Ise = IseL_ampa + IseL_nmda + IseR_ampa + IseR_nmda : 1\n    IseL_ampa :1\n    IseL_nmda :1\n    IseR_ampa :1\n    IseR_nmda :1\n    Isi = Isi_L + Isi_R : 1\n    Isi_L :1\n    Isi_R :1\n    Isnse = Isnse_ampa + Isnse_nmda : 1\n    Isnse_ampa :1\n    Isnse_nmda :1\n    Ibsi = Ibsi_1 + Ibsi_2 : 1\n    Ibsi_1 :1\n    Ibsi_2 :1\n    tau : second\n    '''"
+      },
+      {
+        "line": 105,
+        "end_line": 127,
+        "statement": "eqs_R = '''\n    dv/dt = (I + Ise + Isi + Isnse + Ibsi -(v-v0))/tau : 1 (unless refractory)\n    v_threshold : 1  (constant)\n    v_reset : 1    (constant)\n    v0 : 1\n    ref : second\n    I : 1\n    Ise = IseL_ampa + IseL_nmda + IseR_ampa + IseR_nmda : 1\n    IseL_ampa :1\n    IseL_nmda :1\n    IseR_ampa :1\n    IseR_nmda :1\n    Isi = Isi_L + Isi_R : 1\n    Isi_L :1\n    Isi_R :1\n    Isnse = Isnse_ampa + Isnse_nmda : 1\n    Isnse_ampa :1\n    Isnse_nmda :1\n    Ibsi = Ibsi_3 + Ibsi_4 : 1\n    Ibsi_3 :1\n    Ibsi_4 :1\n    tau : second\n    '''"
+      },
+      {
+        "line": 129,
+        "end_line": 148,
+        "statement": "eqs_I = '''\n    dv/dt = (I + Ise + Isi + Isnse  -(v-v0))/tau : 1 (unless refractory)\n    v_threshold : 1  (constant)\n    v_reset : 1    (constant)\n    v0 : 1\n    ref : second\n    I : 1\n    Ise = IseL_ampa + IseL_nmda + IseR_ampa + IseR_nmda : 1\n    IseL_ampa :1\n    IseL_nmda :1\n    IseR_ampa :1\n    IseR_nmda :1\n    Isi = Isi_L + Isi_R : 1\n    Isi_L :1\n    Isi_R :1\n    Isnse = Isnse_ampa + Isnse_nmda : 1\n    Isnse_ampa :1\n    Isnse_nmda :1\n    tau : second\n    '''"
+      },
+      {
+        "line": 150,
+        "end_line": 158,
+        "statement": "eqs_Ctrl = '''\n    dv/dt =(I - (v - v0))/tau : 1( unless refractory)\n    v_threshold : 1  (constant)\n    v_reset : 1    (constant)\n    v0 : 1\n    ref : second\n    I : 1\n    tau : second\n    '''"
+      }
+    ],
+    "create_neuron_groups": [
+      {
+        "line": 184,
+        "end_line": 184,
+        "statement": "I = 0.000"
+      },
+      {
+        "line": 185,
+        "end_line": 185,
+        "statement": "v0 = -0.07"
+      },
+      {
+        "line": 186,
+        "end_line": 186,
+        "statement": "v_reset = -0.055"
+      },
+      {
+        "line": 187,
+        "end_line": 187,
+        "statement": "v_threshold = -0.05"
+      },
+      {
+        "line": 188,
+        "end_line": 188,
+        "statement": "t_ref = 2*ms"
+      },
+      {
+        "line": 189,
+        "end_line": 189,
+        "statement": "E_e = 0"
+      },
+      {
+        "line": 190,
+        "end_line": 190,
+        "statement": "E_i = -0.07"
+      },
+      {
+        "line": 194,
+        "end_line": 194,
+        "statement": "C_m_ex = 0.5 * 10**-9"
+      },
+      {
+        "line": 195,
+        "end_line": 195,
+        "statement": "g_L_ex = 25 * 10**-9"
+      },
+      {
+        "line": 196,
+        "end_line": 196,
+        "statement": "tau_m_ex = (1000*C_m_ex/g_L_ex)*ms"
+      },
+      {
+        "line": 198,
+        "end_line": 198,
+        "statement": "C_m_in = 0.2 * 10**-9"
+      },
+      {
+        "line": 199,
+        "end_line": 199,
+        "statement": "g_L_in = 20 * 10**-9"
+      },
+      {
+        "line": 200,
+        "end_line": 200,
+        "statement": "tau_m_in = (1000*C_m_in/g_L_in)*ms"
+      },
+      {
+        "line": 205,
+        "end_line": 205,
+        "statement": "E_L = NeuronGroup(params['n_E'], eqs_L, threshold='v > v_threshold',  reset='v = v_reset', refractory='ref', method='euler')"
+      },
+      {
+        "line": 225,
+        "end_line": 225,
+        "statement": "E_R = NeuronGroup(params['n_E'], eqs_R, threshold='v > v_threshold',  reset='v = v_reset', refractory='ref', method='euler')"
+      },
+      {
+        "line": 246,
+        "end_line": 246,
+        "statement": "Inh_L = NeuronGroup(params['n_I'], eqs_I, threshold='v > v_threshold',  reset='v = v_reset', refractory='ref', method='euler')"
+      },
+      {
+        "line": 264,
+        "end_line": 264,
+        "statement": "Inh_R = NeuronGroup(params['n_I'], eqs_I, threshold='v > v_threshold',  reset='v = v_reset', refractory='ref', method='euler')"
+      },
+      {
+        "line": 282,
+        "end_line": 282,
+        "statement": "NSE = NeuronGroup(params['n_NSE'], eqs_I, threshold='v > v_threshold',  reset='v = v_reset', refractory='ref', method='euler')"
+      },
+      {
+        "line": 340,
+        "end_line": 341,
+        "statement": "neuron_groups = {\n        'E_L': E_L, 'E_R': E_R, 'Inh_L': Inh_L, 'Inh_R': Inh_R, 'NSE': NSE}"
+      }
+    ],
+    "create_synapses": [
+      {
+        "line": 493,
+        "end_line": 493,
+        "statement": "I = 0.000"
+      },
+      {
+        "line": 494,
+        "end_line": 494,
+        "statement": "v0 = -0.07"
+      },
+      {
+        "line": 495,
+        "end_line": 495,
+        "statement": "v_reset = -0.055"
+      },
+      {
+        "line": 496,
+        "end_line": 496,
+        "statement": "v_threshold = -0.05"
+      },
+      {
+        "line": 497,
+        "end_line": 497,
+        "statement": "t_ref = 2*ms"
+      },
+      {
+        "line": 498,
+        "end_line": 498,
+        "statement": "E_e = 0"
+      },
+      {
+        "line": 499,
+        "end_line": 499,
+        "statement": "E_i = -0.07"
+      },
+      {
+        "line": 500,
+        "end_line": 500,
+        "statement": "C_m_ex = 0.5 * 10**-9"
+      },
+      {
+        "line": 501,
+        "end_line": 501,
+        "statement": "g_L_ex = 25 * 10**-9"
+      },
+      {
+        "line": 502,
+        "end_line": 502,
+        "statement": "tau_m_ex = (1000*C_m_ex/g_L_ex)*ms"
+      },
+      {
+        "line": 504,
+        "end_line": 504,
+        "statement": "C_m_in = 0.2 * 10**-9"
+      },
+      {
+        "line": 505,
+        "end_line": 505,
+        "statement": "g_L_in = 20 * 10**-9"
+      },
+      {
+        "line": 507,
+        "end_line": 507,
+        "statement": "E_e = 0"
+      },
+      {
+        "line": 508,
+        "end_line": 508,
+        "statement": "E_i = -0.07"
+      },
+      {
+        "line": 511,
+        "end_line": 511,
+        "statement": "tau_AMPA = 2*ms"
+      },
+      {
+        "line": 513,
+        "end_line": 513,
+        "statement": "tau_NMDA = 100*ms"
+      },
+      {
+        "line": 514,
+        "end_line": 514,
+        "statement": "y = 1"
+      },
+      {
+        "line": 515,
+        "end_line": 515,
+        "statement": "alpha = 0.63"
+      },
+      {
+        "line": 517,
+        "end_line": 517,
+        "statement": "tau_GABA = 5*ms"
+      },
+      {
+        "line": 520,
+        "end_line": 520,
+        "statement": "poisson_rate_E = 1200*Hz"
+      },
+      {
+        "line": 521,
+        "end_line": 521,
+        "statement": "poisson_rate_I = 2400*Hz"
+      },
+      {
+        "line": 523,
+        "end_line": 523,
+        "statement": "poisson_conductance_E =  0.000723"
+      },
+      {
+        "line": 524,
+        "end_line": 524,
+        "statement": "poisson_conductance_I =  0.000727"
+      },
+      {
+        "line": 527,
+        "end_line": 527,
+        "statement": "poisson_conductance_Ctrl_E = 0.000424"
+      },
+      {
+        "line": 528,
+        "end_line": 528,
+        "statement": "poisson_conductance_Ctrl_I = 0.000746"
+      },
+      {
+        "line": 529,
+        "end_line": 529,
+        "statement": "re = 27.09627587529249"
+      },
+      {
+        "line": 530,
+        "end_line": 530,
+        "statement": "ri = 26.84231894755238"
+      },
+      {
+        "line": 533,
+        "end_line": 533,
+        "statement": "gctr_e_AMPA = params['S']/(0.3*re)"
+      },
+      {
+        "line": 534,
+        "end_line": 534,
+        "statement": "gctr_i_GABA = params['R']*re*gctr_e_AMPA/ri"
+      },
+      {
+        "line": 537,
+        "end_line": 537,
+        "statement": "ge_AMPA_rec       = 0.00013 * (1 + params['gamma_ee'])"
+      },
+      {
+        "line": 538,
+        "end_line": 538,
+        "statement": "ge_NMDA_rec       = 0.00062 * (1 + params['gamma_ee'])"
+      },
+      {
+        "line": 539,
+        "end_line": 539,
+        "statement": "ge_AMPA_cross     = 0.00013 / (1 + params['gamma_ee'])"
+      },
+      {
+        "line": 540,
+        "end_line": 540,
+        "statement": "ge_NMDA_cross     = 0.00062 / (1 + params['gamma_ee'])"
+      },
+      {
+        "line": 541,
+        "end_line": 541,
+        "statement": "gie_GABA_same     = 0.0151 / (1 + params['gamma_ie'])"
+      },
+      {
+        "line": 542,
+        "end_line": 542,
+        "statement": "gie_GABA_opposite = 0.0151  * (1 + params['gamma_ie'])"
+      },
+      {
+        "line": 543,
+        "end_line": 543,
+        "statement": "gi_GABA_rec       = 0.000108 * 31 / (1 + params['gamma_ii'])"
+      },
+      {
+        "line": 544,
+        "end_line": 544,
+        "statement": "gi_GABA_cross     = 0.000108 * 31 * (1 + params['gamma_ii'])"
+      },
+      {
+        "line": 545,
+        "end_line": 545,
+        "statement": "gei_AMPA_same     = 0.00013 * (1 + params['gamma_ei'])"
+      },
+      {
+        "line": 546,
+        "end_line": 546,
+        "statement": "gei_NMDA_same     = 0.00038 * (1 + params['gamma_ei'])"
+      },
+      {
+        "line": 547,
+        "end_line": 547,
+        "statement": "gei_AMPA_opposite = 0.00013 / (1 + params['gamma_ei'])"
+      },
+      {
+        "line": 548,
+        "end_line": 548,
+        "statement": "gei_NMDA_opposite = 0.00038 / (1 + params['gamma_ei'])"
+      },
+      {
+        "line": 549,
+        "end_line": 549,
+        "statement": "gnse_AMPA         = 0.00005"
+      },
+      {
+        "line": 550,
+        "end_line": 550,
+        "statement": "gnse_NMDA         = 0.00015"
+      },
+      {
+        "line": 551,
+        "end_line": 551,
+        "statement": "gnsi_AMPA         = 0.00006"
+      },
+      {
+        "line": 552,
+        "end_line": 552,
+        "statement": "gnsi_NMDA         = 0.00024"
+      },
+      {
+        "line": 553,
+        "end_line": 553,
+        "statement": "gins_GABA         = 0.000132* 80"
+      },
+      {
+        "line": 558,
+        "end_line": 564,
+        "statement": "S_elel_AMPA = Synapses(neuron_groups['E_L'], neuron_groups['E_L'], model='''\n    IseL_ampa_post = -s_AMPA*(v_post-Erev) : 1 (summed)\n    ds_AMPA/dt = -s_AMPA/taus_AMPA : 1 (clock-driven)\n    Erev : 1\n    g_AMPA : 1\n    taus_AMPA : second\n    ''', on_pre='s_AMPA += g_AMPA', method='euler')"
+      },
+      {
+        "line": 572,
+        "end_line": 579,
+        "statement": "S_elel_NMDA = Synapses(neuron_groups['E_L'], neuron_groups['E_L'], model='''\n    IseL_nmda_post = -(s_NMDA*(v_post-Erev))/(1+0.001*exp(-0.062*v_post)*(1/3.57))  : 1 (summed)\n    ds_NMDA/dt = -s_NMDA/taus_NMDA : 1 (clock-driven)\n    alpha : 1 (constant)\n    Erev : 1\n    g_NMDA : 1\n    taus_NMDA : second\n    ''', on_pre='s_NMDA += g_NMDA*alpha*(1-s_NMDA)', method='euler')"
+      },
+      {
+        "line": 588,
+        "end_line": 594,
+        "statement": "S_erer_AMPA = Synapses(neuron_groups['E_R'], neuron_groups['E_R'], model= '''\n    IseR_ampa_post = -s_AMPA*(v_post-Erev) : 1 (summed)\n    ds_AMPA/dt = -s_AMPA/taus_AMPA : 1 (clock-driven)\n    Erev : 1\n    g_AMPA : 1\n    taus_AMPA : second\n    ''', on_pre='s_AMPA += g_AMPA', method='euler')"
+      },
+      {
+        "line": 602,
+        "end_line": 609,
+        "statement": "S_erer_NMDA = Synapses(neuron_groups['E_R'], neuron_groups['E_R'], model='''\n    IseR_nmda_post = -(s_NMDA*(v_post-Erev))/(1+0.001*exp(-0.062*v_post)*(1/3.57))  : 1 (summed)\n    ds_NMDA/dt = -s_NMDA/taus_NMDA : 1 (clock-driven)\n    alpha : 1 (constant)\n    Erev : 1\n    g_NMDA : 1\n    taus_NMDA : second\n    ''', on_pre='s_NMDA += g_NMDA*alpha*(1-s_NMDA)', method='euler')"
+      },
+      {
+        "line": 618,
+        "end_line": 624,
+        "statement": "S_eler_AMPA = Synapses(neuron_groups['E_L'], neuron_groups['E_R'], model='''\n    IseL_ampa_post  = -s_AMPA*(v_post-Erev) : 1 (summed)\n    ds_AMPA/dt = -s_AMPA/taus_AMPA : 1 (clock-driven)\n    Erev : 1\n    g_AMPA : 1\n    taus_AMPA : second\n    ''', on_pre='s_AMPA += g_AMPA', method='euler')"
+      },
+      {
+        "line": 632,
+        "end_line": 639,
+        "statement": "S_eler_NMDA = Synapses(neuron_groups['E_L'], neuron_groups['E_R'], model='''\n    IseL_nmda_post = -(s_NMDA*(v_post-Erev))/(1+0.001*exp(-0.062*v_post)*(1/3.57))  : 1 (summed)\n    ds_NMDA/dt = -s_NMDA/taus_NMDA : 1 (clock-driven)\n    alpha : 1 (constant)\n    Erev : 1\n    g_NMDA : 1\n    taus_NMDA : second\n    ''', on_pre='s_NMDA += g_NMDA*alpha*(1-s_NMDA)', method='euler')"
+      },
+      {
+        "line": 648,
+        "end_line": 654,
+        "statement": "S_erel_AMPA = Synapses(neuron_groups['E_R'], neuron_groups['E_L'], model='''\n    IseR_ampa_post  = -s_AMPA*(v_post-Erev) : 1 (summed)\n    ds_AMPA/dt = -s_AMPA/taus_AMPA : 1 (clock-driven)\n    Erev : 1\n    g_AMPA : 1\n    taus_AMPA : second\n    ''', on_pre='s_AMPA += g_AMPA', method='euler')"
+      },
+      {
+        "line": 662,
+        "end_line": 669,
+        "statement": "S_erel_NMDA = Synapses(neuron_groups['E_R'], neuron_groups['E_L'], model='''\n    IseR_nmda_post = -(s_NMDA*(v_post-Erev))/(1+0.001*exp(-0.062*v_post)*(1/3.57))  : 1 (summed)\n    ds_NMDA/dt = -s_NMDA/taus_NMDA : 1 (clock-driven)\n    alpha : 1 (constant)\n    Erev : 1\n    g_NMDA : 1\n    taus_NMDA : second\n    ''', on_pre='s_NMDA += g_NMDA*alpha*(1-s_NMDA)', method='euler')"
+      },
+      {
+        "line": 678,
+        "end_line": 684,
+        "statement": "S_elil_AMPA = Synapses(neuron_groups['E_L'], neuron_groups['Inh_L'], model='''\n    IseL_ampa_post = -s_AMPA*(v_post-Erev) : 1 (summed)\n    ds_AMPA/dt = -s_AMPA/taus_AMPA : 1 (clock-driven)\n    Erev : 1\n    g_AMPA : 1\n    taus_AMPA : second\n    ''', on_pre='s_AMPA += g_AMPA', method='euler')"
+      },
+      {
+        "line": 692,
+        "end_line": 699,
+        "statement": "S_elil_NMDA = Synapses(neuron_groups['E_L'], neuron_groups['Inh_L'], model='''\n    IseL_nmda_post = -(s_NMDA*(v_post-Erev))/(1+0.001*exp(-0.062*v_post)*(1/3.57))  : 1 (summed)\n    ds_NMDA/dt = -s_NMDA/taus_NMDA : 1 (clock-driven)\n    alpha : 1 (constant)\n    Erev : 1\n    g_NMDA : 1\n    taus_NMDA : second\n    ''', on_pre='s_NMDA += g_NMDA*alpha*(1-s_NMDA)', method='euler')"
+      },
+      {
+        "line": 708,
+        "end_line": 714,
+        "statement": "S_elir_AMPA = Synapses(neuron_groups['E_L'], neuron_groups['Inh_R'], model='''\n    IseL_ampa_post = -s_AMPA*(v_post-Erev) : 1 (summed)\n    ds_AMPA/dt = -s_AMPA/taus_AMPA : 1 (clock-driven)\n    Erev : 1\n    g_AMPA : 1\n    taus_AMPA : second\n    ''', on_pre='s_AMPA += g_AMPA', method='euler')"
+      },
+      {
+        "line": 722,
+        "end_line": 729,
+        "statement": "S_elir_NMDA = Synapses(neuron_groups['E_L'], neuron_groups['Inh_R'], model='''\n    IseL_nmda_post = -(s_NMDA*(v_post-Erev))/(1+0.001*exp(-0.062*v_post)*(1/3.57))  : 1 (summed)\n    ds_NMDA/dt = -s_NMDA/taus_NMDA : 1 (clock-driven)\n    alpha : 1 (constant)\n    Erev : 1\n    g_NMDA : 1\n    taus_NMDA : second\n    ''', on_pre='s_NMDA += g_NMDA*alpha*(1-s_NMDA)', method='euler')"
+      },
+      {
+        "line": 739,
+        "end_line": 745,
+        "statement": "S_eril_AMPA = Synapses(neuron_groups['E_R'], neuron_groups['Inh_L'], model='''\n    IseR_ampa_post  = -s_AMPA*(v_post-Erev) : 1 (summed)\n    ds_AMPA/dt = -s_AMPA/taus_AMPA : 1 (clock-driven)\n    Erev : 1\n    g_AMPA : 1\n    taus_AMPA : second\n    ''', on_pre='s_AMPA += g_AMPA', method='euler')"
+      },
+      {
+        "line": 753,
+        "end_line": 760,
+        "statement": "S_eril_NMDA = Synapses(neuron_groups['E_R'], neuron_groups['Inh_L'], model='''\n    IseR_nmda_post = -(s_NMDA*(v_post-Erev))/(1+0.001*exp(-0.062*v_post)*(1/3.57))  : 1 (summed)\n    ds_NMDA/dt = -s_NMDA/taus_NMDA : 1 (clock-driven)\n    alpha : 1 (constant)\n    Erev : 1\n    g_NMDA : 1\n    taus_NMDA : second\n    ''', on_pre='s_NMDA += g_NMDA*alpha*(1-s_NMDA)', method='euler')"
+      },
+      {
+        "line": 769,
+        "end_line": 775,
+        "statement": "S_erir_AMPA = Synapses(neuron_groups['E_R'], neuron_groups['Inh_R'], model='''\n    IseR_ampa_post  = -s_AMPA*(v_post-Erev) : 1 (summed)\n    ds_AMPA/dt = -s_AMPA/taus_AMPA : 1 (clock-driven)\n    Erev : 1\n    g_AMPA : 1\n    taus_AMPA : second\n    ''', on_pre='s_AMPA += g_AMPA', method='euler')"
+      },
+      {
+        "line": 783,
+        "end_line": 790,
+        "statement": "S_erir_NMDA = Synapses(neuron_groups['E_R'], neuron_groups['Inh_R'], model='''\n    IseR_nmda_post = -(s_NMDA*(v_post-Erev))/(1+0.001*exp(-0.062*v_post)*(1/3.57))  : 1 (summed)\n    ds_NMDA/dt = -s_NMDA/taus_NMDA : 1 (clock-driven)\n    alpha : 1 (constant)\n    Erev : 1\n    g_NMDA : 1\n    taus_NMDA : second\n    ''', on_pre='s_NMDA += g_NMDA*alpha*(1-s_NMDA)', method='euler')"
+      },
+      {
+        "line": 799,
+        "end_line": 805,
+        "statement": "S_ilel_GABA = Synapses(neuron_groups['Inh_L'], neuron_groups['E_L'], model='''\n    Isi_L_post =  -s_GABA*(v_post-Erev) : 1 (summed)\n    ds_GABA/dt = -s_GABA/taus_GABA : 1 (clock-driven)\n    Erev : 1\n    g_GABA : 1\n    taus_GABA : second\n    ''', on_pre='s_GABA += g_GABA', method='euler')"
+      },
+      {
+        "line": 813,
+        "end_line": 819,
+        "statement": "S_iler_GABA = Synapses(neuron_groups['Inh_L'], neuron_groups['E_R'], model='''\n    Isi_L_post = -s_GABA*(v_post-Erev) : 1 (summed)\n    ds_GABA/dt = -s_GABA/taus_GABA : 1 (clock-driven)\n    Erev : 1\n    g_GABA : 1\n    taus_GABA : second\n    ''', on_pre='s_GABA += g_GABA', method='euler')"
+      },
+      {
+        "line": 827,
+        "end_line": 833,
+        "statement": "S_irer_GABA = Synapses(neuron_groups['Inh_R'], neuron_groups['E_R'], model='''\n    Isi_R_post = -s_GABA*(v_post-Erev) : 1 (summed)\n    ds_GABA/dt = -s_GABA/taus_GABA : 1 (clock-driven)\n    Erev : 1\n    g_GABA : 1\n    taus_GABA : second\n    ''', on_pre='s_GABA += g_GABA', method='euler')"
+      },
+      {
+        "line": 841,
+        "end_line": 847,
+        "statement": "S_irel_GABA = Synapses(neuron_groups['Inh_R'], neuron_groups['E_L'], model='''\n    Isi_R_post =  -s_GABA*(v_post-Erev) : 1 (summed)\n    ds_GABA/dt = -s_GABA/taus_GABA : 1 (clock-driven)\n    Erev : 1\n    g_GABA : 1\n    taus_GABA : second\n    ''', on_pre='s_GABA += g_GABA', method='euler')"
+      },
+      {
+        "line": 856,
+        "end_line": 862,
+        "statement": "S_ilil_GABA = Synapses(neuron_groups['Inh_L'], neuron_groups['Inh_L'], model='''\n    Isi_L_post = -s_GABA*(v_post-Erev) : 1 (summed)\n    ds_GABA/dt = -s_GABA/taus_GABA : 1 (clock-driven)\n    Erev : 1\n    g_GABA : 1\n    taus_GABA : second\n    ''', on_pre='s_GABA += g_GABA', method='euler')"
+      },
+      {
+        "line": 870,
+        "end_line": 876,
+        "statement": "S_ilir_GABA = Synapses(neuron_groups['Inh_L'], neuron_groups['Inh_R'], model='''\n    Isi_L_post = -s_GABA*(v_post-Erev) : 1 (summed)\n    ds_GABA/dt = -s_GABA/taus_GABA : 1 (clock-driven)\n    Erev : 1\n    g_GABA : 1\n    taus_GABA : second\n    ''', on_pre='s_GABA += g_GABA', method='euler')"
+      },
+      {
+        "line": 884,
+        "end_line": 890,
+        "statement": "S_iril_GABA = Synapses(neuron_groups['Inh_R'], neuron_groups['Inh_L'], model='''\n    Isi_R_post = -s_GABA*(v_post-Erev) : 1 (summed)\n    ds_GABA/dt = -s_GABA/taus_GABA : 1 (clock-driven)\n    Erev : 1\n    g_GABA : 1\n    taus_GABA : second\n    ''', on_pre='s_GABA += g_GABA', method='euler')"
+      },
+      {
+        "line": 898,
+        "end_line": 904,
+        "statement": "S_irir_GABA = Synapses(neuron_groups['Inh_R'], neuron_groups['Inh_R'], model='''\n    Isi_R_post = -s_GABA*(v_post-Erev) : 1 (summed)\n    ds_GABA/dt = -s_GABA/taus_GABA : 1 (clock-driven)\n    Erev : 1\n    g_GABA : 1\n    taus_GABA : second\n    ''', on_pre='s_GABA += g_GABA', method='euler')"
+      },
+      {
+        "line": 912,
+        "end_line": 918,
+        "statement": "S_nseel_AMPA = Synapses(neuron_groups['NSE'], neuron_groups['E_L'], model='''\n    Isnse_ampa_post = -s_AMPA*(v_post-Erev) : 1 (summed)\n    ds_AMPA/dt = -s_AMPA/taus_AMPA : 1 (clock-driven)\n    Erev : 1\n    g_AMPA : 1\n    taus_AMPA : second\n    ''', on_pre='s_AMPA += g_AMPA', method='euler')"
+      },
+      {
+        "line": 926,
+        "end_line": 933,
+        "statement": "S_nseel_NMDA = Synapses(neuron_groups['NSE'], neuron_groups['E_L'], model='''\n    Isnse_nmda_post = -(s_NMDA*(v_post-Erev))/(1+0.001*exp(-0.062*v_post)*(1/3.57))  : 1 (summed)\n    ds_NMDA/dt = -s_NMDA/taus_NMDA : 1 (clock-driven)\n    alpha : 1 (constant)\n    Erev : 1\n    g_NMDA : 1\n    taus_NMDA : second\n    ''', on_pre='s_NMDA += g_NMDA*alpha*(1-s_NMDA)', method='euler')"
+      },
+      {
+        "line": 942,
+        "end_line": 948,
+        "statement": "S_nseer_AMPA = Synapses(neuron_groups['NSE'], neuron_groups['E_R'], model='''\n    Isnse_ampa_post = -s_AMPA*(v_post-Erev) : 1 (summed)\n    ds_AMPA/dt = -s_AMPA/taus_AMPA : 1 (clock-driven)\n    Erev : 1\n    g_AMPA : 1\n    taus_AMPA : second\n    ''', on_pre='s_AMPA += g_AMPA', method='euler')"
+      },
+      {
+        "line": 956,
+        "end_line": 963,
+        "statement": "S_nseer_NMDA = Synapses(neuron_groups['NSE'], neuron_groups['E_R'], model='''\n    Isnse_nmda_post = -(s_NMDA*(v_post-Erev))/(1+0.001*exp(-0.062*v_post)*(1/3.57))  : 1 (summed)\n    ds_NMDA/dt = -s_NMDA/taus_NMDA : 1 (clock-driven)\n    alpha : 1 (constant)\n    Erev : 1\n    g_NMDA : 1\n    taus_NMDA : second\n    ''', on_pre='s_NMDA += g_NMDA*alpha*(1-s_NMDA)', method='euler')"
+      },
+      {
+        "line": 972,
+        "end_line": 978,
+        "statement": "S_nseir_AMPA = Synapses(neuron_groups['NSE'], neuron_groups['Inh_R'], model='''\n    Isnse_ampa_post = -s_AMPA*(v_post-Erev) : 1 (summed)\n    ds_AMPA/dt = -s_AMPA/taus_AMPA : 1 (clock-driven)\n    Erev : 1\n    g_AMPA : 1\n    taus_AMPA : second\n    ''', on_pre='s_AMPA += g_AMPA', method='euler')"
+      },
+      {
+        "line": 986,
+        "end_line": 993,
+        "statement": "S_nseir_NMDA = Synapses(neuron_groups['NSE'], neuron_groups['Inh_R'], model='''\n    Isnse_nmda_post = -(s_NMDA*(v_post-Erev))/(1+0.001*exp(-0.062*v_post)*(1/3.57))  : 1 (summed)\n    ds_NMDA/dt = -s_NMDA/taus_NMDA : 1 (clock-driven)\n    alpha : 1 (constant)\n    Erev : 1\n    g_NMDA : 1\n    taus_NMDA : second\n    ''', on_pre='s_NMDA += g_NMDA*alpha*(1-s_NMDA)', method='euler')"
+      },
+      {
+        "line": 1002,
+        "end_line": 1008,
+        "statement": "S_nseil_AMPA = Synapses(neuron_groups['NSE'], neuron_groups['Inh_L'], model='''\n    Isnse_ampa_post = -s_AMPA*(v_post-Erev) : 1 (summed)\n    ds_AMPA/dt = -s_AMPA/taus_AMPA : 1 (clock-driven)\n    Erev : 1\n    g_AMPA : 1\n    taus_AMPA : second\n    ''', on_pre='s_AMPA += g_AMPA', method='euler')"
+      },
+      {
+        "line": 1016,
+        "end_line": 1023,
+        "statement": "S_nseil_NMDA = Synapses(neuron_groups['NSE'], neuron_groups['Inh_L'], model='''\n    Isnse_nmda_post = -(s_NMDA*(v_post-Erev))/(1+0.001*exp(-0.062*v_post)*(1/3.57))  : 1 (summed)\n    ds_NMDA/dt = -s_NMDA/taus_NMDA : 1 (clock-driven)\n    alpha : 1 (constant)\n    Erev : 1\n    g_NMDA : 1\n    taus_NMDA : second\n    ''', on_pre='s_NMDA += g_NMDA*alpha*(1-s_NMDA)', method='euler')"
+      },
+      {
+        "line": 1032,
+        "end_line": 1038,
+        "statement": "S_elen_AMPA = Synapses(neuron_groups['E_L'], neuron_groups['NSE'], model='''\n    IseL_ampa_post  = -s_AMPA*(v_post-Erev) : 1 (summed)\n    ds_AMPA/dt = -s_AMPA/taus_AMPA : 1 (clock-driven)\n    Erev : 1\n    g_AMPA : 1\n    taus_AMPA : second\n    ''', on_pre='s_AMPA += g_AMPA', method='euler')"
+      },
+      {
+        "line": 1046,
+        "end_line": 1053,
+        "statement": "S_elen_NMDA = Synapses(neuron_groups['E_L'], neuron_groups['NSE'], model='''\n    IseL_nmda_post = -(s_NMDA*(v_post-Erev))/(1+0.001*exp(-0.062*v_post)*(1/3.57))  : 1 (summed)\n    ds_NMDA/dt = -s_NMDA/taus_NMDA : 1 (clock-driven)\n    alpha : 1 (constant)\n    Erev : 1\n    g_NMDA : 1\n    taus_NMDA : second\n    ''', on_pre='s_NMDA += g_NMDA*alpha*(1-s_NMDA)', method='euler')"
+      },
+      {
+        "line": 1062,
+        "end_line": 1068,
+        "statement": "S_eren_AMPA = Synapses(neuron_groups['E_R'], neuron_groups['NSE'], model='''\n    IseR_ampa_post  = -s_AMPA*(v_post-Erev) : 1 (summed)\n    ds_AMPA/dt = -s_AMPA/taus_AMPA : 1 (clock-driven)\n    Erev : 1\n    g_AMPA : 1\n    taus_AMPA : second\n    ''', on_pre='s_AMPA += g_AMPA', method='euler')"
+      },
+      {
+        "line": 1076,
+        "end_line": 1083,
+        "statement": "S_eren_NMDA = Synapses(neuron_groups['E_R'], neuron_groups['NSE'], model='''\n    IseR_nmda_post = -(s_NMDA*(v_post-Erev))/(1+0.001*exp(-0.062*v_post)*(1/3.57))  : 1 (summed)\n    ds_NMDA/dt = -s_NMDA/taus_NMDA : 1 (clock-driven)\n    alpha : 1 (constant)\n    Erev : 1\n    g_NMDA : 1\n    taus_NMDA : second\n    ''', on_pre='s_NMDA += g_NMDA*alpha*(1-s_NMDA)', method='euler')"
+      },
+      {
+        "line": 1092,
+        "end_line": 1098,
+        "statement": "S_nsen_AMPA = Synapses(neuron_groups['NSE'], neuron_groups['NSE'], model='''\n    Isnse_ampa_post = -s_AMPA*(v_post-Erev) : 1 (summed)\n    ds_AMPA/dt = -s_AMPA/taus_AMPA : 1 (clock-driven)\n    Erev : 1\n    g_AMPA : 1\n    taus_AMPA : second\n    ''', on_pre='s_AMPA += g_AMPA', method='euler')"
+      },
+      {
+        "line": 1106,
+        "end_line": 1113,
+        "statement": "S_nsen_NMDA = Synapses(neuron_groups['NSE'], neuron_groups['NSE'], model='''\n    Isnse_nmda_post = -(s_NMDA*(v_post-Erev))/(1+0.001*exp(-0.062*v_post)*(1/3.57))  : 1 (summed)\n    ds_NMDA/dt = -s_NMDA/taus_NMDA : 1 (clock-driven)\n    alpha : 1 (constant)\n    Erev : 1\n    g_NMDA : 1\n    taus_NMDA : second\n    ''', on_pre='s_NMDA += g_NMDA*alpha*(1-s_NMDA)', method='euler')"
+      },
+      {
+        "line": 1122,
+        "end_line": 1128,
+        "statement": "S_irens_GABA = Synapses(neuron_groups['Inh_R'], neuron_groups['NSE'], model='''\n    Isi_R_post = -s_GABA*(v_post-Erev) : 1 (summed)\n    ds_GABA/dt = -s_GABA/taus_GABA : 1 (clock-driven)\n    Erev : 1\n    g_GABA : 1\n    taus_GABA : second\n    ''', on_pre='s_GABA += g_GABA', method='euler')"
+      },
+      {
+        "line": 1136,
+        "end_line": 1142,
+        "statement": "S_ilens_GABA = Synapses(neuron_groups['Inh_L'], neuron_groups['NSE'], model='''\n    Isi_L_post = -s_GABA*(v_post-Erev) : 1 (summed)\n    ds_GABA/dt = -s_GABA/taus_GABA : 1 (clock-driven)\n    Erev : 1\n    g_GABA : 1\n    taus_GABA : second\n    ''', on_pre='s_GABA += g_GABA', method='euler')"
+      },
+      {
+        "line": 1203,
+        "end_line": 1203,
+        "statement": "poisson_input_nse = PoissonInput(target=neuron_groups['NSE'], target_var='v', N=1, rate=poisson_rate_E, weight= poisson_conductance_E)"
+      },
+      {
+        "line": 1204,
+        "end_line": 1204,
+        "statement": "poisson_input_e_l = PoissonInput(target=neuron_groups['E_L'], target_var='v', N=1, rate=poisson_rate_E, weight=poisson_conductance_E)"
+      },
+      {
+        "line": 1205,
+        "end_line": 1205,
+        "statement": "poisson_input_e_r = PoissonInput(target=neuron_groups['E_R'], target_var='v', N=1, rate=poisson_rate_E, weight=poisson_conductance_E)"
+      },
+      {
+        "line": 1206,
+        "end_line": 1206,
+        "statement": "poisson_input_inh_l = PoissonInput(target=neuron_groups['Inh_L'], target_var='v', N=1, rate=poisson_rate_I, weight=poisson_conductance_I)"
+      },
+      {
+        "line": 1207,
+        "end_line": 1207,
+        "statement": "poisson_input_inh_r = PoissonInput(target=neuron_groups['Inh_R'], target_var='v', N=1, rate=poisson_rate_I, weight=poisson_conductance_I)"
+      },
+      {
+        "line": 1214,
+        "end_line": 1227,
+        "statement": "synapses = {\n    'S_elel_AMPA': S_elel_AMPA,'S_elel_NMDA': S_elel_NMDA,'S_erer_AMPA': S_erer_AMPA,'S_erer_NMDA': S_erer_NMDA,\n    'S_eler_AMPA': S_eler_AMPA,'S_eler_NMDA': S_eler_NMDA,'S_erel_AMPA': S_erel_AMPA,'S_erel_NMDA': S_erel_NMDA,\n    'S_elil_AMPA': S_elil_AMPA,'S_elil_NMDA': S_elil_NMDA,'S_elir_AMPA': S_elir_AMPA,'S_elir_NMDA': S_elir_NMDA,'S_eril_AMPA': S_eril_AMPA,\n    'S_eril_NMDA': S_eril_NMDA,'S_erir_AMPA': S_erir_AMPA,'S_erir_NMDA': S_erir_NMDA,'S_ilel_GABA': S_ilel_GABA,\n    'S_iler_GABA': S_iler_GABA,'S_irer_GABA': S_irer_GABA,'S_irel_GABA': S_irel_GABA,'S_ilil_GABA': S_ilil_GABA,\n    'S_ilir_GABA': S_ilir_GABA,'S_iril_GABA': S_iril_GABA,'S_irir_GABA': S_irir_GABA,'S_nseel_AMPA': S_nseel_AMPA,\n    'S_nseel_NMDA': S_nseel_NMDA,'S_nseer_AMPA': S_nseer_AMPA,'S_nseer_NMDA': S_nseer_NMDA,'S_nseir_AMPA': S_nseir_AMPA,\n    'S_nseir_NMDA': S_nseir_NMDA,'S_nseil_AMPA': S_nseil_AMPA,'S_nseil_NMDA': S_nseil_NMDA,'S_elen_AMPA': S_elen_AMPA,\n    'S_elen_NMDA': S_elen_NMDA,'S_eren_AMPA': S_eren_AMPA,'S_eren_NMDA': S_eren_NMDA,'S_nsen_AMPA': S_nsen_AMPA,\n    'S_nsen_NMDA': S_nsen_NMDA,'S_irens_GABA': S_irens_GABA,'S_ilens_GABA': S_ilens_GABA,\n    'poisson_input_nse': poisson_input_nse,'poisson_input_e_l': poisson_input_e_l, 'poisson_input_e_r': poisson_input_e_r,\n    'poisson_input_inh_l': poisson_input_inh_l,'poisson_input_inh_r': poisson_input_inh_r\n    }"
+      }
+    ],
+    "init_monitors": [
+      {
+        "line": 1244,
+        "end_line": 1244,
+        "statement": "monitors = {}"
+      }
+    ]
+  },
+  "retrievals": [
+    {
+      "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0062379&type=manuscript",
+      "status": 200,
+      "final_url": "https://corpus-prod.f505aadad1e46610c8f8563037eb3c4b.r2.cloudflarestorage.com/10.1371/journal.pone.0062379/1/pone.0062379.xml?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20261129T152945Z&X-Amz-SignedHeaders=host&X-Amz-Credential=8260ac00150bac2a2b0d76db61250012%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Expires=86400&X-Amz-Signature=20664928c7e07cadd94ba9735b0fa4c9e4ab88de540be10ca0079a4ade41500d",
+      "content_type": "text/xml",
+      "saved_as": "wang2013.xml",
+      "bytes": 126317,
+      "sha256": "27e4415266a65be4fed44befa46f468cb83df6995142f6eb6c7f8cb76d24e479"
+    },
+    {
+      "url": "https://journals.plos.org/plosone/article/figure?id=10.1371/journal.pone.0062379.t001",
+      "status": 200,
+      "final_url": "https://journals.plos.org/plosone/article/figure?id=10.1371/journal.pone.0062379.t001",
+      "content_type": "text/html;charset=UTF-8",
+      "saved_as": "wang2013-table.html",
+      "bytes": 59578,
+      "sha256": "e6cc595418db06a75650db8235e24bc0b3b087e7a1f4a8101196ee9f57fd5170"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2021.10.05.463257v2.full",
+      "status": 403,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/2021.10.05.463257",
+      "status": 200,
+      "final_url": "https://api.biorxiv.org/details/biorxiv/2021.10.05.463257",
+      "content_type": "application/json",
+      "saved_as": "liu2021-api.json",
+      "bytes": 79,
+      "sha256": "977e2a9f9976cd24d2b4d685faf791783ef4e999560dd5632847c83a66fcc3e4"
+    },
+    {
+      "url": "https://www.jneurosci.org/content/26/4/1314",
+      "status": 403,
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "defaults": {
+    "n_E": 60,
+    "n_I": 50,
+    "n_NSE": 280,
+    "gamma_ei": 0,
+    "gamma_ie": 0,
+    "gamma_ee": 1,
+    "gamma_ii": 0,
+    "top_down": 0,
+    "n_Ctr": 125,
+    "S": 0,
+    "R": 0
+  }
+}

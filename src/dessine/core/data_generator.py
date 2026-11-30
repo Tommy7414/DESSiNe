@@ -60,6 +60,8 @@ def _build_metadata(params: Dict, strength: float, num_trial: int, threshold: fl
     if meta["top_down"]:
         meta["S"] = params.get('S')
         meta["R"] = params.get('R')
+    from dessine.validation.data_io import protocol_metadata
+    meta.update(protocol_metadata(params))
     return meta
 
 def _compose_filepath(params: Dict, meta: Dict, output_dir: str, use_timestamp_naming: bool, trial_n: str) -> str:
@@ -97,7 +99,49 @@ def data_generator(
     verbose: bool = True
 ) -> List[str]:
     """
-    Generate data based on the provided parameters and save it to files.
+    Run existing core batches and save GUI-readable schema-v2 pickle files.
+
+    Parameters
+    ----------
+    params : dict
+        Complete network parameters, normally from init_parameters().
+    mode : {'energy', 'perf'}
+        'energy' writes one file at energy_strength; 'perf' writes one per
+        strength_list entry (default: 0, 3.2, 6.4, 12.8, 25.6, 51.2 percent).
+    energy_strength : float
+        Signed evidence percentage, not a fraction; used only in energy mode.
+    strength_list : list of float or None
+        Signed percentages for perf mode. The EL Performance GUI requires all
+        six canonical strengths, even though this function accepts subsets.
+    num_trial : int
+        Number of requested trials per strength, including no-decision trials.
+    threshold : float
+        Decision threshold in Hz.
+    trial_len, bg_len : float
+        Maximum stimulus phase and preceding background duration, in ms.
+    input_amp : float
+        Dimensionless model input amplitude (I : 1).
+    output_dir : str
+        Output directory, created if absent.
+    use_timestamp_naming : bool
+        Include a seconds-resolution timestamp; otherwise use trial_n.
+    trial_n : str
+        Filename suffix when timestamp naming is disabled.
+    verbose : bool
+        Print runner status. DataGeneration still prints trial progress.
+
+    Returns
+    -------
+    list of str
+        Written file paths. Existing matching filenames are overwritten.
+
+    Notes
+    -----
+    Set brian2.seed before calling for reproducible random streams within a
+    fixed environment; no seed is assigned or stored by this function. Core
+    output preserves the accepted excitatory prefix, not the EL GUI's full
+    post-decision trace. Use a fresh output directory and retain a run manifest.
+    This function reuses DataGeneration; it is not the fixed-stimulus QC runner.
     """
     if strength_list is None:
         strength_list = [0, 3.2, 6.4, 12.8, 25.6, 51.2]

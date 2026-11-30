@@ -1,0 +1,28 @@
+{
+  "status": "pass",
+  "version": "1.2.4",
+  "apps": [
+    {
+      "kind": "DM",
+      "bundle": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/dist/DESSiNe_DMApp.app",
+      "archive": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/dist/releases/1.2.4/DESSiNe_DMApp-1.2.4-macos-arm64-adhoc.zip",
+      "archive_sha256": "edead8967b0797e6f8319b7e02669af8ea3f5b6ffab23279514c9c8ffd561c73",
+      "version": "1.2.4",
+      "symlinks": 268,
+      "broken_symlinks": 0,
+      "strict_signature": true
+    },
+    {
+      "kind": "EL",
+      "bundle": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/dist/DESSiNe_ELApp.app",
+      "archive": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/dist/releases/1.2.4/DESSiNe_ELApp-1.2.4-macos-arm64-adhoc.zip",
+      "archive_sha256": "4ed4a24e31530c7f33ade53e4bfc4c7abbacf96b07b87c1d5ed4f0f5032976bd",
+      "version": "1.2.4",
+      "symlinks": 268,
+      "broken_symlinks": 0,
+      "strict_signature": true
+    }
+  ],
+  "old_outputs_preserved": "/Users/Jer_ry/Documents/神經生物學/神經計算/DESSiNe_main_source/archieve/DESSiNe-A-Brian2-Based-SNN/dist/archive/pre-1.2.4-final",
+  "desktop_links": "/Users/Jer_ry/Desktop/DESSiNe test for Codex/dist"
+}

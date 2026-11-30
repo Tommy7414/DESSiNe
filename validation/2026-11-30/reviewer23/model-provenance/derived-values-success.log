@@ -1,0 +1,305 @@
+{
+  "timestamp_utc": "2026-11-29T20:11:51.936192+00:00",
+  "source_sha256": "ec895ae7d093682751f8116efb89db329d3086ec354d3181cc32c1ff65f1efee",
+  "defaults": {
+    "n_E": 60,
+    "n_I": 50,
+    "n_NSE": 280,
+    "gamma_ei": 0,
+    "gamma_ie": 0,
+    "gamma_ee": 1,
+    "gamma_ii": 0,
+    "top_down": 0,
+    "n_Ctr": 125,
+    "S": 0,
+    "R": 0
+  },
+  "derived": {
+    "create_neuron_groups.I": {
+      "line": 184,
+      "formula": "0.000",
+      "value_at_core_defaults": 0.0
+    },
+    "create_neuron_groups.v0": {
+      "line": 185,
+      "formula": "-0.07",
+      "value_at_core_defaults": -0.07
+    },
+    "create_neuron_groups.v_reset": {
+      "line": 186,
+      "formula": "-0.055",
+      "value_at_core_defaults": -0.055
+    },
+    "create_neuron_groups.v_threshold": {
+      "line": 187,
+      "formula": "-0.05",
+      "value_at_core_defaults": -0.05
+    },
+    "create_neuron_groups.t_ref": {
+      "line": 188,
+      "formula": "2*ms",
+      "value_at_core_defaults": 2.0
+    },
+    "create_neuron_groups.E_e": {
+      "line": 189,
+      "formula": "0",
+      "value_at_core_defaults": 0
+    },
+    "create_neuron_groups.E_i": {
+      "line": 190,
+      "formula": "-0.07",
+      "value_at_core_defaults": -0.07
+    },
+    "create_neuron_groups.C_m_ex": {
+      "line": 194,
+      "formula": "0.5 * 10**-9",
+      "value_at_core_defaults": 5e-10
+    },
+    "create_neuron_groups.g_L_ex": {
+      "line": 195,
+      "formula": "25 * 10**-9",
+      "value_at_core_defaults": 2.5000000000000002e-08
+    },
+    "create_neuron_groups.tau_m_ex": {
+      "line": 196,
+      "formula": "(1000*C_m_ex/g_L_ex)*ms",
+      "value_at_core_defaults": 20.0
+    },
+    "create_neuron_groups.C_m_in": {
+      "line": 198,
+      "formula": "0.2 * 10**-9",
+      "value_at_core_defaults": 2.0000000000000003e-10
+    },
+    "create_neuron_groups.g_L_in": {
+      "line": 199,
+      "formula": "20 * 10**-9",
+      "value_at_core_defaults": 2e-08
+    },
+    "create_neuron_groups.tau_m_in": {
+      "line": 200,
+      "formula": "(1000*C_m_in/g_L_in)*ms",
+      "value_at_core_defaults": 10.000000000000002
+    },
+    "create_synapses.I": {
+      "line": 493,
+      "formula": "0.000",
+      "value_at_core_defaults": 0.0
+    },
+    "create_synapses.v0": {
+      "line": 494,
+      "formula": "-0.07",
+      "value_at_core_defaults": -0.07
+    },
+    "create_synapses.v_reset": {
+      "line": 495,
+      "formula": "-0.055",
+      "value_at_core_defaults": -0.055
+    },
+    "create_synapses.v_threshold": {
+      "line": 496,
+      "formula": "-0.05",
+      "value_at_core_defaults": -0.05
+    },
+    "create_synapses.t_ref": {
+      "line": 497,
+      "formula": "2*ms",
+      "value_at_core_defaults": 2.0
+    },
+    "create_synapses.E_e": {
+      "line": 507,
+      "formula": "0",
+      "value_at_core_defaults": 0
+    },
+    "create_synapses.E_i": {
+      "line": 508,
+      "formula": "-0.07",
+      "value_at_core_defaults": -0.07
+    },
+    "create_synapses.C_m_ex": {
+      "line": 500,
+      "formula": "0.5 * 10**-9",
+      "value_at_core_defaults": 5e-10
+    },
+    "create_synapses.g_L_ex": {
+      "line": 501,
+      "formula": "25 * 10**-9",
+      "value_at_core_defaults": 2.5000000000000002e-08
+    },
+    "create_synapses.tau_m_ex": {
+      "line": 502,
+      "formula": "(1000*C_m_ex/g_L_ex)*ms",
+      "value_at_core_defaults": 20.0
+    },
+    "create_synapses.C_m_in": {
+      "line": 504,
+      "formula": "0.2 * 10**-9",
+      "value_at_core_defaults": 2.0000000000000003e-10
+    },
+    "create_synapses.g_L_in": {
+      "line": 505,
+      "formula": "20 * 10**-9",
+      "value_at_core_defaults": 2e-08
+    },
+    "create_synapses.tau_AMPA": {
+      "line": 511,
+      "formula": "2*ms",
+      "value_at_core_defaults": 2.0
+    },
+    "create_synapses.tau_NMDA": {
+      "line": 513,
+      "formula": "100*ms",
+      "value_at_core_defaults": 100.0
+    },
+    "create_synapses.y": {
+      "line": 514,
+      "formula": "1",
+      "value_at_core_defaults": 1
+    },
+    "create_synapses.alpha": {
+      "line": 515,
+      "formula": "0.63",
+      "value_at_core_defaults": 0.63
+    },
+    "create_synapses.tau_GABA": {
+      "line": 517,
+      "formula": "5*ms",
+      "value_at_core_defaults": 5.0
+    },
+    "create_synapses.poisson_rate_E": {
+      "line": 520,
+      "formula": "1200*Hz",
+      "value_at_core_defaults": 1200.0
+    },
+    "create_synapses.poisson_rate_I": {
+      "line": 521,
+      "formula": "2400*Hz",
+      "value_at_core_defaults": 2400.0
+    },
+    "create_synapses.poisson_conductance_E": {
+      "line": 523,
+      "formula": "0.000723",
+      "value_at_core_defaults": 0.000723
+    },
+    "create_synapses.poisson_conductance_I": {
+      "line": 524,
+      "formula": "0.000727",
+      "value_at_core_defaults": 0.000727
+    },
+    "create_synapses.poisson_conductance_Ctrl_E": {
+      "line": 527,
+      "formula": "0.000424",
+      "value_at_core_defaults": 0.000424
+    },
+    "create_synapses.poisson_conductance_Ctrl_I": {
+      "line": 528,
+      "formula": "0.000746",
+      "value_at_core_defaults": 0.000746
+    },
+    "create_synapses.re": {
+      "line": 529,
+      "formula": "27.09627587529249",
+      "value_at_core_defaults": 27.09627587529249
+    },
+    "create_synapses.ri": {
+      "line": 530,
+      "formula": "26.84231894755238",
+      "value_at_core_defaults": 26.84231894755238
+    },
+    "create_synapses.gctr_e_AMPA": {
+      "line": 533,
+      "formula": "params['S']/(0.3*re)",
+      "value_at_core_defaults": 0.0
+    },
+    "create_synapses.gctr_i_GABA": {
+      "line": 534,
+      "formula": "params['R']*re*gctr_e_AMPA/ri",
+      "value_at_core_defaults": 0.0
+    },
+    "create_synapses.ge_AMPA_rec": {
+      "line": 537,
+      "formula": "0.00013 * (1 + params['gamma_ee'])",
+      "value_at_core_defaults": 0.00026
+    },
+    "create_synapses.ge_NMDA_rec": {
+      "line": 538,
+      "formula": "0.00062 * (1 + params['gamma_ee'])",
+      "value_at_core_defaults": 0.00124
+    },
+    "create_synapses.ge_AMPA_cross": {
+      "line": 539,
+      "formula": "0.00013 / (1 + params['gamma_ee'])",
+      "value_at_core_defaults": 6.5e-05
+    },
+    "create_synapses.ge_NMDA_cross": {
+      "line": 540,
+      "formula": "0.00062 / (1 + params['gamma_ee'])",
+      "value_at_core_defaults": 0.00031
+    },
+    "create_synapses.gie_GABA_same": {
+      "line": 541,
+      "formula": "0.0151 / (1 + params['gamma_ie'])",
+      "value_at_core_defaults": 0.0151
+    },
+    "create_synapses.gie_GABA_opposite": {
+      "line": 542,
+      "formula": "0.0151  * (1 + params['gamma_ie'])",
+      "value_at_core_defaults": 0.0151
+    },
+    "create_synapses.gi_GABA_rec": {
+      "line": 543,
+      "formula": "0.000108 * 31 / (1 + params['gamma_ii'])",
+      "value_at_core_defaults": 0.003348
+    },
+    "create_synapses.gi_GABA_cross": {
+      "line": 544,
+      "formula": "0.000108 * 31 * (1 + params['gamma_ii'])",
+      "value_at_core_defaults": 0.003348
+    },
+    "create_synapses.gei_AMPA_same": {
+      "line": 545,
+      "formula": "0.00013 * (1 + params['gamma_ei'])",
+      "value_at_core_defaults": 0.00013
+    },
+    "create_synapses.gei_NMDA_same": {
+      "line": 546,
+      "formula": "0.00038 * (1 + params['gamma_ei'])",
+      "value_at_core_defaults": 0.00038
+    },
+    "create_synapses.gei_AMPA_opposite": {
+      "line": 547,
+      "formula": "0.00013 / (1 + params['gamma_ei'])",
+      "value_at_core_defaults": 0.00013
+    },
+    "create_synapses.gei_NMDA_opposite": {
+      "line": 548,
+      "formula": "0.00038 / (1 + params['gamma_ei'])",
+      "value_at_core_defaults": 0.00038
+    },
+    "create_synapses.gnse_AMPA": {
+      "line": 549,
+      "formula": "0.00005",
+      "value_at_core_defaults": 5e-05
+    },
+    "create_synapses.gnse_NMDA": {
+      "line": 550,
+      "formula": "0.00015",
+      "value_at_core_defaults": 0.00015
+    },
+    "create_synapses.gnsi_AMPA": {
+      "line": 551,
+      "formula": "0.00006",
+      "value_at_core_defaults": 6e-05
+    },
+    "create_synapses.gnsi_NMDA": {
+      "line": 552,
+      "formula": "0.00024",
+      "value_at_core_defaults": 0.00024
+    },
+    "create_synapses.gins_GABA": {
+      "line": 553,
+      "formula": "0.000132* 80",
+      "value_at_core_defaults": 0.01056
+    }
+  },
+  "interpretation": "Arithmetic only; ms/Hz are numeric magnitudes. No synaptic SI conversion or model run."
+}

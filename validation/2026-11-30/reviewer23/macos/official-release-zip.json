@@ -1,0 +1,16 @@
+{
+  "source": "https://github.com/Tommy7414/DESSiNe/releases/download/v1.2.3/DESSiNe_ELApp-macos.zip",
+  "release_tag": "v1.2.3",
+  "release_commit": "c69332279d0f73f8f5fe632d5fdf9c248db6ba2e",
+  "expected_digest": "sha256:f491293c81600e8a3c38b983836d5b1e83d49dc3371abefa438c758bc03dce9c",
+  "sha256": "f491293c81600e8a3c38b983836d5b1e83d49dc3371abefa438c758bc03dce9c",
+  "size_bytes": 127021979,
+  "entry_count": 1917,
+  "symlink_entries": [],
+  "framework_version_entries": [
+    "DESSiNe_ELApp.app/Contents/Frameworks/Python.framework/Python",
+    "DESSiNe_ELApp.app/Contents/Frameworks/Python.framework/Versions/3.11/Python",
+    "DESSiNe_ELApp.app/Contents/Frameworks/Python.framework/Versions/3.11/_CodeSignature/CodeResources",
+    "DESSiNe_ELApp.app/Contents/Frameworks/Python.framework/Versions/3.11/Resources/Info.plist"
+  ]
+}

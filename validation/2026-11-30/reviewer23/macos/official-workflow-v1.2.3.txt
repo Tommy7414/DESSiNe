@@ -1,0 +1,218 @@
+name: Build and Release with PyInstaller
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build on ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            slug: linux-x64
+          - os: windows-latest
+            slug: windows-x64
+          - os: macos-latest
+            slug: macos
+
+    defaults:
+      run:
+        shell: bash
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          if [ -f requirements.txt ]; then
+            python -m pip install -r requirements.txt
+          fi
+          python -m pip install -e .
+          python -m pip install pyinstaller
+
+      - name: Build with PyInstaller (Windows)
+        if: runner.os == 'Windows'
+        run: |
+          python -m PyInstaller --clean --noconfirm \
+            --windowed \
+            --name DESSiNe_ELApp \
+            --collect-all=brian2 \
+            --collect-all=Cython \
+            --exclude-module=tkinter \
+            --icon=src/dessine/assets/ico/dessine_el.ico \
+            src/dessine/apps/DESSiNe_EL.py
+
+          python -m PyInstaller --clean --noconfirm \
+            --windowed \
+            --name DESSiNe_DMApp \
+            --collect-all=brian2 \
+            --collect-all=Cython \
+            --exclude-module=tkinter \
+            --icon=src/dessine/assets/ico/dessine_dm.ico \
+            src/dessine/apps/DESSiNe_DM.py
+
+      - name: Build with PyInstaller (macOS)
+        if: runner.os == 'macOS'
+        run: |
+          python -m PyInstaller --clean --noconfirm \
+            --windowed \
+            --strip \
+            --name DESSiNe_ELApp \
+            --collect-all=brian2 \
+            --collect-all=Cython \
+            --exclude-module=tkinter \
+            --icon=src/dessine/assets/icons/dessine_el.icns \
+            src/dessine/apps/DESSiNe_EL.py
+
+          python -m PyInstaller --clean --noconfirm \
+            --windowed \
+            --strip \
+            --name DESSiNe_DMApp \
+            --collect-all=brian2 \
+            --collect-all=Cython \
+            --exclude-module=tkinter \
+            --icon=src/dessine/assets/icons/dessine_dm.icns \
+            src/dessine/apps/DESSiNe_DM.py
+
+      - name: Build with PyInstaller (Linux)
+        if: runner.os == 'Linux'
+        run: |
+          python -m PyInstaller --clean --noconfirm \
+            --strip \
+            --name DESSiNe_ELApp \
+            --collect-all=brian2 \
+            --collect-all=Cython \
+            --exclude-module=tkinter \
+            src/dessine/apps/DESSiNe_EL.py
+
+          python -m PyInstaller --clean --noconfirm \
+            --strip \
+            --name DESSiNe_DMApp \
+            --collect-all=brian2 \
+            --collect-all=Cython \
+            --exclude-module=tkinter \
+            src/dessine/apps/DESSiNe_DM.py
+
+      - name: Package release files
+        env:
+          OS_SLUG: ${{ matrix.slug }}
+        run: |
+          python - <<'PY'
+          import os
+          import pathlib
+          import zipfile
+
+          dist = pathlib.Path("dist")
+          out = pathlib.Path("release")
+          out.mkdir(exist_ok=True)
+
+          def zip_target(src_path: pathlib.Path, zip_path: pathlib.Path):
+              with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as zf:
+                  if src_path.is_dir():
+                      for p in src_path.rglob("*"):
+                          if p.is_file():
+                              zf.write(p, p.relative_to(src_path.parent))
+                  else:
+                      zf.write(src_path, src_path.name)
+
+          targets = [
+              ("DESSiNe_ELApp", dist / "DESSiNe_ELApp"),
+              ("DESSiNe_DMApp", dist / "DESSiNe_DMApp"),
+          ]
+
+          # macOS windowed build produces .app bundles
+          if os.environ.get("RUNNER_OS") == "macOS":
+              targets = [
+                  ("DESSiNe_ELApp", dist / "DESSiNe_ELApp.app"),
+                  ("DESSiNe_DMApp", dist / "DESSiNe_DMApp.app"),
+              ]
+
+          for app_name, src in targets:
+              if not src.exists():
+                  raise SystemExit(f"Expected build output not found: {src}")
+              zip_name = f"{app_name}-{os.environ['OS_SLUG']}.zip"
+              zip_target(src, out / zip_name)
+              print(f"Created: {out / zip_name}")
+          PY
+
+      - name: Upload packaged artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: release-${{ matrix.slug }}
+          path: release/*.zip
+
+  release:
+    name: Create GitHub Release
+    needs: build
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: Download all build artifacts
+        uses: actions/download-artifact@v4
+        with:
+          path: release-assets
+
+      - name: Show downloaded files
+        run: find release-assets -type f -maxdepth 3 | sort
+
+      - name: Create or update release and upload assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+          REPO: ${{ github.repository }}
+        run: |
+          retry() {
+            local max_attempts=5
+            local delay=15
+            local attempt=1
+
+            while true; do
+              "$@" && break
+              if [ "$attempt" -ge "$max_attempts" ]; then
+                echo "Command failed after ${attempt} attempts: $*"
+                return 1
+              fi
+              echo "Attempt ${attempt} failed. Retrying in ${delay}s..."
+              attempt=$((attempt + 1))
+              sleep "$delay"
+            done
+          }
+
+          echo "Checking whether release ${TAG} exists..."
+          if ! retry gh release view "$TAG" -R "$REPO" >/dev/null 2>&1; then
+            echo "Release not visible yet (or API transient issue). Trying to create it..."
+            gh release create "$TAG" \
+              -R "$REPO" \
+              --title "$TAG" \
+              --notes "Automated build for $TAG" || true
+
+            echo "Re-checking release after create..."
+            retry gh release view "$TAG" -R "$REPO" >/dev/null
+          fi
+
+          echo "Uploading assets..."
+          retry gh release upload "$TAG" release-assets/**/*.zip \
+            -R "$REPO" \
+            --clobber
