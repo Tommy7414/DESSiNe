@@ -23,10 +23,13 @@ jobs:
           lfs: false
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.11.13'
+          python-version: '3.11'
           cache: pip
-      - name: Install pinned runtime and builder
-        run: python -m pip install . -r pyinstaller/requirements-build.txt
+      - name: Install pinned runtime and builder in an isolated environment
+        run: |
+          python -m venv "${RUNNER_TEMP}/dessine-builder"
+          echo "${RUNNER_TEMP}/dessine-builder/bin" >> "$GITHUB_PATH"
+          "${RUNNER_TEMP}/dessine-builder/bin/python" -m pip install . -r pyinstaller/requirements-build.txt
       - name: Build DM and EL
         env:
           PYINSTALLER_CONFIG_DIR: ${{ runner.temp }}/pyinstaller-cache
@@ -34,6 +37,7 @@ jobs:
         run: |
           mkdir -p release
           python -m pip freeze --all > release/build-environment.txt
+          python --version >> release/build-environment.txt
           sw_vers >> release/build-environment.txt
           uname -m >> release/build-environment.txt
           for app in DM EL; do

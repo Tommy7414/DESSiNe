@@ -4,7 +4,8 @@
   "changed_pages": [
     22
   ],
+  "source_tag": "reviewer-v1.2.4-r2",
+  "pdf_sha256": "6a94716e6fb8d7214756dd7123606bacd4d05fc222df0fbfd6b98d913b6d60ea",
   "no_overfull_boxes": true,
-  "no_undefined_references": true,
-  "pdf_sha256": "551d504188c918ed28e744541e081805a5443b51401478fda2e94353f839b3cb"
+  "no_undefined_references": true
 }
